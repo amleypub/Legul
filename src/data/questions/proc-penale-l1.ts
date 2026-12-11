@@ -391,7 +391,7 @@ export const procPenaleL1: QuizQuestion[] = [
       'Mediante consegna al difensore, di fiducia o d’ufficio',
     ],
     rispostaCorretta: 3,
-    spiegazione: 'L’art. 157-bis c.p.p., introdotto dal d.lgs. n. 150 del 2022, prevede che le notificazioni all’imputato non detenuto successive alla prima siano eseguite mediante consegna al difensore. Fanno eccezione, tra l’altro, le notificazioni dell’avviso di fissazione dell’udienza preliminare e della citazione a giudizio, per le quali restano le forme ordinarie (art. 157-ter c.p.p.).',
+    spiegazione: 'L’art. 157-bis c.p.p., introdotto dal d.lgs. n. 150 del 2022, prevede che le notificazioni all’imputato non detenuto successive alla prima siano eseguite mediante consegna al difensore. Fanno eccezione, tra l’altro, le notificazioni dell’avviso di fissazione dell’udienza preliminare e della citazione a giudizio, che vanno notificate al domicilio dichiarato o eletto (art. 157-ter c.p.p.).',
   },
   {
     id: 'prp-l1-029',
@@ -405,7 +405,7 @@ export const procPenaleL1: QuizQuestion[] = [
       'Le modalità telematiche, presso il domicilio digitale del destinatario',
     ],
     rispostaCorretta: 3,
-    spiegazione: 'Il nuovo art. 148 c.p.p., come riscritto dal d.lgs. n. 150 del 2022, stabilisce che le notificazioni degli atti sono eseguite, di regola, con modalità telematiche che assicurano l’identità del mittente e del destinatario e la certezza dell’avvenuta consegna. Le forme tradizionali restano per i casi in cui la via telematica non sia possibile o per specifici destinatari, come l’imputato per la prima notificazione.',
+    spiegazione: 'Il nuovo art. 148 c.p.p., come riscritto dal d.lgs. n. 150 del 2022, stabilisce che le notificazioni degli atti sono eseguite, di regola, con modalità telematiche che assicurano l’identità del mittente e del destinatario e la certezza dell’avvenuta consegna. Le forme tradizionali restano per i casi in cui la legge dispone altrimenti o la via telematica non è possibile per l’assenza o l’inidoneità del domicilio digitale o per impedimenti tecnici (art. 148, comma 4, c.p.p.).',
   },
   {
     id: 'prp-l1-030',
