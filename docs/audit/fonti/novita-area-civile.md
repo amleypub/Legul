@@ -135,3 +135,56 @@ Fonti CV1-CV14:
 Controllate e già allineate: civ-l1-105 (impresa familiare e convivente di fatto, già con Corte cost. 148/2024); civ-l2-016 (diritti del familiare nell'impresa); civ-l1-112 e civ-l2-029 (azione di riduzione e ordine di riduzione, non toccati dalla l. 182/2025); civ-l3-107 (garanzia di conformità: la direttiva sulla riparazione non cambia il termine di denuncia).
 
 ---
+
+## 3. Diritto commerciale e crisi d'impresa
+
+### 3.1 Novità
+
+| # | Atto | Entrata in vigore | Che cosa cambia | Affidabilità |
+|---|---|---|---|---|
+| CM1 | **L. 5 marzo 2024, n. 21** («legge Capitali»), GU del 12.3.2024 | **27.3.2024** | **Art. 2351, co. 4, c.c.**: le azioni a **voto plurimo** delle società non quotate possono avere fino a **dieci voti** (prima tre). **Art. 127-quinquies TUF** riscritto: voto maggiorato potenziato nelle quotate (voti ulteriori per ogni anno di possesso dopo il primo biennio, fino a dieci complessivi, se lo statuto lo prevede). **Art. 147-ter.1 TUF**: il CdA uscente può presentare una **propria lista** per il rinnovo, con delibera dei due terzi. **Art. 135-undecies.1 TUF**: lo statuto può prevedere che l'intervento in assemblea avvenga **solo tramite il rappresentante designato**. Dematerializzazione delle quote di s.r.l. PMI. Delega per la riforma del TUF (art. 19). | [CONFERMATO] su data e art. 2351; [PROBABILE] sui dettagli degli artt. 127-quinquies, 147-ter.1 e 135-undecies.1 |
+| CM2 | **D.lgs. 27 marzo 2026, n. 47** (riforma del TUF, attuazione dell'art. 19 l. 21/2024), GU n. 86 del 14.4.2026, s.o. 14 | **29.4.2026** | **OPA obbligatoria** (art. 106 TUF): **soglia unica del 30%**; abrogate la soglia del 25% per le società diverse dalle PMI e le soglie statutarie delle PMI. Il periodo di riferimento per il prezzo minimo scende da dodici a sei mesi; l'esenzione per OPA preventiva parziale scende dal 60% al 50%. Collegato: **d.lgs. 25 giugno 2026, n. 128** (riforma delle sanzioni del TUF), GU n. 169 del 23.7.2026. | [PROBABILE] (fonti professionali concordi; testo non letto) |
+| CM3 | **L. 14 marzo 2025, n. 35** (modifica dell'**art. 2407 c.c.**), GU n. 73 del 28.3.2025 | **12.4.2025** | Fuori dal **dolo**, la responsabilità dei **sindaci** è limitata a un multiplo del compenso annuo: **15 volte** fino a 10.000 euro, **12 volte** da 10.000 a 50.000, **10 volte** oltre 50.000. L'azione di responsabilità si prescrive in **cinque anni dal deposito della relazione** (art. 2429) relativa all'esercizio in cui si è verificato il danno (per la dottrina prevalente solo l'azione sociale). Resta la responsabilità solidale con gli amministratori per omessa vigilanza. Secondo la Cassazione (sent. n. 1390/2026, da verificare) il limite non si applica ai fatti anteriori al 12.4.2025. | [CONFERMATO] su testo e date (Normattiva, Camera); [NON VERIFICATO] sulla sentenza sull'irretroattività |
+| CM4 | **D.lgs. 13 settembre 2024, n. 136** (correttivo-ter del Codice della crisi), GU n. 227 del 27.9.2024 | **28.9.2024**; le norme sulla transazione fiscale (artt. 16, co. 6, 17, co. 1, lett. a, e 21, co. 4) valgono per le proposte presentate dopo | **Composizione negoziata**: misure protettive e cautelari ritoccate; **transazione su crediti tributari e contributivi anche nella composizione negoziata**; estensione ai tributi locali. **Art. 63** (transazione fiscale negli accordi di ristrutturazione) sostituito, con presupposti più stretti per l'omologazione forzosa; art. 88 nel concordato. Obbligo di segnalazione esteso al **revisore**; attenuazione della responsabilità dei sindaci che segnalano tempestivamente. Correttivi su sovraindebitamento ed esdebitazione. Decreto dirigenziale del Ministero della giustizia del **23.4.2026** sulla piattaforma e sulla lista di controllo della composizione negoziata. | [CONFERMATO] su atto e date; [PROBABILE] sul contenuto |
+| CM5 | **D.l. 29 settembre 2026, n. 168**, conv. **l. 27 novembre 2026, n. 218** (GU n. 277 del 27.11.2026) | 28.11.2026 per le modifiche di conversione | Ritocchi tecnici al CCII: **art. 64-bis, co. 9** (il PRO rinvia agli artt. 112 e 114, non più al 114-bis) e artt. 207, 230, 272, 283. Fuori dal CCII: termine di 30 giorni dalla comunicazione per opporsi al decreto di pagamento delle spese di giustizia. Il **d.l. 180/2025**, conv. l. 8/2026 (ex Ilva), deroga all'art. 222 CCII per un caso singolo. | [PROBABILE] |
+| CM6 | **Cass. SU 16.7.2025, n. 19750** | n.a. | **Società cancellata**: la cancellazione non estingue i crediti, anche incerti o illiquidi, né vale come rinuncia implicita; i soci vi succedono e possono farli valere. L'omessa iscrizione nel bilancio finale di liquidazione non è rinuncia; la rinuncia va provata da chi la eccepisce. Supera la parte di SU 6070/2013 sulla «rinuncia tacita» ai crediti illiquidi. Applicata da Cass. n. 29086/2025. | [CONFERMATO] |
+| CM7 | **Cass. SU 12.2.2025, n. 3625** | n.a. | Responsabilità degli **ex soci** per i debiti tributari della società estinta: subentrano nei limiti dell'art. 2495 c.c. e serve un autonomo atto impositivo nei loro confronti. | [PROBABILE] |
+| CM8 | **D.l. 95/2025**, conv. **l. 8 agosto 2025, n. 118**: recepisce la dir. (UE) 2025/794 («stop the clock»), che modifica il **d.lgs. 125/2024** (CSRD) | agosto 2025 | **Rendicontazione di sostenibilità** rinviata di due anni per le grandi imprese non ancora obbligate e per le PMI quotate. Le nuove soglie della direttiva «Omnibus I» non sono state verificate in questa sessione. | [PROBABILE]; [NON VERIFICATO] sulle soglie Omnibus I |
+| CM9 | Diritto bancario: SU 15130/2024 (ammortamento alla francese, CV6), SU 5841/2025 (mutuo solutorio, CV7), SU 24825/2026 (fideiussioni ABI, CV9), d.lgs. 212/2025 (credito ai consumatori, CV12) | | Vedi la sezione 2. | |
+
+Non risulta un nuovo correttivo organico del CCII dopo il d.lgs. 136/2024: alcune pagine datate giugno 2026 riprendono notizie del 2024.
+
+Fonti CM1-CM8:
+- L. 21/2024: https://www.dirittobancario.it/art/voto-maggiorato-e-voto-plurimo-le-novita-della-legge-capitali/ ; https://www.dirittobancario.it/wp-content/uploads/2024/04/Studio-CNN-n.-40-2024.pdf ; https://edotto.com/articolo/e-legge-il-ddl-capitali-semplificazioni-per-pmi-quotate
+- D.lgs. 47/2026 e 128/2026: https://www.dirittobancario.it/art/riforma-tuf-il-testo-del-decreto-in-gazzetta-ufficiale/ ; https://www.ipsoa.it/documents/quotidiano/2026/04/15/mercati-capitali-gu-riforma-organica ; https://www.tlfassociati.it/riforma-del-tuf-e-legge-capitali-il-riassetto-del-mercato-dei-capitali-nel-d-lgs-n-47-2026-tra-semplificazione-governance-e-flessibilita/ ; https://www.dirittobancario.it/art/riforma-sistema-sanzionatorio-e-sanzioni-tuf-il-testo-in-gazzetta-ufficiale/
+- L. 35/2025: https://www.normattiva.it/eli/id/2025/03/28/25G00042/ORIGINAL ; https://temi.camera.it/leg19/provvedimento/responsabilit-dei-componenti-del-collegio-sindacale.html ; https://www.osborneclarke.com/it/insights/responsabilita-dei-sindaci-la-cassazione-dice-no-alla-retroattivita-del-limite
+- D.lgs. 136/2024: https://www.dirittobancario.it/wp-content/uploads/2024/09/Decreto-legislativo-13-settembre-2024-n.-136-Correttivo-ter-al-Codice-della-crisi.pdf ; https://www.ipsoa.it/documents/quotidiano/2024/09/28/crisi-impresa-guida-novita-decreto-correttivo-ter ; https://www.diritto.it/composizione-negoziata-le-novita-del-decreto-2026/
+- L. 218/2026: https://dirittodellacrisi.it/news/codice-della-crisi-le-modifiche-della-legge-n-2182026 ; https://www.astrid-online.it/static/upload/legg/0001/legge-n218_2026.pdf
+- SU 19750/2025: https://ntplusdiritto.ilsole24ore.com/art/la-volontaria-cancellazione-registro-imprese-non-e-implicita-rinuncia-all-azione-AHI6TrlB ; https://www.dirittobancario.it/art/estinzione-societa-le-sezioni-unite-sulla-sorte-dei-crediti-controversi/ ; https://brocardi.it/massimario/78615.html
+- SU 3625/2025: https://www.diritto.it/?p=234052
+- Stop the clock: https://www.dirittobancario.it/art/convertito-in-legge-il-decreto-omnibus-recepita-la-direttiva-stop-the-clock/ ; https://www.assolombarda.it/servizi/diritto-di-impresa/informazioni/recepita-nellordinamento-la-direttiva-stop-the-clock
+
+### 3.2 Domande toccate
+
+| id | Priorità | Novità | Motivo |
+|---|---|---|---|
+| comm-l4-050 | **A/B** | CM6 | La risposta corretta attribuisce alla cancellazione la «rinuncia tacita ai crediti meramente illiquidi». È fedele a SU 6070/2013, ma dopo **SU 19750/2025** la regola vigente è opposta: i crediti, anche illiquidi, passano ai soci e la rinuncia va provata. Una domanda ancorata al 2013 insegna una regola superata: va riscritta sul diritto vigente o, almeno, la spiegazione deve dire che quel punto è stato superato. |
+| comm-l3-005 | B | CM3 | Risposta corretta. La spiegazione cita il vecchio art. 2407: aggiungere il **tetto** (15, 12 o 10 volte il compenso, salvo dolo) e la **prescrizione quinquennale**. Il distrattore «È limitata al compenso percepito» resta sbagliato (il tetto è un multiplo), ma oggi è insidioso: meglio riformularlo. |
+| comm-l3-019 | B | CM1 | Risposta corretta ma generica («limite massimo fissato dalla legge»). La spiegazione cita solo il d.l. 91/2014: aggiungere che il limite è salito **da tre a dieci voti** con la l. 21/2024. Il distrattore «Attribuiscono sempre dieci voti» regge solo per il «sempre». |
+| comm-l3-018 | B | CM1 | Risposta corretta. Aggiungere il voto maggiorato potenziato (fino a dieci voti) introdotto dalla l. 21/2024. |
+| comm-l4-037 | B | CM1 | Risposta corretta sul voto di lista (art. 147-ter TUF). Aggiungere la lista del CdA uscente (art. 147-ter.1). |
+| comm-l3-016 | B | CM2 | Risposta corretta («soglia rilevante fissata dal TUF»). La spiegazione parla di «soglie differenziate per le PMI»: dal 29.4.2026 la soglia è **unica, 30%**. |
+| comm-l2-049, comm-l4-051 | B | CM6 | Corrette. Aggiungere SU 19750/2025 sulla successione dei soci nei crediti. |
+| comm-l4-040 | B | CM8 | Corretta. Aggiungere il rinvio di due anni («stop the clock», l. 118/2025) per le imprese non ancora obbligate. |
+| comm-l3-035 | B | CV9 | Vedi sezione 2 (SU 24825/2026). |
+| comm-l3-022 | — | CM4 | Già allineata (cita il d.lgs. 136/2024). |
+| — | C | CM3 | **Nuovo art. 2407 c.c.**: tetti, prescrizione, esclusione del dolo, irretroattività. |
+| — | C | CM1 | **Voto plurimo fino a dieci voti**, voto maggiorato potenziato, **rappresentante designato esclusivo** (art. 135-undecies.1 TUF), lista del CdA uscente. |
+| — | C | CM2 | **OPA obbligatoria al 30%** dopo il d.lgs. 47/2026. |
+| — | C | CM4 | **Transazione fiscale nella composizione negoziata** e nuovi limiti all'omologazione forzosa negli accordi (art. 63 CCII). |
+| — | C | CM6 | **Crediti della società cancellata** (SU 19750/2025). |
+| — | C | CV6, CV7 | Ammortamento alla francese e mutuo solutorio anche come domande di diritto bancario. |
+
+Controllate e già allineate sul CCII: comm-l1-048 (composizione negoziata), comm-l2-052 (soglie degli accordi), comm-l2-053 (PRO), comm-l2-054 e comm-l2-055 (misure protettive e contratti pendenti), comm-l2-056 (creditori pubblici qualificati), comm-l2-058 e comm-l4-030 (esdebitazione), comm-l3-047 (concordato semplificato), comm-l4-022 (transazione fiscale e IVA). Il commento in testa a `commerciale-l1.ts` cita già il d.lgs. 136/2024 come ultima modifica, ed è esatto per le modifiche di sostanza.
+
+---
