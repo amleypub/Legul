@@ -85,21 +85,18 @@ export interface Traccia {
   /** URL della fonte ufficiale (pagina o PDF del Ministero della Giustizia). */
   fonte?: string;
   /**
-   * True quando la traccia non è una prova assegnata in passato ma un
-   * esercizio costruito sulla prova riformata.
+   * True quando la traccia non è una prova assegnata all'esame ma un
+   * esercizio scritto da noi sul modello della prova.
    *
-   * Serve per un buco che la riforma ha aperto: il d.l. 100/2026 rende
-   * il **parere** sceglibile anche in diritto amministrativo, ma una
-   * prova del genere non è mai esistita, quindi in archivio non ce n'è
-   * nessuna. Chi porterà quella combinazione non ha nulla su cui
-   * esercitarsi.
-   *
-   * Colmare il buco è utile; farlo passare per una traccia d'esame
-   * passata non lo è. La schermata lo dichiara a chiare lettere, e un
-   * test impedisce che un esercizio si presenti come testo ufficiale o
-   * si nasconda sotto un anno passato.
+   * Esercitarsi su tracce costruite è utile; farle passare per tracce
+   * d'esame non lo è, perché chi studia non può verificarlo da solo. La
+   * schermata le raccoglie in una sezione a parte e lo dichiara su ogni
+   * scheda, e un test impedisce che un esercizio si presenti come testo
+   * ufficiale o come sessione.
    */
   esercizio?: boolean;
+  /** Per un esercizio: perché esiste, quando c'è una ragione da dire. */
+  notaEsercizio?: string;
 }
 
 export interface MaterialeEsame {

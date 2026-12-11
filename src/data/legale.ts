@@ -72,7 +72,7 @@ export const TERMINI: DocumentoLegale = {
     {
       titolo: '2. Che cos’è Legul e che cosa non è',
       paragrafi: [
-        'Legul è uno strumento di studio e autoverifica per chi si prepara all’esame di abilitazione alla professione forense. Serve ad esercitarsi: quiz a risposta multipla con spiegazioni, tracce di esami degli anni passati, indicazioni su materiali di studio.',
+        'Legul è uno strumento di studio e autoverifica per chi si prepara all’esame di abilitazione alla professione forense. Serve ad esercitarsi: quiz a risposta multipla con spiegazioni, tracce degli esami degli anni passati ed esercizi sul modello della prova, indicazioni su materiali di studio.',
         'Legul non è consulenza legale. I contenuti hanno finalità esclusivamente didattica e non costituiscono un parere professionale, né possono essere utilizzati come base per decisioni giuridiche, processuali o negoziali di alcun tipo. L’uso dell’App non instaura alcun rapporto professionale fra te e il Titolare.',
         'Legul non garantisce il superamento dell’esame. Nessuna parte del Servizio, dei materiali promozionali o dei messaggi di incoraggiamento presenti nell’App costituisce promessa, garanzia o previsione di un risultato d’esame. Il risultato dipende dalla tua preparazione complessiva e dalla valutazione insindacabile della commissione.',
         'Legul non è collegata al Ministero della Giustizia, ai Consigli dell’Ordine degli Avvocati né ad alcuna commissione d’esame, e non è da questi autorizzata, patrocinata o approvata.',
@@ -83,7 +83,7 @@ export const TERMINI: DocumentoLegale = {
       paragrafi: [
         'Il diritto cambia. Norme, orientamenti giurisprudenziali e prassi possono essere modificati, abrogati o superati anche subito dopo la pubblicazione di un contenuto nell’App.',
         'Ci impegniamo a curare i contenuti, ma non garantiamo che siano completi, esatti, aggiornati o adatti a uno scopo particolare. Prima di fare affidamento su qualsiasi informazione presente in Legul sei tenuto a verificarla sulle fonti ufficiali e sui testi normativi vigenti.',
-        'Le tracce degli esami degli anni passati sono riportate a scopo di studio. Quando il testo non è indicato come integrale e ufficiale, si tratta di una sintesi redatta da noi: fa fede unicamente il testo pubblicato dal Ministero della Giustizia.',
+        'Le tracce degli esami degli anni passati sono riportate a scopo di studio. Quando il testo non è indicato come integrale e ufficiale, si tratta di una sintesi redatta da noi sulle ricostruzioni pubblicate dopo la prova: fa fede unicamente il testo pubblicato dal Ministero della Giustizia. Le tracce contrassegnate come «esercizio» sono scritte da noi sul modello della prova e non sono tracce assegnate all’esame.',
         'Se individui un errore, segnalacelo: correggerlo è nel nostro interesse quanto nel tuo.',
       ],
     },

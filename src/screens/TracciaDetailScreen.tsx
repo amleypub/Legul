@@ -164,10 +164,10 @@ export default function TracciaDetailScreen({
             cosa, perché è l'informazione che cambia come lo si usa. */}
         <Text style={styles.notaTesto}>
           {traccia.esercizio
-            ? 'Esercizio costruito sulla prova riformata, non una traccia assegnata in passato: il parere in diritto amministrativo diventa possibile con il d.l. 100/2026 e non esiste ancora in archivio.'
+            ? `Esercizio scritto da noi sul modello della prova: non è una traccia assegnata all’esame.${traccia.notaEsercizio ? ` ${traccia.notaEsercizio}` : ''}`
             : traccia.testoUfficiale
               ? `Testo ufficiale integrale.${traccia.fonte ? ` Fonte: ${traccia.fonte}` : ''}`
-              : 'Testo riassunto a scopo di studio: le tracce ufficiali integrali sono pubblicate dal Ministero della Giustizia.'}
+              : 'Riassunto della traccia assegnata, scritto da noi sulle ricostruzioni pubblicate dopo la prova: le frasi fra « » sono riportate da quelle fonti. Fa fede solo il testo ufficiale del Ministero della Giustizia.'}
         </Text>
       </View>
 

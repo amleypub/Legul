@@ -158,10 +158,10 @@ describe('svolgimenti proposti', () => {
    * ricordare che la copertura dichiarata in schermata deve restare
    * vera, non a impedire di aggiungere tracce.
    */
-  it('copre tutte le tracce in archivio', () => {
+  it('copre tutti gli esercizi', () => {
     const coperte = new Set(tracceConSvolgimento());
-    const scoperte = tracce.filter((t) => !coperte.has(t.id)).map((t) => t.id);
-    expect(scoperte).toEqual([]);
+    const scoperti = tracce.filter((t) => t.esercizio && !coperte.has(t.id)).map((t) => t.id);
+    expect(scoperti).toEqual([]);
   });
 
   /**
@@ -233,6 +233,41 @@ describe('provenienza delle tracce', () => {
   it('non colloca prove assegnate in sessioni che non si sono svolte', () => {
     const future = tracce.filter((t) => t.anno >= PRIMA_SESSIONE_RIFORMATA && !t.esercizio);
     expect(future.map((t) => t.id)).toEqual([]);
+  });
+
+  /**
+   * Nel 2020, 2021 e 2022 l'esame si è svolto con un doppio orale: prove
+   * scritte non ce ne sono state. L'archivio ne aveva tre «del 2022», e
+   * nessuna delle tracce attribuite ad altre sessioni corrispondeva alla
+   * prova reale: questo controllo impedisce di ricascarci.
+   */
+  it('non attribuisce prove scritte alle sessioni a doppio orale', () => {
+    const senzaScritti = [2020, 2021, 2022];
+    const sbagliate = tracce.filter((t) => !t.esercizio && senzaScritti.includes(t.anno));
+    expect(sbagliate.map((t) => t.id)).toEqual([]);
+  });
+
+  it('dice in ogni prova assegnata di quale sessione si tratta', () => {
+    for (const t of tracce.filter((x) => !x.esercizio)) {
+      expect(t.sessione).toContain(String(t.anno));
+      expect(t.sessione).not.toMatch(/esercizio/i);
+    }
+  });
+
+  it('non dà a due tracce lo stesso id', () => {
+    const id = tracce.map((t) => t.id);
+    expect(new Set(id).size).toBe(id.length);
+  });
+
+  /**
+   * Nel 2023-2025 la prova scritta era il solo atto: un parere in quegli
+   * anni sarebbe una prova mai esistita.
+   */
+  it('non attribuisce pareri alle sessioni con il solo atto', () => {
+    const pareri = tracce.filter(
+      (t) => !t.esercizio && t.anno >= 2023 && t.anno <= 2025 && t.tipo.startsWith('Parere')
+    );
+    expect(pareri.map((t) => t.id)).toEqual([]);
   });
 
   /**

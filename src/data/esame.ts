@@ -264,7 +264,7 @@ export const CONSIGLI: Consiglio[] = [
     id: 'tracce',
     titolo: 'Tracce d’esame',
     testo:
-      'L’archivio delle prove degli anni passati resta utile per gli scritti: nelle sessioni 2023-2025 la prova era il solo atto, ma il modo di ragionare su parere e atto non cambia.',
+      'L’archivio riassume le prove assegnate nel 2017-2019, con due pareri e un atto, e nel 2023-2025, quando la prova era il solo atto. I pareri del 2017-2019 sono gli unici modelli reali della prova di parere, che torna nel 2026. Accanto alle prove trovi esercizi scritti da noi, con lo svolgimento.',
     icona: 'document-text',
   },
   {

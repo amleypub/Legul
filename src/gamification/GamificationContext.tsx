@@ -101,7 +101,7 @@ export const BADGES: BadgeDef[] = [
   { id: 'streak-3', nome: 'Costanza', descrizione: 'Studia per 3 giorni consecutivi', icona: 'flame' },
   { id: 'streak-7', nome: 'Settimana da toga', descrizione: 'Studia per 7 giorni consecutivi', icona: 'calendar' },
   { id: 'prima-traccia', nome: 'Storico del diritto', descrizione: 'Leggi la tua prima traccia d’esame', icona: 'archive' },
-  { id: 'cinque-tracce', nome: 'Archivista', descrizione: 'Leggi 5 tracce degli anni passati', icona: 'file-tray-full' },
+  { id: 'cinque-tracce', nome: 'Archivista', descrizione: 'Leggi 5 tracce d’esame', icona: 'file-tray-full' },
   { id: 'mille-punti', nome: 'Mille di questi punti', descrizione: 'Raggiungi 1.000 punti', icona: 'trophy' },
   { id: 'primo-caso', nome: 'Davanti alla commissione', descrizione: 'Completa il tuo primo caso pratico', icona: 'mic' },
   { id: 'caso-completo', nome: 'Niente fuori', descrizione: 'Copri l’intera scaletta di un caso pratico', icona: 'checkmark-done' },

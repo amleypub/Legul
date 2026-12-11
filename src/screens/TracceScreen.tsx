@@ -3,7 +3,7 @@ import { SectionList, StyleSheet, Text, View } from 'react-native';
 import { Icona } from '../components/Icona';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import { anniDisponibili, tracce, tracceByAnno } from '../data/tracce';
+import { anniDisponibili, eserciziTracce, tracce, tracceByAnno } from '../data/tracce';
 import { quanteConSvolgimento, tracceConSvolgimento } from '../data/svolgimenti';
 import { useGamification } from '../gamification/GamificationContext';
 import { Superficie } from '../components/Superficie';
@@ -49,10 +49,13 @@ export default function TracceScreen() {
   const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList>>();
   const { state } = useGamification();
 
-  const sections = anniDisponibili.map((anno) => ({
-    title: String(anno),
-    data: tracceByAnno(anno),
-  }));
+  /* Le prove assegnate sotto il loro anno, gli esercizi in fondo e sotto
+     un titolo loro: un esercizio raggruppato sotto un anno si leggerebbe
+     come una prova di quella sessione. */
+  const sections = [
+    ...anniDisponibili.map((anno) => ({ title: String(anno), data: tracceByAnno(anno) })),
+    ...(eserciziTracce.length > 0 ? [{ title: 'Esercizi', data: eserciziTracce }] : []),
+  ];
 
   return (
     <Sfondo tinta={materiaColors['Procedura civile'].start}>
@@ -66,7 +69,7 @@ export default function TracceScreen() {
         <>
           <TitoloSchermata
             titolo="Tracce d’esame"
-            sottotitolo="Le prove scritte degli anni passati: capire cosa è già stato chiesto è il modo migliore per prevedere cosa arriverà. Dove la riforma ha aperto una combinazione mai assegnata, trovi un esercizio contrassegnato come tale. Ogni traccia letta vale punti."
+            sottotitolo="Le prove scritte assegnate nel 2017-2019 e nel 2023-2025, riassunte: capire cosa è già stato chiesto aiuta a prevedere cosa arriverà. In fondo, gli esercizi scritti da noi sul modello della prova. Ogni traccia letta vale punti."
           />
           {/* Le tracce in archivio sono tre per sessione, le prove ora
               sono due: chi legge deve poter capire subito perché, senza
