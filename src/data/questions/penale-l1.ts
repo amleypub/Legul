@@ -21,7 +21,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'In caso di abolitio criminis, quali effetti si producono sulla condanna già divenuta irrevocabile?',
     opzioni: [
-      'Nessuno, perché il giudicato è intangibile',
+      'Nessuno, perché il giudicato penale è intangibile',
       'La pena è soltanto commutata in una sanzione amministrativa',
       'La condanna resta ferma ma la pena è ridotta di un terzo',
       'Ne cessano l’esecuzione e gli effetti penali',
@@ -80,7 +80,7 @@ export const penaleL1: QuizQuestion[] = [
       'Nell’art. 25, comma 2, Cost. e nell’art. 2, comma 1, c.p.',
       'Soltanto nell’art. 27 Cost.',
       'Nell’art. 111 Cost. e nell’art. 5 c.p.',
-      'In nessuna norma scritta, trattandosi di principio consuetudinario',
+      'In nessuna norma scritta: è un principio consuetudinario',
     ],
     rispostaCorretta: 0,
     spiegazione: 'L’art. 25, comma 2, Cost. dispone che nessuno può essere punito se non in forza di una legge entrata in vigore prima del fatto commesso; l’art. 2, comma 1, c.p. ribadisce che nessuno può essere punito per un fatto che, secondo la legge del tempo in cui fu commesso, non costituiva reato. Il principio vale anche a livello sovranazionale ex art. 7 CEDU.',
@@ -204,7 +204,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Quando ricorre il cosiddetto reato impossibile?',
     opzioni: [
       'Quando l’agente, dopo aver iniziato l’esecuzione, desiste volontariamente dall’azione e risponde solo degli atti compiuti che costituiscono reato',
-      'Quando il fatto è commesso da persona non imputabile, per vizio totale di mente o perché minore degli anni quattordici',
+      'Quando il fatto è commesso da persona non imputabile, per vizio totale di mente o perché minore degli anni quattordici al momento del fatto',
       'Quando l’evento dannoso o pericoloso è impossibile per l’inidoneità dell’azione o per l’inesistenza dell’oggetto di essa',
       'Quando l’agente ritiene per errore che esistano circostanze di esclusione della pena, che sono allora valutate a suo favore',
     ],
@@ -233,7 +233,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'L’evento è sempre imputabile a chi abbia tenuto una condotta che lo ha reso possibile, anche se consentita dall’ordinamento e non rischiosa',
       'Nessuno può essere punito per un fatto preveduto come reato se l’evento dannoso o pericoloso non è conseguenza della sua azione od omissione',
-      'Il rapporto di causalità si presume, salvo che l’imputato dimostri l’intervento di una causa sopravvenuta da sola sufficiente a determinare l’evento',
+      'Il rapporto di causalità si presume, salvo che l’imputato provi una causa sopravvenuta da sola sufficiente a determinare l’evento',
       'Il rapporto di causalità rileva soltanto nei delitti dolosi di evento, mentre nei reati colposi basta la violazione della regola cautelare',
     ],
     rispostaCorretta: 1,
@@ -302,7 +302,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Le regole sul concorso di cause si applicano anche quando la concausa consiste nel fatto illecito di un terzo?',
     opzioni: [
       'Sì: l’art. 41, comma 3, c.p. lo prevede espressamente',
-      'No, il fatto illecito altrui interrompe sempre il nesso causale',
+      'No, il fatto illecito del terzo interrompe il nesso',
       'Solo se il terzo è imputabile',
       'Solo nei reati colposi',
     ],
@@ -344,7 +344,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Secondo l’art. 43 c.p., il delitto è doloso quando:',
     opzioni: [
       'L’evento dannoso o pericoloso è dall’agente preveduto e voluto come conseguenza della propria azione od omissione',
-      'L’evento si verifica per negligenza, imprudenza, imperizia o per inosservanza di leggi, regolamenti, ordini o discipline',
+      'L’evento si verifica per negligenza, imprudenza, imperizia o inosservanza di regolamenti, ordini o discipline',
       'Dall’azione od omissione deriva un evento dannoso o pericoloso più grave di quello voluto dall’agente',
       'L’evento, pur previsto, non è voluto dall’agente, che confida per circostanze concrete che non si realizzerà',
     ],
@@ -371,7 +371,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Quando ricorre la preterintenzione?',
     opzioni: [
-      'Quando l’agente cagiona un evento non voluto per negligenza o imprudenza, senza averlo neppure previsto',
+      'Quando l’agente cagiona un evento non voluto per negligenza o imprudenza, senza averlo neppure previsto come possibile',
       'Quando dall’azione od omissione deriva un evento dannoso o pericoloso più grave di quello voluto dall’agente',
       'Quando l’evento voluto non si verifica per cause indipendenti dalla volontà dell’agente, dopo il compimento di atti idonei',
       'Quando per errore nei mezzi di esecuzione è cagionata offesa a persona diversa da quella alla quale l’offesa era diretta',
@@ -386,7 +386,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Qual è la differenza tra dolo eventuale e colpa cosciente?',
     opzioni: [
       'Nessuna sul piano della pena, perché in entrambi i casi l’agente risponde del delitto colposo con l’aggravante della previsione dell’evento di cui all’art. 61, n. 3, c.p.',
-      'Il dolo eventuale ricorre soltanto nei reati omissivi impropri, mentre la colpa cosciente è configurabile esclusivamente nei reati commissivi di evento',
+      'Il dolo eventuale ricorre soltanto nei reati omissivi impropri, mentre la colpa cosciente è configurabile esclusivamente nei reati commissivi di evento a forma libera',
       'Nella colpa cosciente l’agente accetta il rischio del verificarsi dell’evento; nel dolo eventuale lo prevede ma confida, per circostanze concrete, che non si realizzerà',
       'Nel dolo eventuale l’agente accetta il verificarsi dell’evento; nella colpa cosciente lo prevede ma confida, per circostanze concrete, che non si realizzerà',
     ],
@@ -485,7 +485,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'L’esercizio di un diritto o l’adempimento di un dovere imposto da una norma giuridica o da un ordine legittimo della pubblica Autorità esclude la punibilità',
       'L’adempimento di un dovere scrimina soltanto se imposto da una norma di rango legislativo, mai se deriva da un ordine della pubblica Autorità',
-      'L’esecuzione di un ordine della pubblica Autorità esclude sempre la punibilità dell’esecutore, anche quando l’ordine è illegittimo e la legge gli consente di sindacarlo',
+      'L’esecuzione di un ordine della pubblica Autorità esclude sempre la punibilità dell’esecutore, anche se l’ordine è illegittimo e sindacabile',
       'L’esercizio di un diritto scrimina soltanto nei rapporti tra privati e non quando il fatto lede un interesse pubblico',
     ],
     rispostaCorretta: 0,
@@ -541,7 +541,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'La legittima difesa richiede il pericolo attuale di un danno grave alla persona, mentre lo stato di necessità tutela qualsiasi diritto, anche patrimoniale',
       'Lo stato di necessità presuppone un’offesa ingiusta dell’aggressore, mentre la legittima difesa può essere esercitata anche contro un terzo innocente',
-      'Il fatto commesso in legittima difesa obbliga sempre al risarcimento integrale del danno, quello commesso in stato di necessità mai',
+      'Il fatto commesso in legittima difesa obbliga sempre al risarcimento integrale del danno, mentre quello commesso in stato di necessità non obbliga ad alcun indennizzo',
       'Nello stato di necessità il fatto è commesso ai danni di un terzo estraneo al pericolo, al quale è dovuta un’indennità ex art. 2045 c.c.',
     ],
     rispostaCorretta: 3,
@@ -597,7 +597,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'Comporta soltanto una diminuzione della pena, secondo il sistema del doppio binario previsto per il seminfermo',
       'Esclude l’imputabilità; se il soggetto è socialmente pericoloso può essere applicata una misura di sicurezza',
-      'Esclude il dolo ma non la colpa, sicché l’agente risponde del fatto se è preveduto come delitto colposo',
+      'Esclude il dolo ma non la colpa, sicché l’agente risponde del fatto se è preveduto dalla legge come delitto colposo',
       'Esclude la punibilità soltanto se l’infermità era stata accertata con una sentenza di interdizione anteriore al fatto',
     ],
     rispostaCorretta: 1,
@@ -640,7 +640,7 @@ export const penaleL1: QuizQuestion[] = [
       'L’incapacità procurata esclude sempre la punibilità, ma il giudice può applicare una misura di sicurezza se l’agente è socialmente pericoloso',
       'L’esclusione dell’imputabilità non si applica a chi si è messo in stato di incapacità di intendere o di volere al fine di commettere il reato o di prepararsi una scusa',
       'Chi si è procurato l’incapacità di intendere o di volere risponde sempre a titolo di colpa, perché ha creato volontariamente la situazione di rischio',
-      'L’esclusione dell’imputabilità non si applica a chi si è trovato in stato di incapacità per caso fortuito o forza maggiore, se poteva prevederlo con l’ordinaria diligenza',
+      'L’esclusione dell’imputabilità non si applica a chi si è trovato in stato di incapacità per caso fortuito, se poteva prevederlo con l’ordinaria diligenza',
     ],
     rispostaCorretta: 1,
     spiegazione: 'Ai sensi dell’art. 87 c.p., la disposizione dell’art. 85 non si applica a chi si è messo in stato di incapacità di intendere o di volere al fine di commettere il reato o di prepararsi una scusa. Se lo stato di incapacità è stato preordinato tramite ubriachezza, l’art. 92, comma 2, c.p. prevede altresì un aumento di pena.',
@@ -654,7 +654,7 @@ export const penaleL1: QuizQuestion[] = [
       'La manifestazione dell’intenzione criminosa, anche mediante accordo con altri, purché seguita dalla commissione di atti preparatori',
       'Il compimento di qualsiasi atto preparatorio, anche se non ancora diretto in modo non equivoco alla commissione del delitto',
       'Il compimento di atti idonei, diretti in modo non equivoco a commettere un delitto, quando l’azione non si compie o l’evento non si verifica',
-      'La verificazione almeno parziale dell’evento tipico, con conseguente applicazione della pena del delitto consumato ridotta in misura fissa di un terzo',
+      'La verificazione almeno parziale dell’evento tipico, con applicazione della pena del delitto consumato ridotta di un terzo',
     ],
     rispostaCorretta: 2,
     spiegazione: 'L’art. 56, comma 1, c.p. punisce chi compie atti idonei, diretti in modo non equivoco a commettere un delitto, se l’azione non si compie o l’evento non si verifica. L’idoneità va valutata con giudizio ex ante e in concreto (prognosi postuma), mentre l’univocità esprime la direzione inequivoca degli atti verso il delitto.',
@@ -679,7 +679,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Quali conseguenze produce la desistenza volontaria dall’azione?',
     opzioni: [
-      'Comporta la pena stabilita per il delitto tentato, diminuita da un terzo alla metà, come previsto per chi impedisce l’evento',
+      'Comporta la pena del delitto tentato diminuita da un terzo alla metà, come per chi impedisce l’evento',
       'L’agente soggiace soltanto alla pena per gli atti compiuti, qualora questi costituiscano per sé un reato diverso',
       'Non produce alcun effetto sulla punibilità del tentativo, potendo rilevare soltanto come attenuante generica',
       'Estingue il reato tentato e anche gli eventuali reati diversi integrati dagli atti già compiuti',
@@ -738,7 +738,7 @@ export const penaleL1: QuizQuestion[] = [
       'Con giudizio ex post, alla luce di tutte le circostanze emerse dopo la condotta e del mancato verificarsi dell’evento',
       'In astratto, con riferimento al tipo di reato e ai mezzi impiegati, prescindendo dalle circostanze del caso concreto',
       'Con una prognosi postuma: giudizio ex ante e in concreto, sulla base delle circostanze conosciute o conoscibili al momento della condotta',
-      'Con giudizio ex ante, ma sulla base delle sole circostanze effettivamente conosciute dall’agente, anche se erronee o del tutto irragionevoli',
+      'Con giudizio ex ante, ma sulla base delle sole circostanze conosciute dall’agente, anche se erronee o irragionevoli',
     ],
     rispostaCorretta: 2,
     spiegazione: 'L’idoneità richiesta dall’art. 56 c.p. si accerta con la cosiddetta prognosi postuma: il giudice si colloca idealmente al momento della condotta e valuta ex ante, in concreto, se gli atti erano capaci di condurre alla consumazione del delitto. Un giudizio ex post renderebbe ogni tentativo inidoneo, dato che l’evento non si è verificato.',
@@ -819,7 +819,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Quale delle seguenti è una circostanza aggravante del concorso di persone prevista dall’art. 112 c.p.?',
     opzioni: [
-      'L’aver commesso il reato in stato di ubriachezza preordinata al fine di commetterlo o di prepararsi una scusa',
+      'L’aver commesso il reato in stato di ubriachezza preordinata',
       'Il numero delle persone concorse nel reato pari o superiore a cinque, salvo che la legge disponga altrimenti',
       'L’aver agito per motivi abietti o futili, ovvero con crudeltà verso le persone',
       'Il numero delle persone concorse nel reato pari o superiore a tre, salvo che la legge disponga altrimenti',
@@ -847,7 +847,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Che cosa sono le circostanze del reato?',
     opzioni: [
-      'Gli elementi costitutivi essenziali della fattispecie, in mancanza dei quali il reato non sussiste',
+      'Gli elementi costitutivi essenziali della fattispecie tipica, in mancanza dei quali il reato non sussiste',
       'Le condizioni di procedibilità dell’azione penale, come la querela, l’istanza e la richiesta di procedimento',
       'Gli eventi estranei alla condotta, dai quali la legge fa dipendere la punibilità di un reato già perfetto',
       'Elementi accidentali che, senza incidere sull’esistenza del reato, ne modificano la gravità o la pena',
@@ -863,7 +863,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'L’aver agito in stato d’ira determinato da un fatto ingiusto altrui',
       'L’aver agito per motivi abietti o futili',
-      'L’aver riparato interamente il danno',
+      'L’aver riparato interamente il danno prima del giudizio',
       'L’aver agito per suggestione di una folla in tumulto',
     ],
     rispostaCorretta: 1,
@@ -892,7 +892,7 @@ export const penaleL1: QuizQuestion[] = [
       'Nella valutazione comparativa tra circostanze aggravanti e attenuanti concorrenti, che il giudice dichiara prevalenti, equivalenti o soccombenti',
       'Nel confronto tra il minimo e il massimo della pena edittale, al fine di individuare la pena base secondo i criteri dell’art. 133 c.p.',
       'Nella comparazione tra la gravità del reato e le condizioni economiche del reo, ai fini della determinazione dell’ammontare della multa',
-      'Nella scelta tra pena detentiva e pena pecuniaria quando la legge le prevede alternativamente per il medesimo reato e il giudice deve applicarne una',
+      'Nella scelta tra pena detentiva e pena pecuniaria quando la legge le prevede alternativamente per il medesimo reato',
     ],
     rispostaCorretta: 0,
     spiegazione: 'Quando concorrono circostanze eterogenee, l’art. 69 c.p. impone al giudice il giudizio di comparazione: se le attenuanti prevalgono non si applicano gli aumenti per le aggravanti e viceversa; in caso di equivalenza si applica la pena base. Il bilanciamento coinvolge anche le circostanze ad effetto speciale, salvo i divieti di prevalenza previsti da norme particolari.',
@@ -919,7 +919,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'Quando è prevista soltanto per taluni reati della legge penale militare',
       'Quando importa un aumento o una diminuzione della pena fino a un terzo',
-      'Quando la legge stabilisce una pena di specie diversa da quella ordinaria del reato',
+      'Quando la legge stabilisce una pena di specie diversa da quella del reato',
       'Quando importa un aumento o una diminuzione della pena superiore a un terzo',
     ],
     rispostaCorretta: 3,
@@ -932,7 +932,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Quando ricorre il concorso formale di reati ai sensi dell’art. 81, comma 1, c.p.?',
     opzioni: [
       'Quando con una sola azione od omissione si violano diverse disposizioni di legge o si commettono più violazioni della medesima disposizione',
-      'Quando con più azioni od omissioni, esecutive di un medesimo disegno criminoso, si commettono più violazioni della stessa o di diverse disposizioni',
+      'Quando con più azioni od omissioni, esecutive di un medesimo disegno criminoso, si commettono più violazioni di legge',
       'Quando più disposizioni regolano la stessa materia e una sola di esse è effettivamente applicabile in forza del principio di specialità',
       'Quando la legge considera come elementi costitutivi di un solo reato fatti che costituirebbero per sé stessi reato',
     ],
@@ -960,7 +960,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Quale regime sanzionatorio si applica, di regola, al concorso materiale di reati?',
     opzioni: [
       'Il cumulo giuridico, con l’applicazione della pena prevista per la violazione più grave aumentata fino al triplo',
-      'L’assorbimento del reato meno grave in quello più grave, secondo il criterio di consunzione',
+      'L’assorbimento del reato meno grave in quello più grave, secondo il criterio di consunzione del disvalore',
       'Il cumulo materiale delle pene, temperato dai limiti massimi fissati dagli artt. 78 ss. c.p.',
       'L’applicazione della sola pena prevista per il reato commesso per ultimo, aumentata di un terzo',
     ],
@@ -989,7 +989,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'La legge o la disposizione speciale deroga alla legge o alla disposizione generale, salvo che sia altrimenti stabilito',
       'Si applica sempre la norma che prevede la pena più severa, in quanto esaurisce l’intero disvalore del fatto',
-      'Si applica sempre la norma entrata in vigore per ultima, che abroga tacitamente quella precedente avente il medesimo oggetto',
+      'Si applica sempre la norma entrata in vigore per ultima, che abroga tacitamente quella precedente',
       'Si applicano tutte le norme concorrenti, con la pena prevista per la violazione più grave aumentata sino al triplo',
     ],
     rispostaCorretta: 0,
@@ -1015,7 +1015,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'In che cosa consiste il «medesimo disegno criminoso» richiesto per il reato continuato?',
     opzioni: [
-      'Nella semplice identità del bene giuridico offeso dai vari reati e delle modalità esecutive adottate',
+      'Nella semplice identità del bene giuridico offeso dai vari reati e delle modalità esecutive adottate dall’agente',
       'Nella generica inclinazione a delinquere manifestata dal reo, desunta dalla reiterazione di reati della stessa indole',
       'Nella programmazione unitaria e anticipata delle diverse violazioni, almeno nelle loro linee essenziali',
       'Nella deliberazione di ciascun reato immediatamente prima della sua commissione, purché in un arco temporale ristretto',
@@ -1086,7 +1086,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Qual è la differenza tra amnistia e indulto?',
     opzioni: [
       'L’amnistia è concessa con decreto del Presidente della Repubblica, l’indulto con legge approvata a maggioranza dei due terzi',
-      'L’amnistia si applica soltanto alle contravvenzioni, l’indulto soltanto ai delitti puniti con la reclusione',
+      'L’amnistia si applica soltanto alle contravvenzioni, l’indulto soltanto ai delitti puniti con la reclusione o con la multa',
       'L’amnistia condona in tutto o in parte la pena, mentre l’indulto estingue il reato e ne fa cessare gli effetti penali',
       'L’amnistia estingue il reato, mentre l’indulto condona in tutto o in parte la pena senza estinguere il reato',
     ],
@@ -1130,7 +1130,7 @@ export const penaleL1: QuizQuestion[] = [
       'Sospende il processo fino alla costituzione degli eredi, che subentrano nella posizione dell’imputato',
       'Trasferisce agli eredi l’obbligo di pagare la pena pecuniaria eventualmente inflitta',
       'Estingue il reato ai sensi dell’art. 150 c.p.',
-      'Estingue la pena ai sensi dell’art. 171 c.p.',
+      'Estingue soltanto la pena, ai sensi dell’art. 171 c.p.',
     ],
     rispostaCorretta: 2,
     spiegazione: 'Ai sensi dell’art. 150 c.p. la morte del reo, avvenuta prima della condanna, estingue il reato, in coerenza con il principio di personalità della responsabilità penale (art. 27, comma 1, Cost.). La morte del reo dopo la condanna estingue invece la pena (art. 171 c.p.), ferme le obbligazioni civili derivanti dal reato.',
@@ -1172,7 +1172,7 @@ export const penaleL1: QuizQuestion[] = [
       'Ai reati per i quali è prevista una pena detentiva non superiore nel massimo a cinque anni, ovvero la pena pecuniaria, sola o congiunta',
       'Ai reati per i quali è prevista una pena detentiva non superiore nel minimo a due anni, ovvero la pena pecuniaria, sola o congiunta',
       'Ai reati per i quali è prevista una pena detentiva non superiore nel minimo a tre anni, a prescindere dall’abitualità del comportamento',
-      'Alle sole contravvenzioni e ai delitti procedibili a querela, purché il danno sia stato integralmente risarcito prima del giudizio',
+      'Alle sole contravvenzioni e ai delitti procedibili a querela, purché il danno sia stato integralmente risarcito prima del giudizio di primo grado',
     ],
     rispostaCorretta: 1,
     spiegazione: 'Il d.lgs. n. 150/2022 (riforma Cartabia) ha modificato l’art. 131-bis c.p., ancorando l’istituto al minimo edittale: la non punibilità per particolare tenuità del fatto è applicabile ai reati puniti con pena detentiva non superiore nel minimo a due anni, ovvero con pena pecuniaria, sola o congiunta. Si richiede inoltre che l’offesa sia di particolare tenuità, valutata anche alla luce della condotta susseguente al reato, e che il comportamento non sia abituale.',
@@ -1225,7 +1225,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Quali sono le pene sostitutive delle pene detentive brevi introdotte dalla riforma Cartabia (art. 20-bis c.p.)?',
     opzioni: [
-      'Semidetenzione, libertà controllata e pena pecuniaria sostitutiva, già previste dalla l. 689/1981 e confermate dalla riforma',
+      'Semidetenzione, libertà controllata e pena pecuniaria sostitutiva, già previste dalla l. 689/1981 e confermate dalla riforma Cartabia',
       'Semilibertà sostitutiva, detenzione domiciliare sostitutiva, lavoro di pubblica utilità sostitutivo e pena pecuniaria sostitutiva',
       'Affidamento in prova al servizio sociale, detenzione domiciliare e semilibertà, applicate dal giudice di cognizione con la sentenza',
       'Soltanto il lavoro di pubblica utilità sostitutivo e la pena pecuniaria sostitutiva, essendo escluse le forme di sostituzione detentiva',
@@ -1255,7 +1255,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'La multa si applica ai recidivi e ai delinquenti abituali, l’ammenda agli autori incensurati',
       'La multa è una sanzione amministrativa pecuniaria, mentre l’ammenda è una pena principale',
-      'La multa è la pena pecuniaria prevista per le contravvenzioni, l’ammenda quella prevista per i delitti',
+      'La multa è la pena pecuniaria per le contravvenzioni, l’ammenda quella prevista per i delitti',
       'La multa è la pena pecuniaria prevista per i delitti, l’ammenda quella prevista per le contravvenzioni',
     ],
     rispostaCorretta: 3,
@@ -1295,7 +1295,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Che cosa consente al giudice l’art. 133-bis c.p. nella determinazione della pena pecuniaria?',
     opzioni: [
-      'Di sostituire la pena pecuniaria con quella detentiva quando il reo, per le sue condizioni economiche, non sia in grado di pagarla',
+      'Di sostituire la pena pecuniaria con quella detentiva quando il reo, per le sue condizioni economiche, non possa pagarla',
       'Di disporre il pagamento della pena pecuniaria in un numero illimitato di rate mensili',
       'Di aumentare la multa o l’ammenda fino al triplo o diminuirle fino a un terzo, in ragione delle condizioni economiche del reo',
       'Di devolvere la somma alla persona offesa a titolo di risarcimento, in luogo della Cassa delle ammende',
@@ -1337,7 +1337,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Quando una persona è considerata socialmente pericolosa ai sensi dell’art. 203 c.p.?',
     opzioni: [
-      'Quando ha riportato almeno due condanne definitive per delitti non colposi',
+      'Quando ha riportato almeno due condanne definitive per delitti non colposi della stessa indole',
       'Quando è probabile che commetta nuovi fatti preveduti dalla legge come reati',
       'Quando ha commesso un fatto preveduto come reato, a prescindere da ogni prognosi sul futuro',
       'Quando è stata dichiarata delinquente abituale, professionale o per tendenza con sentenza',
@@ -1421,7 +1421,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Quale pena prevede l’art. 575 c.p. per l’omicidio doloso non aggravato?',
     opzioni: [
-      'La reclusione da dieci a diciotto anni',
+      'La reclusione da quindici a ventiquattro anni',
       'La reclusione non inferiore ad anni ventuno',
       'L’ergastolo, salvo che ricorrano circostanze attenuanti',
       'La reclusione non inferiore ad anni ventiquattro',
@@ -1436,7 +1436,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Quando ricorre l’omicidio preterintenzionale?',
     opzioni: [
       'Quando la morte è cagionata per colpa, con violazione di regole cautelari di prudenza o di diligenza',
-      'Quando la morte è voluta dall’agente, ma cagionata con mezzi insidiosi o con particolare crudeltà',
+      'Quando la morte è voluta dall’agente, ma cagionata con mezzi insidiosi, con premeditazione o con particolare crudeltà',
       'Quando con atti diretti a percuotere o a ledere si cagiona, oltre l’intenzione, la morte di un uomo',
       'Quando la morte deriva come conseguenza non voluta di un qualsiasi altro delitto doloso, come il furto o la rapina',
     ],
@@ -1494,7 +1494,7 @@ export const penaleL1: QuizQuestion[] = [
       'No, è punita soltanto la condotta di chi, nel corso della rissa, cagiona lesioni personali o la morte di taluno',
       'No, la partecipazione alla rissa è un mero illecito amministrativo, salvo che ne derivino lesioni o la morte',
       'Sì: l’art. 588 c.p. punisce chiunque partecipa a una rissa, con pena aggravata se taluno rimane ucciso o riporta lesioni',
-      'Sì, ma soltanto se la rissa avviene in luogo pubblico o aperto al pubblico e coinvolge almeno cinque persone contrapposte',
+      'Sì, ma soltanto se la rissa avviene in luogo pubblico e coinvolge almeno cinque persone',
     ],
     rispostaCorretta: 2,
     spiegazione: 'L’art. 588 c.p. punisce la mera partecipazione a una rissa, cioè alla contesa violenta tra più persone contrapposte. Se nella rissa taluno rimane ucciso o riporta una lesione personale, la pena è aggravata per il solo fatto della partecipazione, ferma restando la responsabilità per i più gravi reati eventualmente commessi dai singoli.',
@@ -1592,7 +1592,7 @@ export const penaleL1: QuizQuestion[] = [
       'Soltanto quando l’introduzione nell’abitazione altrui avviene con effrazione, con violenza sulle cose o mediante l’uso di chiavi false',
       'Quando taluno si introduce nell’abitazione altrui o in altro luogo di privata dimora contro la volontà di chi ha diritto di escluderlo, o vi si introduce clandestinamente o con inganno',
       'Quando taluno si introduce in un edificio pubblico o in un luogo aperto al pubblico contro la volontà espressa o tacita di chi ne ha la custodia',
-      'Soltanto quando l’agente si introduce nell’abitazione altrui allo scopo di commettervi un furto o un altro reato, che in tal caso assorbe sempre la violazione di domicilio per consunzione',
+      'Soltanto quando l’agente si introduce nell’abitazione altrui per commettervi un furto, che assorbe sempre la violazione di domicilio',
     ],
     rispostaCorretta: 1,
     spiegazione: 'L’art. 614 c.p. punisce chi si introduce nell’abitazione altrui, in un altro luogo di privata dimora o nelle relative appartenenze contro la volontà espressa o tacita di chi ha il diritto di escluderlo, ovvero vi si introduce clandestinamente o con inganno; è punito anche chi vi si trattiene contro la volontà di chi ha diritto di escluderlo. La norma tutela la libertà domestica quale proiezione spaziale della persona.',
@@ -1623,7 +1623,7 @@ export const penaleL1: QuizQuestion[] = [
       'L’impossessamento della cosa mobile altrui, sottraendola a chi la detiene, al fine di trarne profitto per sé o per altri',
     ],
     rispostaCorretta: 3,
-    spiegazione: 'L’art. 624 c.p. punisce chiunque si impossessa della cosa mobile altrui, sottraendola a chi la detiene, al fine di trarne profitto per sé o per altri. Il furto richiede quindi la sottrazione invito domino e il dolo specifico di profitto; a seguito della riforma Cartabia il delitto è, di regola, procedibile a querela della persona offesa.',
+    spiegazione: 'L’art. 624 c.p. punisce chiunque si impossessa della cosa mobile altrui, sottraendola a chi la detiene, al fine di trarne profitto per sé o per altri. Il furto richiede quindi la sottrazione invito domino e il dolo specifico di profitto. Il furto semplice era già procedibile a querela; la riforma Cartabia (d.lgs. n. 150/2022) ha esteso la querela anche al furto aggravato dall’art. 625 c.p., salvi i casi di procedibilità d’ufficio indicati dall’art. 624, comma 3, c.p. (persona offesa incapace per età o per infermità e talune aggravanti).',
   },
   {
     id: 'pen-l1-117',
@@ -1633,7 +1633,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'Quando la violenza o la minaccia è adoperata immediatamente dopo la sottrazione, per assicurare il possesso della cosa o procurare l’impunità',
       'Quando la violenza o la minaccia precede o accompagna la sottrazione e serve a vincere la resistenza della vittima',
-      'Quando la violenza è adoperata a notevole distanza di tempo dalla sottrazione, al solo fine di procurarsi l’impunità per il furto ormai commesso',
+      'Quando la violenza è adoperata a notevole distanza di tempo dalla sottrazione, al solo fine di procurarsi l’impunità',
       'Quando la cosa sottratta ha un valore particolarmente tenue, sicché il fatto è punito con la pena della rapina diminuita di un terzo',
     ],
     rispostaCorretta: 0,
@@ -1648,7 +1648,7 @@ export const penaleL1: QuizQuestion[] = [
       'Il furto richiede il dolo specifico di profitto, mentre l’appropriazione indebita è punita anche a titolo di dolo eventuale o di colpa',
       'Nel furto l’agente sottrae la cosa al detentore, mentre nell’appropriazione indebita l’agente ha già il possesso della cosa e se ne appropria',
       'Il furto riguarda soltanto il denaro e le cose fungibili, mentre l’appropriazione indebita riguarda soltanto i beni mobili registrati',
-      'Nessuna differenza strutturale: le due norme sono in rapporto di specialità e prevale sempre l’appropriazione indebita, punita più gravemente',
+      'Nessuna differenza strutturale: le due norme sono in rapporto di specialità e prevale l’appropriazione indebita',
     ],
     rispostaCorretta: 1,
     spiegazione: 'Nel furto (art. 624 c.p.) la condotta tipica è la sottrazione della cosa a chi la detiene, con conseguente impossessamento; nell’appropriazione indebita (art. 646 c.p.) l’agente ha già, a qualsiasi titolo, il possesso della cosa mobile altrui e ne dispone come proprietario, intervertendo il titolo del possesso. Il momento in cui l’agente acquisisce la disponibilità della cosa è dunque il criterio distintivo.',
@@ -1707,7 +1707,7 @@ export const penaleL1: QuizQuestion[] = [
       'Il riciclaggio è caratterizzato dal dolo specifico di profitto, mentre la ricettazione è punita anche quando l’agente non persegue alcun vantaggio',
     ],
     rispostaCorretta: 1,
-    spiegazione: 'L’art. 648-bis c.p. punisce chi, fuori dei casi di concorso nel reato, sostituisce o trasferisce denaro, beni o altre utilità di provenienza delittuosa, ovvero compie in relazione ad essi altre operazioni in modo da ostacolare l’identificazione della loro provenienza. Rispetto alla ricettazione, connotata dal fine di profitto, il riciclaggio è caratterizzato dall’attitudine dissimulatoria della condotta; chi ha concorso nel reato presupposto risponde oggi di autoriciclaggio ex art. 648-ter.1 c.p.',
+    spiegazione: 'L’art. 648-bis c.p. punisce chi, fuori dei casi di concorso nel reato, sostituisce o trasferisce denaro, beni o altre utilità provenienti da delitto (dal d.lgs. n. 195/2021 anche colposo e, con pena minore, da talune contravvenzioni), ovvero compie in relazione ad essi altre operazioni in modo da ostacolare l’identificazione della loro provenienza. Rispetto alla ricettazione, connotata dal fine di profitto, il riciclaggio è caratterizzato dall’attitudine dissimulatoria della condotta; chi ha concorso nel reato presupposto risponde oggi di autoriciclaggio ex art. 648-ter.1 c.p.',
   },
   {
     id: 'pen-l1-123',
@@ -1745,7 +1745,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'L’appropriazione di denaro o cosa mobile altrui di cui l’agente abbia, a qualsiasi titolo, il possesso, al fine di procurare a sé o ad altri un ingiusto profitto',
       'La sottrazione della cosa mobile altrui a chi la detiene, commessa con violenza sulle cose o con mezzo fraudolento, per trarne profitto',
-      'La ritenzione di un bene immobile oltre la scadenza del contratto di locazione, con il proposito di non restituirlo al proprietario e di trarne un ingiusto profitto',
+      'La ritenzione di un bene immobile oltre la scadenza del contratto di locazione, con il proposito di non restituirlo al proprietario',
       'Il mancato pagamento di un debito liquido ed esigibile, contratto dissimulando il proprio stato di insolvenza con il proposito di non adempierlo',
     ],
     rispostaCorretta: 0,
@@ -1774,7 +1774,7 @@ export const penaleL1: QuizQuestion[] = [
       'Come furto semplice, aggravato dall’essere commesso in luogo di privata dimora ai sensi dell’art. 625 c.p.',
       'Come violazione di domicilio in concorso formale con il furto, senza alcuna disciplina specifica',
       'Come autonomo delitto di furto in abitazione previsto dall’art. 624-bis c.p.',
-      'Come rapina impropria, se l’agente è sorpreso all’interno dell’abitazione',
+      'Come rapina impropria, per il solo fatto che l’agente sia sorpreso all’interno dell’abitazione',
     ],
     rispostaCorretta: 2,
     spiegazione: 'La l. n. 128/2001 ha introdotto l’art. 624-bis c.p., che configura come fattispecie autonoma, e non come mera circostanza aggravante, il furto commesso mediante introduzione in un edificio o altro luogo destinato in tutto o in parte a privata dimora, nonché il furto con strappo (cosiddetto scippo). La natura autonoma della fattispecie impedisce che l’elemento specializzante sia neutralizzato nel giudizio di bilanciamento tra circostanze.',
@@ -1786,7 +1786,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Chi risponde del delitto di autoriciclaggio (art. 648-ter.1 c.p.)?',
     opzioni: [
       'Chi, avendo commesso o concorso a commettere un delitto, ne impiega, sostituisce o trasferisce i proventi in attività economiche, finanziarie, imprenditoriali o speculative, in modo da ostacolarne concretamente l’identificazione della provenienza',
-      'Chiunque, fuori dei casi di concorso nel reato, sostituisce o trasferisce denaro, beni o altre utilità provenienti da delitto, ovvero compie in relazione ad essi altre operazioni, in modo da ostacolare l’identificazione della loro provenienza delittuosa',
+      'Chiunque, fuori dei casi di concorso nel reato, sostituisce o trasferisce denaro, beni o altre utilità provenienti da delitto, in modo da ostacolarne l’identificazione della provenienza',
       'Gli intermediari finanziari e i professionisti che, pur essendovi tenuti, omettono la segnalazione delle operazioni sospette, rendendo possibile l’impiego dei proventi illeciti in attività economiche',
       'Chi, avendo commesso o concorso a commettere un delitto, ne utilizza i proventi per il proprio godimento personale o per l’acquisto di beni di consumo, anche senza ostacolarne l’identificazione',
     ],
@@ -1898,7 +1898,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Quando è punito il rifiuto di atti d’ufficio ai sensi dell’art. 328, comma 1, c.p.?',
     opzioni: [
       'Quando il pubblico agente rifiuta indebitamente un atto del suo ufficio che, per ragioni di giustizia, sicurezza pubblica, ordine pubblico o igiene e sanità, va compiuto senza ritardo',
-      'Quando il pubblico agente, entro trenta giorni dalla richiesta anche soltanto orale dell’interessato, non compie l’atto del suo ufficio e non risponde per esporre le ragioni del ritardo',
+      'Quando il pubblico agente, entro trenta giorni dalla richiesta anche soltanto orale dell’interessato, non compie l’atto e non risponde',
       'Ogni volta che un atto amministrativo è adottato oltre il termine di conclusione del procedimento, se il ritardo cagiona un danno patrimoniale allo Stato',
       'Quando il pubblico agente rifiuta un atto discrezionale non urgente, sempre che il rifiuto sia motivato da ragioni di interesse privato o di inimicizia',
     ],
@@ -1913,7 +1913,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'Nel rifiuto di declinare le proprie generalità a richiesta del pubblico ufficiale, ovvero nel rendere false dichiarazioni sulla propria identità',
       'Nell’usare violenza o minaccia per opporsi a un pubblico ufficiale o incaricato di pubblico servizio mentre compie un atto di ufficio o di servizio',
-      'Nell’usare violenza o minaccia per costringere un pubblico ufficiale a compiere un atto contrario ai propri doveri o a omettere un atto del proprio ufficio',
+      'Nell’usare violenza o minaccia per costringere un pubblico ufficiale a compiere un atto contrario ai propri doveri',
       'Nell’offendere l’onore e il prestigio di un pubblico ufficiale presente, in luogo pubblico e alla presenza di più persone',
     ],
     rispostaCorretta: 1,
@@ -1926,7 +1926,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Quali requisiti richiede il delitto di oltraggio a pubblico ufficiale (art. 341-bis c.p.)?',
     opzioni: [
       'La sola offesa scritta inviata all’ufficio di appartenenza del pubblico ufficiale, anche se non percepita da terzi, purché relativa all’esercizio delle funzioni',
-      'Un’offesa all’onore del pubblico ufficiale commessa con qualunque mezzo, anche in privato e in sua assenza, purché in ragione delle funzioni esercitate e anche quando egli non stia compiendo alcun atto d’ufficio',
+      'Un’offesa all’onore del pubblico ufficiale commessa con qualunque mezzo, anche in privato e in sua assenza, purché in ragione delle funzioni esercitate',
       'L’offesa all’onore e al prestigio del pubblico ufficiale, in luogo pubblico o aperto al pubblico e in presenza di più persone, mentre compie un atto d’ufficio e a causa o nell’esercizio delle sue funzioni',
       'La violenza o la minaccia esercitata sul pubblico ufficiale durante un controllo, per opporsi al compimento di un atto d’ufficio o di servizio',
     ],
@@ -1954,7 +1954,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Quale fattispecie punisce chi, sfruttando relazioni esistenti con un pubblico ufficiale, si fa dare denaro come prezzo della propria mediazione illecita verso il pubblico agente?',
     opzioni: [
       'Il traffico di influenze illecite (art. 346-bis c.p.)',
-      'Il millantato credito (art. 346 c.p.), tuttora vigente',
+      'Il millantato credito (art. 346 c.p.)',
       'La concussione (art. 317 c.p.)',
       'L’istigazione alla corruzione (art. 322 c.p.)',
     ],
@@ -1982,7 +1982,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Qual è la differenza tra falsità materiale e falsità ideologica?',
     opzioni: [
       'La falsità materiale riguarda soltanto le monete e i valori di bollo, quella ideologica soltanto gli atti pubblici e i certificati',
-      'Nella falsità ideologica il documento è contraffatto o alterato; nella falsità materiale il documento è genuino ma contiene attestazioni non veritiere',
+      'Nella falsità ideologica il documento è contraffatto o alterato; in quella materiale il documento è genuino ma contiene attestazioni non veritiere',
       'Nella falsità materiale il documento è contraffatto o alterato; nella falsità ideologica il documento è genuino ma contiene attestazioni non veritiere',
       'La distinzione ha rilievo soltanto dottrinale, perché il codice punisce allo stesso modo ogni falsità documentale, materiale o ideologica',
     ],
@@ -2066,7 +2066,7 @@ export const penaleL1: QuizQuestion[] = [
     domanda: 'Il cosiddetto falso grossolano è punibile?',
     opzioni: [
       'No: l’inidoneità assoluta della falsificazione a trarre in inganno la fede pubblica integra un reato impossibile ai sensi dell’art. 49 c.p.',
-      'Sì, sempre, essendo sufficiente che l’agente abbia agito con l’intenzione di ingannare la fede pubblica, anche con mezzi palesemente inidonei',
+      'Sì, sempre, essendo sufficiente che l’agente abbia agito con l’intenzione di ingannare la fede pubblica',
       'Sì, ma con pena dimezzata, trattandosi di un tentativo di falso punito ai sensi dell’art. 56 c.p.',
       'No, salvo che il destinatario sia effettivamente caduto in errore, sicché l’idoneità ingannatoria va valutata rispetto al singolo caso',
     ],
@@ -2123,7 +2123,7 @@ export const penaleL1: QuizQuestion[] = [
     opzioni: [
       'La necessità, per la sua integrazione, della reiterazione nel tempo di più condotte omogenee, come nei maltrattamenti contro familiari e conviventi',
       'La commissione del fatto da parte di un soggetto dichiarato delinquente abituale, che comporta l’applicazione di una misura di sicurezza',
-      'La protrazione ininterrotta nel tempo di un’unica condotta, la cui cessazione dipende dalla volontà dell’agente, come avviene nel sequestro di persona',
+      'La protrazione ininterrotta nel tempo di un’unica condotta, la cui cessazione dipende dalla volontà dell’agente',
       'La pluralità di condotte esecutive di un medesimo disegno criminoso, ciascuna delle quali costituisce di per sé un autonomo reato',
     ],
     rispostaCorretta: 0,
@@ -2135,7 +2135,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Che cosa si intende per dolo specifico?',
     opzioni: [
-      'La rappresentazione dettagliata di tutte le modalità esecutive del reato, richiesta soltanto per i delitti puniti con l’ergastolo',
+      'La rappresentazione dettagliata di tutte le modalità esecutive del reato da parte dell’agente',
       'Una finalità ulteriore che la norma richiede all’agente di perseguire, senza che ne sia necessario l’effettivo conseguimento',
       'Il dolo accertato con prova specifica e documentale, in contrapposizione a quello desunto da elementi indiziari',
       'L’accettazione del rischio che dalla condotta derivi un evento ulteriore, non perseguito ma previsto come possibile',
@@ -2191,7 +2191,7 @@ export const penaleL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Entro quale termine ordinario deve essere proposta la querela?',
     opzioni: [
-      'Sei mesi dalla commissione del fatto, in ogni caso e per qualunque reato',
+      'Sei mesi dalla commissione del fatto, in ogni caso',
       'Un anno dall’identificazione dell’autore del reato',
       'Tre mesi dal giorno della notizia del fatto che costituisce il reato',
       'Trenta giorni dall’iscrizione della notizia di reato nel registro',
