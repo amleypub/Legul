@@ -3,6 +3,7 @@ import {
   obiettivoDi,
   OBIETTIVI,
   OBIETTIVO_PREDEFINITO,
+  puntiDiOggi,
   puntiObiettivo,
 } from '../obiettivo';
 
@@ -54,5 +55,24 @@ describe('messaggioObiettivo', () => {
 
   it('a zero punti presenta l’andatura scelta', () => {
     expect(messaggioObiettivo(0, 'intensivo', 10)).toContain('Intensivo');
+  });
+});
+
+describe('puntiDiOggi', () => {
+  /**
+   * Il difetto di partenza: il valore salvato si azzera solo alla prima
+   * attività del giorno nuovo, e fino ad allora l'obiettivo di stamattina
+   * mostrava i punti di ieri, magari già «completato».
+   */
+  it('non mostra oggi i punti di ieri', () => {
+    expect(puntiDiOggi(140, '2026-08-21', '2026-08-22')).toBe(0);
+  });
+
+  it('mostra i punti se l’ultima attività è di oggi', () => {
+    expect(puntiDiOggi(140, '2026-08-22', '2026-08-22')).toBe(140);
+  });
+
+  it('è zero senza alcuna attività', () => {
+    expect(puntiDiOggi(0, null, '2026-08-22')).toBe(0);
   });
 });
