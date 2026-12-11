@@ -359,11 +359,11 @@ export const tributarioL3: QuizQuestion[] = [
     opzioni: [
       'Nessun limite: è un giudizio interamente nuovo',
       'Il divieto di produrre qualunque documento',
-      'Il divieto di domande ed eccezioni nuove, salvo quelle rilevabili d’ufficio, e il divieto di nuove prove salvo che siano necessarie o l’impossibilità sia incolpevole',
+      'Il divieto di domande ed eccezioni nuove, salvo quelle rilevabili d’ufficio, e il divieto di nuove prove salvo che siano indispensabili o l’impossibilità sia incolpevole',
       'La cognizione limitata alle sole questioni di diritto',
     ],
     rispostaCorretta: 2,
-    spiegazione: 'L’art. 57 del d.lgs. 546/1992 vieta le domande nuove e le eccezioni non rilevabili d’ufficio, e l’art. 58, come modificato dal d.lgs. 220/2023, ha rafforzato il divieto di nuove prove in appello, ammettendole quando siano ritenute necessarie ai fini della decisione o quando la parte dimostri di non aver potuto produrle in primo grado per causa a lei non imputabile. Restano espressamente ammessi il deposito di alcuni atti tipici, quali le deleghe e le procure.',
+    spiegazione: 'L’art. 57 del d.lgs. 546/1992 vieta le domande nuove e le eccezioni non rilevabili d’ufficio, e l’art. 58, come modificato dal d.lgs. 220/2023, ha rafforzato il divieto di nuove prove in appello, ammettendole solo se indispensabili ai fini della decisione o quando la parte dimostri di non aver potuto produrle in primo grado per causa a lei non imputabile. Lo stesso decreto vietava di depositare in appello deleghe, procure e atti di conferimento di potere: la Corte costituzionale, con la sentenza n. 36/2025, ha dichiarato illegittimo quel divieto, e anche l’applicazione delle nuove regole ai giudizi già pendenti.',
   },
   {
     id: 'trib-l3-026',

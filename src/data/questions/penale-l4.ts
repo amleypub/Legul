@@ -666,12 +666,12 @@ export const penaleL4: QuizQuestion[] = [
     domanda: 'Il delitto di omesso versamento IVA (art. 10-ter d.lgs. n. 74/2000) si configura:',
     opzioni: [
       'Per qualsiasi omesso versamento, indipendentemente dall’importo',
-      'Quando l’imposta dovuta in base alla dichiarazione annuale non è versata, entro il termine per l’acconto del periodo successivo, per un ammontare superiore a duecentocinquantamila euro per ciascun periodo d’imposta',
+      'Quando l’imposta dovuta in base alla dichiarazione annuale non è versata, entro il 31 dicembre dell’anno successivo a quello di presentazione della dichiarazione, per un ammontare superiore a duecentocinquantamila euro per ciascun periodo d’imposta',
       'Solo se l’omissione è accompagnata da condotte fraudolente',
       'Con il mero mancato versamento di ciascuna liquidazione periodica mensile',
     ],
     rispostaCorretta: 1,
-    spiegazione: 'L’art. 10-ter d.lgs. n. 74/2000 punisce l’omesso versamento dell’IVA dovuta in base alla dichiarazione annuale, oltre la soglia di duecentocinquantamila euro per periodo d’imposta, se protratto oltre il termine per il versamento dell’acconto relativo al periodo successivo. Si tratta di reato omissivo proprio a dolo generico, che non richiede alcun artificio.',
+    spiegazione: 'L’art. 10-ter d.lgs. n. 74/2000, come riscritto dal d.lgs. n. 87/2024, punisce l’omesso versamento dell’IVA dovuta in base alla dichiarazione annuale, oltre la soglia di duecentocinquantamila euro per periodo d’imposta, se protratto oltre il 31 dicembre dell’anno successivo a quello di presentazione della dichiarazione (prima il termine era quello dell’acconto del periodo successivo). Se è in corso una rateizzazione, il reato si configura solo con la decadenza dal beneficio e oltre una soglia di debito residuo. Si tratta di reato omissivo proprio a dolo generico, che non richiede alcun artificio.',
   },
   {
     id: 'pen-l4-049',
@@ -1451,11 +1451,11 @@ export const penaleL4: QuizQuestion[] = [
     opzioni: [
       'Per qualsiasi importo omesso',
       'Solo se accompagnato da condotte fraudolente',
-      'Quando il sostituto d’imposta non versa, entro il termine per la presentazione della dichiarazione annuale di sostituto, ritenute dovute in base alla dichiarazione o risultanti dalle certificazioni rilasciate ai sostituiti, per un ammontare superiore alla soglia di legge',
+      'Quando il sostituto d’imposta non versa, entro il 31 dicembre dell’anno successivo a quello di presentazione della dichiarazione di sostituto, le ritenute oggetto della norma per un ammontare superiore alla soglia di legge',
       'Con il solo mancato rilascio delle certificazioni ai sostituiti',
     ],
     rispostaCorretta: 2,
-    spiegazione: 'L’art. 10-bis d.lgs. n. 74/2000 punisce il sostituto d’imposta che non versa, entro il termine per la presentazione della dichiarazione annuale di sostituto, le ritenute dovute in base alla medesima dichiarazione o risultanti dalle certificazioni rilasciate ai sostituiti, per un ammontare superiore alla soglia prevista (centocinquantamila euro per periodo d’imposta). Si tratta di reato omissivo proprio a dolo generico.',
+    spiegazione: 'L’art. 10-bis d.lgs. n. 74/2000, come riscritto dal d.lgs. n. 87/2024, punisce il sostituto d’imposta che non versa le ritenute entro il 31 dicembre dell’anno successivo a quello di presentazione della dichiarazione annuale di sostituto, per un ammontare superiore alla soglia prevista (centocinquantamila euro per periodo d’imposta). Prima della riforma il termine coincideva con quello di presentazione della dichiarazione di sostituto. Se è in corso una rateizzazione, il reato si configura solo con la decadenza dal beneficio e oltre una soglia di debito residuo. Si tratta di reato omissivo proprio a dolo generico.',
   },
   {
     id: 'pen-l4-105',

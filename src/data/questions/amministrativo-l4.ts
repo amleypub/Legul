@@ -173,15 +173,15 @@ export const amministrativoL4: QuizQuestion[] = [
     id: 'amm-l4-013',
     materia: 'Diritto amministrativo',
     difficolta: 4,
-    domanda: 'Qual è, a seguito del d.l. 77/2021, il termine per l’annullamento d’ufficio dei provvedimenti di autorizzazione o di attribuzione di vantaggi economici, e quale deroga è prevista?',
+    domanda: 'Qual è, nel testo vigente dell’art. 21-nonies della l. 241/1990, il termine per l’annullamento d’ufficio dei provvedimenti di autorizzazione o di attribuzione di vantaggi economici, e quale deroga è prevista?',
     opzioni: [
       'Diciotto mesi dall’adozione, derogabili solo previa autorizzazione del giudice amministrativo',
-      'Dodici mesi dall’adozione del provvedimento; il termine non opera per i provvedimenti conseguiti sulla base di false rappresentazioni o dichiarazioni mendaci accertate con sentenza penale passata in giudicato',
-      'Sei mesi dalla comunicazione al destinatario, senza alcuna deroga',
+      'Sei mesi dall’adozione del provvedimento; il termine non opera per i provvedimenti conseguiti sulla base di false rappresentazioni o dichiarazioni mendaci accertate con sentenza penale passata in giudicato',
+      'Dodici mesi dalla comunicazione al destinatario, senza alcuna deroga',
       'Nessun termine: l’annullamento d’ufficio è sempre possibile purché intervenga entro un termine ragionevole',
     ],
     rispostaCorretta: 1,
-    spiegazione: 'L’art. 63 del d.l. 77/2021 ha ridotto da diciotto a dodici mesi il termine massimo dell’art. 21-nonies, comma 1, della l. 241/1990 per l’annullamento d’ufficio dei provvedimenti autorizzatori o attributivi di vantaggi economici. Ai sensi del comma 2-bis, il limite temporale non si applica quando il provvedimento è stato conseguito sulla base di false rappresentazioni dei fatti o di dichiarazioni mendaci accertate con sentenza penale passata in giudicato, fermo il rispetto degli altri presupposti dell’autotutela.',
+    spiegazione: 'Il termine massimo dell’art. 21-nonies, comma 1, della l. 241/1990 per l’annullamento d’ufficio dei provvedimenti autorizzatori o attributivi di vantaggi economici, anche formati per silenzio-assenso, è stato introdotto in diciotto mesi dalla l. 124/2015, ridotto a dodici dall’art. 63 del d.l. 77/2021 e infine a sei dalla l. 2 dicembre 2025, n. 182, in vigore dal 18 dicembre 2025. Ai sensi del comma 2-bis, il limite temporale non si applica quando il provvedimento è stato conseguito sulla base di false rappresentazioni dei fatti o di dichiarazioni mendaci accertate con sentenza penale passata in giudicato, fermo il rispetto degli altri presupposti dell’autotutela.',
   },
   {
     id: 'amm-l4-014',
@@ -1945,7 +1945,7 @@ export const amministrativoL4: QuizQuestion[] = [
       'L’annullamento d’ufficio è stato integralmente soppresso dalle riforme',
     ],
     rispostaCorretta: 2,
-    spiegazione: 'Le riforme dell’art. 21-nonies l. 241/1990 hanno rafforzato la tutela dell’affidamento, imponendo che l’annullamento d’ufficio intervenga entro un termine ragionevole e, per i provvedimenti di autorizzazione o di attribuzione di vantaggi economici, entro un termine massimo predeterminato dalla legge, oggi fissato in dodici mesi. Il limite temporale non opera in presenza di provvedimenti conseguiti a fronte di false rappresentazioni o dichiarazioni mendaci accertate con sentenza penale passata in giudicato.',
+    spiegazione: 'Le riforme dell’art. 21-nonies l. 241/1990 hanno rafforzato la tutela dell’affidamento, imponendo che l’annullamento d’ufficio intervenga entro un termine ragionevole e, per i provvedimenti di autorizzazione o di attribuzione di vantaggi economici, entro un termine massimo predeterminato dalla legge, oggi fissato in sei mesi dalla l. 182/2025 (era di diciotto mesi nel 2015 e di dodici dal 2021). Il limite temporale non opera in presenza di provvedimenti conseguiti a fronte di false rappresentazioni o dichiarazioni mendaci accertate con sentenza penale passata in giudicato.',
   },
   {
     id: 'amm-l4-140',

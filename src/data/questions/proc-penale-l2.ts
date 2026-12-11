@@ -773,7 +773,7 @@ export const procPenaleL2: QuizQuestion[] = [
     domanda: 'Qual è la durata ordinaria delle operazioni di intercettazione?',
     opzioni: ['Trenta giorni, non prorogabili', 'Sei mesi, prorogabili una sola volta', 'Quindici giorni, prorogabili dal giudice per periodi successivi di quindici giorni quando permangono i presupposti', 'Novanta giorni, prorogabili di trenta in trenta'],
     rispostaCorretta: 2,
-    spiegazione: 'Ai sensi dell’art. 267, comma 3, c.p.p., la durata delle operazioni non può superare quindici giorni, ma può essere prorogata dal giudice con decreto motivato per periodi successivi di quindici giorni, qualora permangano i presupposti dell’autorizzazione. Per i procedimenti di criminalità organizzata la disciplina speciale prevede termini più ampi (quaranta giorni, prorogabili di venti).',
+    spiegazione: 'Ai sensi dell’art. 267, comma 3, c.p.p., la durata delle operazioni non può superare quindici giorni, ma può essere prorogata dal giudice con decreto motivato per periodi successivi di quindici giorni, qualora permangano i presupposti dell’autorizzazione. Per i procedimenti di criminalità organizzata la disciplina speciale prevede termini più ampi (quaranta giorni, prorogabili di venti). Dalla l. 31 marzo 2025, n. 47 la durata complessiva non può però superare quarantacinque giorni, salvo che l’assoluta indispensabilità di un periodo più lungo sia giustificata da elementi specifici e concreti, espressamente motivati; il limite non vale per criminalità organizzata e terrorismo.',
   },
   {
     id: 'prp-l2-087',

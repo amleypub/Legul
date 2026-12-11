@@ -833,19 +833,19 @@ export const amministrativoL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Entro quale termine massimo può essere disposto l’annullamento d’ufficio dei provvedimenti di autorizzazione o di attribuzione di vantaggi economici?',
     opzioni: [
-      'Dodici mesi dal momento dell’adozione del provvedimento',
+      'Sei mesi dal momento dell’adozione del provvedimento',
       'Cinque anni dalla comunicazione al destinatario',
       'Trenta giorni dalla pubblicazione',
       'Non esiste alcun termine massimo',
     ],
     rispostaCorretta: 0,
-    spiegazione: 'L’art. 21-nonies, comma 1, l. 241/1990, come modificato dal d.l. 77/2021 (conv. in l. 108/2021), stabilisce che il termine ragionevole per l’annullamento d’ufficio non può comunque superare dodici mesi dal momento dell’adozione dei provvedimenti di autorizzazione o di attribuzione di vantaggi economici. Il termine, in origine di diciotto mesi, è stato ridotto a tutela dell’affidamento dei privati.',
+    spiegazione: 'L’art. 21-nonies, comma 1, l. 241/1990, come modificato da ultimo dalla l. 2 dicembre 2025, n. 182 (in vigore dal 18 dicembre 2025), stabilisce che il termine ragionevole per l’annullamento d’ufficio non può comunque superare sei mesi dal momento dell’adozione dei provvedimenti di autorizzazione o di attribuzione di vantaggi economici, anche se formati per silenzio-assenso. Il termine, introdotto in diciotto mesi dalla l. 124/2015 e ridotto a dodici dal d.l. 77/2021, è stato dimezzato a tutela dell’affidamento dei privati.',
   },
   {
     id: 'amm-l1-061',
     materia: 'Diritto amministrativo',
     difficolta: 1,
-    domanda: 'In quale ipotesi l’annullamento d’ufficio può intervenire anche oltre il termine di dodici mesi?',
+    domanda: 'In quale ipotesi l’annullamento d’ufficio può intervenire anche oltre il termine massimo fissato dall’art. 21-nonies, oggi di sei mesi?',
     opzioni: [
       'Quando il destinatario del provvedimento è una pubblica amministrazione',
       'Quando lo richiede un controinteressato',
@@ -853,7 +853,7 @@ export const amministrativoL1: QuizQuestion[] = [
       'Quando il provvedimento è stato conseguito sulla base di false rappresentazioni dei fatti o di dichiarazioni sostitutive false, per effetto di condotte costituenti reato accertate con sentenza passata in giudicato',
     ],
     rispostaCorretta: 3,
-    spiegazione: 'L’art. 21-nonies, comma 2-bis, l. 241/1990 consente l’annullamento d’ufficio anche dopo la scadenza del termine di dodici mesi quando il provvedimento è stato ottenuto sulla base di false rappresentazioni dei fatti o di dichiarazioni sostitutive di certificazione e dell’atto di notorietà false o mendaci, per effetto di condotte costituenti reato, accertate con sentenza passata in giudicato. In tal caso l’affidamento del privato non è meritevole di tutela.',
+    spiegazione: 'L’art. 21-nonies, comma 2-bis, l. 241/1990 consente l’annullamento d’ufficio anche dopo la scadenza del termine massimo (sei mesi dalla l. 182/2025, prima dodici) quando il provvedimento è stato ottenuto sulla base di false rappresentazioni dei fatti o di dichiarazioni sostitutive di certificazione e dell’atto di notorietà false o mendaci, per effetto di condotte costituenti reato, accertate con sentenza passata in giudicato. In tal caso l’affidamento del privato non è meritevole di tutela.',
   },
   {
     id: 'amm-l1-062',
@@ -951,7 +951,7 @@ export const amministrativoL1: QuizQuestion[] = [
       'Sì, ma solo previa autorizzazione del TAR',
     ],
     rispostaCorretta: 1,
-    spiegazione: 'L’art. 19, comma 4, l. 241/1990 stabilisce che, decorso il termine per l’esercizio del potere inibitorio, l’amministrazione può intervenire solo in presenza delle condizioni previste dall’art. 21-nonies, cioè dei presupposti dell’annullamento d’ufficio, compreso il limite temporale dei dodici mesi. Il potere tardivo assume quindi natura di autotutela e richiede la ponderazione dell’affidamento del segnalante.',
+    spiegazione: 'L’art. 19, comma 4, l. 241/1990 stabilisce che, decorso il termine per l’esercizio del potere inibitorio, l’amministrazione può intervenire solo in presenza delle condizioni previste dall’art. 21-nonies, cioè dei presupposti dell’annullamento d’ufficio, compreso il limite temporale massimo, ridotto a sei mesi dalla l. 182/2025. Il potere tardivo assume quindi natura di autotutela e richiede la ponderazione dell’affidamento del segnalante.',
   },
   {
     id: 'amm-l1-069',

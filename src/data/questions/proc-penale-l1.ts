@@ -1245,7 +1245,7 @@ export const procPenaleL1: QuizQuestion[] = [
       'Novanta giorni, prorogabili per un anno',
     ],
     rispostaCorretta: 2,
-    spiegazione: 'L’art. 267, comma 3, c.p.p. fissa in quindici giorni la durata massima delle operazioni di intercettazione, prorogabile dal giudice con decreto motivato per periodi successivi di quindici giorni, qualora permangano i presupposti dell’autorizzazione. Termini particolari valgono per i procedimenti di criminalità organizzata, dove la durata è di quaranta giorni con proroghe di venti.',
+    spiegazione: 'L’art. 267, comma 3, c.p.p. fissa in quindici giorni la durata massima delle operazioni di intercettazione, prorogabile dal giudice con decreto motivato per periodi successivi di quindici giorni, qualora permangano i presupposti dell’autorizzazione. Termini particolari valgono per i procedimenti di criminalità organizzata, dove la durata è di quaranta giorni con proroghe di venti. Dalla l. 31 marzo 2025, n. 47 la durata complessiva non può però superare quarantacinque giorni, salvo che l’assoluta indispensabilità di un periodo più lungo sia giustificata da elementi specifici e concreti, espressamente motivati; il limite non vale per criminalità organizzata e terrorismo.',
   },
   {
     id: 'prp-l1-090',
