@@ -17,9 +17,12 @@ limite si azzeri.
 - **Il diritto internazionale è quasi tutto fuori programma.** All'esame
   è solo il privato e processuale, ma tre livelli su quattro (186
   domande) sono di diritto internazionale pubblico.
-- **Le «tracce degli anni passati» non sono le tracce vere.** Tre si
-  riferiscono alla sessione 2022, che non ha avuto prove scritte, e
-  almeno una del 2023 non corrisponde alla prova reale.
+- **Le «tracce degli anni passati» non sono le tracce vere.** Delle 12
+  presentate come prove assegnate, nessuna corrisponde a una traccia
+  reale, nemmeno in parte. Tre si riferiscono alla sessione 2022, che non
+  ha avuto prove scritte. Mancano tutte le tracce vere del 2023, 2024 e
+  2025. Dettagli e riassunti delle tracce reali in
+  `docs/audit/fonti/tracce-ufficiali.md`.
 - Corretti: la schermata dell'esame (gli scritti sono il 15 e 16
   dicembre), 18 domande superate da leggi recenti, un buco di sicurezza
   grave e una ventina di difetti del codice.
@@ -48,12 +51,17 @@ Tutti i 382 test passano.
    email di contatto. Poi `npm run legale` per rigenerare le pagine
    pubbliche, che oggi sono anche vecchie (manca la parte sulla
    discussione fra utenti).
-3. **Le tracce d'esame.** O si sostituiscono con i testi ufficiali (sono
-   atti pubblici, si possono riprodurre), o quelle inventate si
-   dichiarano «esercizi». Gli svolgimenti a pagamento sono scritti su
-   quelle inventate: tre dei tredici riguardano la sessione 2022 che
-   non ha avuto scritti. Un agente stava cercando i testi ufficiali: è
-   fermo in attesa del permesso di aprire pagine web.
+3. **Le tracce d'esame.** La schermata dice «le prove scritte degli
+   anni passati», ma nessuna delle 12 lo è. In un'app a pagamento è
+   una pubblicità ingannevole, quindi va corretta prima della
+   pubblicazione. Gli svolgimenti a pagamento (13) sono scritti su
+   queste tracce. Due strade, combinabili:
+   - dichiararle subito «esercizi sul modello della prova» (poco lavoro,
+     gli svolgimenti restano validi);
+   - aggiungere le tracce vere 2023-2025, i cui riassunti sono già
+     pronti. Per i testi integrali vanno autorizzati in rete
+     `www.giustizia.it`, `www.altalex.com`, `www.diritto.it` e
+     `www.giuristaefficace.com`, e gli svolgimenti vanno scritti da capo.
 4. **Accedi con Apple nativo** (`expo-apple-authentication`): Apple
    chiede di revocare il suo token quando si elimina l'account, e con
    l'accesso via web di Supabase non si può.
