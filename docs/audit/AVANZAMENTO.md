@@ -80,17 +80,17 @@ con `npx tsc --noEmit` e `npx jest` verdi.
 - [x] S7. Piccole cose: Home «Riprendi dalla lezione N» senza l'unità;
       il riquadro «Comincia da…» guarda ancora tutte le 12 materie.
 
-### Registro della seconda sessione
+### Registro della seconda sessione (ora italiana)
 
 - **13:51** — Ripresa. Avviati tre revisori: civile-l1, penale-l1,
   proc-civile-l1.
-- **~14:30** — S1 e S2 fatti: le 12 vecchie tracce sono esercizi, in una
+- **~13:55** — S1 e S2 fatti: le 12 vecchie tracce sono esercizi, in una
   sezione a parte; entrano 25 prove reali riassunte (2017-2019 e
   2023-2025). Restano fuori, perché le fonti non concordano, gli atti
   civile e amministrativo 2018, civile e penale 2019, penale 2017. I testi
   integrali non ci sono: la rete dell'ambiente non apre i siti delle fonti.
   Rigenerate le pagine legali pubbliche.
-- **~14:40** — S7 fatto: la Home dice l'unità da cui riprendere, e Home e
+- **~13:58** — S7 fatto: la Home dice l'unità da cui riprendere, e Home e
   Diagnosi guardano solo le materie del programma.
 
 ## Per chi riprende
