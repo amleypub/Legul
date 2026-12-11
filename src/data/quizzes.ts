@@ -59,11 +59,11 @@ export const quizQuestions: QuizQuestion[] = [
       'Se il promittente venditore di un preliminare di vendita rifiuta di stipulare il definitivo, il promissario acquirente può ottenere:',
     opzioni: [
       'Solo la risoluzione del contratto con risarcimento',
-      'Una sentenza che produce gli effetti del contratto non concluso',
       'Solo la restituzione del doppio della caparra',
+      'Una sentenza che produce gli effetti del contratto non concluso',
       'Nulla, perché il preliminare non è vincolante',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 2,
     spiegazione:
       'L’art. 2932 c.c. consente l’esecuzione in forma specifica dell’obbligo di concludere un contratto: la parte adempiente può chiedere al giudice una sentenza costitutiva che produce gli effetti del contratto definitivo non concluso. Restano ferme, in alternativa, la risoluzione per inadempimento con risarcimento o, se era stata versata una caparra confirmatoria, il recesso con ritenzione/doppio della caparra (art. 1385 c.c.).',
   },
@@ -88,12 +88,12 @@ export const quizQuestions: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'La responsabilità ex art. 2043 c.c. presuppone:',
     opzioni: [
-      'Un inadempimento contrattuale',
       'Un fatto doloso o colposo che cagiona ad altri un danno ingiusto',
+      'Un inadempimento contrattuale',
       'Sempre e solo il dolo dell’agente',
       'Un danno anche non ingiusto, purché quantificabile',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 0,
     spiegazione:
       'L’art. 2043 c.c. fonda la responsabilità extracontrattuale (aquiliana): qualunque fatto doloso o colposo che cagiona ad altri un danno ingiusto obbliga colui che ha commesso il fatto a risarcire il danno. L’ingiustizia del danno (lesione di un interesse giuridicamente rilevante) è elemento costitutivo; l’azione si prescrive in cinque anni ex art. 2947 c.c., a differenza della responsabilità contrattuale (art. 1218 c.c., dieci anni).',
   },
@@ -121,12 +121,12 @@ export const quizQuestions: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'In materia di delitti, la punibilità a titolo di colpa:',
     opzioni: [
-      'È la regola generale',
       'È ammessa solo nei casi espressamente previsti dalla legge',
+      'È la regola generale',
       'È sempre esclusa',
       'Dipende dalla gravità del danno',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 0,
     spiegazione:
       'L’art. 42, comma 2, c.p. stabilisce che nessuno può essere punito per un fatto preveduto dalla legge come delitto se non l’ha commesso con dolo, salvi i casi di delitto preterintenzionale o colposo espressamente preveduti dalla legge. Il dolo è quindi il criterio ordinario di imputazione soggettiva dei delitti; nelle contravvenzioni, invece, si risponde indifferentemente a titolo di dolo o di colpa (art. 42, comma 4, c.p.).',
   },
@@ -137,11 +137,11 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'Il tentativo punibile richiede:',
     opzioni: [
       'Qualsiasi atto preparatorio',
-      'Atti idonei, diretti in modo non equivoco a commettere un delitto',
       'La sola intenzione di delinquere',
       'Il verificarsi parziale dell’evento',
+      'Atti idonei, diretti in modo non equivoco a commettere un delitto',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 3,
     spiegazione:
       'Ex art. 56 c.p., risponde di delitto tentato chi compie atti idonei, diretti in modo non equivoco a commettere un delitto, se l’azione non si compie o l’evento non si verifica. Servono dunque sia l’idoneità (valutata ex ante) sia l’univocità degli atti: la mera intenzione o gli atti preparatori equivoci non bastano. Il tentativo non è configurabile nei delitti colposi né, per espressa limitazione ai "delitti", nelle contravvenzioni.',
   },
@@ -152,13 +152,13 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'La legittima difesa (art. 52 c.p.) richiede, tra l’altro:',
     opzioni: [
       'Solo l’attualità del pericolo',
-      'La proporzione tra difesa e offesa',
       'La fuga preventiva dell’aggredito',
+      'La proporzione tra difesa e offesa',
       'Un’aggressione necessariamente armata',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 2,
     spiegazione:
-      'L’art. 52 c.p. scrimina chi ha commesso il fatto per esservi stato costretto dalla necessità di difendere un diritto proprio o altrui contro il pericolo attuale di un’offesa ingiusta, sempre che la difesa sia proporzionata all’offesa. Occorrono dunque: pericolo attuale, offesa ingiusta, necessità della difesa e proporzione. Il superamento colposo dei limiti integra l’eccesso colposo ex art. 55 c.p.',
+      'L’art. 52 c.p. scrimina chi ha commesso il fatto per esservi stato costretto dalla necessità di difendere un diritto proprio o altrui contro il pericolo attuale di un’offesa ingiusta, sempre che la difesa sia proporzionata all’offesa. Occorrono dunque: pericolo attuale, offesa ingiusta, necessità della difesa e proporzione. Il superamento colposo dei limiti integra l’eccesso colposo ex art. 55 c.p. Nella difesa domiciliare la proporzione è presunta, nei casi previsti dai commi 2-4 dell’art. 52 c.p. (come modificati dalla l. 36/2019).',
   },
   {
     id: 'pen-4',
@@ -166,12 +166,12 @@ export const quizQuestions: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Ciò che distingue la rapina dal furto è:',
     opzioni: [
-      'Il valore della cosa sottratta',
       'L’uso di violenza alla persona o minaccia',
+      'Il valore della cosa sottratta',
       'Il luogo di commissione del fatto',
       'La destinazione del profitto',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 0,
     spiegazione:
       'Il furto (art. 624 c.p.) consiste nell’impossessarsi della cosa mobile altrui sottraendola al detentore, per trarne profitto. La rapina (art. 628 c.p.) aggiunge la violenza alla persona o la minaccia, impiegata per impossessarsi della cosa (rapina propria) o, subito dopo la sottrazione, per assicurarsi il possesso o l’impunità (rapina impropria). La violenza sulla persona è quindi l’elemento specializzante.',
   },
@@ -201,7 +201,7 @@ export const quizQuestions: QuizQuestion[] = [
     opzioni: ['5.000 euro', '10.000 euro', '25.000 euro', '50.000 euro'],
     rispostaCorretta: 1,
     spiegazione:
-      'Ai sensi dell’art. 7 c.p.c., come modificato dalla riforma della magistratura onoraria (d.lgs. 116/2017, efficace dal 31 ottobre 2021), il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a 10.000 euro. Per le cause di risarcimento del danno da circolazione di veicoli e natanti il limite è di 25.000 euro.',
+      'Ai sensi dell’art. 7 c.p.c., nel testo vigente, il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a 10.000 euro; per le cause di risarcimento del danno da circolazione di veicoli e natanti il limite è di 25.000 euro. L’ulteriore aumento delle soglie previsto dalla riforma della magistratura onoraria (d.lgs. 116/2017) è stato rinviato più volte e non è ancora in vigore.',
   },
   {
     id: 'pc-2',
@@ -237,11 +237,11 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'Secondo la regola generale sull’onere della prova:',
     opzioni: [
       'Il giudice deve ricercare d’ufficio tutte le prove',
-      'Chi vuol far valere un diritto in giudizio deve provare i fatti che ne costituiscono il fondamento',
       'Spetta sempre al convenuto provare l’inesistenza del diritto',
       'Le prove possono essere solo documentali',
+      'Chi vuol far valere un diritto in giudizio deve provare i fatti che ne costituiscono il fondamento',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 3,
     spiegazione:
       'L’art. 2697 c.c. pone la regola cardine: chi vuol far valere un diritto in giudizio deve provare i fatti che ne costituiscono il fondamento; chi eccepisce l’inefficacia di tali fatti, ovvero che il diritto si è modificato o estinto, deve provare i fatti su cui l’eccezione si fonda. Nel processo civile vige il principio dispositivo (art. 115 c.p.c.): il giudice decide iuxta alligata et probata.',
   },
@@ -252,11 +252,11 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'Il ricorso per cassazione consente:',
     opzioni: [
       'Un riesame completo del merito della causa',
-      'Solo un controllo di legittimità nei casi previsti dall’art. 360 c.p.c.',
       'La rinnovazione dell’istruttoria',
       'La proposizione di nuove domande',
+      'Solo un controllo di legittimità nei casi previsti dall’art. 360 c.p.c.',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 3,
     spiegazione:
       'La Corte di cassazione è giudice di legittimità: il ricorso è ammesso solo per i motivi tassativi dell’art. 360 c.p.c. (motivi di giurisdizione, violazione di norme sulla competenza, violazione o falsa applicazione di norme di diritto, nullità della sentenza o del procedimento, omesso esame di un fatto decisivo discusso tra le parti). Non è consentito un nuovo apprezzamento dei fatti né sono ammesse nuove domande o prove.',
   },
@@ -268,12 +268,12 @@ export const quizQuestions: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'L’applicazione di una misura cautelare personale richiede:',
     opzioni: [
-      'La sola gravità del reato contestato',
       'Gravi indizi di colpevolezza ed esigenze cautelari',
+      'La sola gravità del reato contestato',
       'La confessione dell’indagato',
       'La richiesta della persona offesa',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 0,
     spiegazione:
       'Gli artt. 273 e 274 c.p.p. richiedono due presupposti concorrenti: i gravi indizi di colpevolezza (fumus commissi delicti) e almeno una delle esigenze cautelari (pericolo di inquinamento probatorio, pericolo di fuga, pericolo di reiterazione del reato). Vale inoltre il principio di proporzionalità e adeguatezza (art. 275 c.p.p.): la custodia in carcere è extrema ratio.',
   },
@@ -295,11 +295,11 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'Il "patteggiamento" (applicazione della pena su richiesta) è ammesso quando la pena da applicare:',
     opzioni: [
       'Non supera 2 anni',
-      'Non supera 5 anni, sola o congiunta a pena pecuniaria',
       'Non supera 10 anni',
       'È di qualunque entità',
+      'Non supera 5 anni, sola o congiunta a pena pecuniaria',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 3,
     spiegazione:
       'Ai sensi dell’art. 444 c.p.p., imputato e pubblico ministero possono chiedere l’applicazione di una pena sostitutiva o pecuniaria, ovvero di una pena detentiva che, tenuto conto delle circostanze e ridotta fino a un terzo, non superi cinque anni, sola o congiunta a pena pecuniaria. Per il c.d. patteggiamento allargato (pena tra 2 e 5 anni) sono previste esclusioni soggettive e oggettive (comma 1-bis).',
   },
@@ -311,7 +311,7 @@ export const quizQuestions: QuizQuestion[] = [
     opzioni: ['Della metà', 'Di un terzo', 'Di un quarto', 'Di due terzi'],
     rispostaCorretta: 1,
     spiegazione:
-      'L’art. 442, comma 2, c.p.p. prevede che, in caso di condanna all’esito del giudizio abbreviato, la pena sia diminuita di un terzo per i delitti e della metà per le contravvenzioni. All’ergastolo è sostituita la reclusione di anni trenta. Il rito comporta la decisione allo stato degli atti, con rinuncia al contraddittorio dibattimentale nella formazione della prova.',
+      'L’art. 442, comma 2, c.p.p. prevede che, in caso di condanna all’esito del giudizio abbreviato, la pena sia diminuita di un terzo per i delitti e della metà per le contravvenzioni. All’ergastolo è sostituita la reclusione di anni trenta. Dopo la riforma Cartabia, se né l’imputato né il difensore impugnano la sentenza, la pena è ulteriormente ridotta di un sesto dal giudice dell’esecuzione (art. 442, comma 2-bis, c.p.p.). Il rito comporta la decisione allo stato degli atti, con rinuncia al contraddittorio dibattimentale nella formazione della prova.',
   },
   {
     id: 'pp-5',
@@ -320,11 +320,11 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'Prima dell’interrogatorio, la persona sottoposta alle indagini deve essere avvertita che:',
     opzioni: [
       'Ha l’obbligo di rispondere secondo verità a ogni domanda',
-      'Ha facoltà di non rispondere ad alcuna domanda',
       'Non può avvalersi del difensore',
+      'Ha facoltà di non rispondere ad alcuna domanda',
       'Le sue dichiarazioni resteranno sempre segrete',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 2,
     spiegazione:
       'L’art. 64, comma 3, c.p.p. impone, a pena di inutilizzabilità delle dichiarazioni, di avvertire l’interrogato che ha facoltà di non rispondere ad alcuna domanda (salvo l’obbligo di dichiarare le proprie generalità), che le sue dichiarazioni potranno essere utilizzate nei suoi confronti e che, se renderà dichiarazioni su fatti concernenti la responsabilità di altri, assumerà l’ufficio di testimone rispetto a tali fatti. È espressione del principio nemo tenetur se detegere.',
   },
@@ -338,7 +338,7 @@ export const quizQuestions: QuizQuestion[] = [
     opzioni: ['30 giorni', '60 giorni', '90 giorni', '120 giorni'],
     rispostaCorretta: 1,
     spiegazione:
-      'L’art. 29 del codice del processo amministrativo (d.lgs. 104/2010) fissa per l’azione di annullamento il termine di decadenza di sessanta giorni, decorrente dalla notificazione, comunicazione o piena conoscenza del provvedimento. Termini diversi valgono per altre azioni: ad esempio 120 giorni per il ricorso avverso il silenzio... e il rito appalti prevede il dimezzamento a trenta giorni (art. 120 c.p.a.).',
+      'L’art. 29 del codice del processo amministrativo (d.lgs. 104/2010) fissa per l’azione di annullamento il termine di decadenza di sessanta giorni, decorrente dalla notificazione, comunicazione o piena conoscenza del provvedimento. Termini diversi valgono per altre azioni: l’azione avverso il silenzio può proporsi finché dura l’inadempimento e comunque entro un anno dalla scadenza del termine per provvedere (art. 31, comma 2, c.p.a.), l’azione autonoma di risarcimento entro centoventi giorni (art. 30, comma 3, c.p.a.), mentre nel rito appalti il termine per ricorrere è di trenta giorni (art. 120 c.p.a.).',
   },
   {
     id: 'amm-2',
@@ -346,12 +346,12 @@ export const quizQuestions: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Con la SCIA (segnalazione certificata di inizio attività), l’attività segnalata:',
     opzioni: [
-      'Può iniziare solo dopo 30 giorni',
       'Può iniziare dalla data di presentazione della segnalazione',
+      'Può iniziare solo dopo 30 giorni',
       'Richiede comunque un provvedimento espresso',
       'È subordinata a un parere del Consiglio di Stato',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 0,
     spiegazione:
       'Ai sensi dell’art. 19 della l. 241/1990, l’attività oggetto di SCIA può essere iniziata dalla data della presentazione della segnalazione all’amministrazione competente. L’amministrazione conserva poteri di controllo successivo: entro sessanta giorni (trenta in materia edilizia) può adottare provvedimenti di divieto di prosecuzione e di rimozione degli effetti, salva la possibilità di conformare l’attività alla normativa vigente.',
   },
@@ -362,11 +362,11 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'Il silenzio-assenso ex art. 20 l. 241/1990 comporta che:',
     opzioni: [
       'Il silenzio della P.A. equivale sempre a rigetto',
-      'Nei procedimenti a istanza di parte, decorso il termine, il silenzio equivale ad accoglimento',
       'Il privato deve diffidare la P.A. prima di agire',
       'Il provvedimento si intende annullato',
+      'Nei procedimenti a istanza di parte, decorso il termine, il silenzio equivale ad accoglimento',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 3,
     spiegazione:
       'L’art. 20 della l. 241/1990 prevede che nei procedimenti a istanza di parte il silenzio dell’amministrazione, protratto oltre il termine di conclusione del procedimento, equivale a provvedimento di accoglimento, senza necessità di ulteriori istanze o diffide. La regola non si applica ai casi esclusi dal comma 4 (patrimonio culturale e paesaggistico, ambiente, difesa nazionale, salute, ecc.), nei quali il silenzio-inadempimento è impugnabile ex artt. 31 e 117 c.p.a.',
   },
@@ -376,12 +376,12 @@ export const quizQuestions: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'La giurisdizione generale di legittimità del giudice amministrativo ha ad oggetto:',
     opzioni: [
-      'I diritti soggettivi',
       'Gli interessi legittimi',
+      'I diritti soggettivi',
       'Solo i diritti patrimoniali',
       'Qualsiasi controversia con la P.A.',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 0,
     spiegazione:
       'Il riparto di giurisdizione si fonda sulla causa petendi: al giudice ordinario spettano le controversie su diritti soggettivi, al giudice amministrativo quelle su interessi legittimi (artt. 24, 103 e 113 Cost.; art. 7 c.p.a.). Nelle materie di giurisdizione esclusiva, indicate dalla legge (art. 133 c.p.a.), il G.A. conosce anche dei diritti soggettivi. La Cassazione a Sezioni Unite decide sulle questioni di giurisdizione.',
   },
@@ -392,11 +392,11 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'Il diritto di accesso ai documenti amministrativi (l. 241/1990) spetta:',
     opzioni: [
       'A chiunque, senza alcuna condizione',
-      'A chi ha un interesse diretto, concreto e attuale, corrispondente a una situazione giuridicamente tutelata',
       'Solo alle pubbliche amministrazioni',
+      'A chi ha un interesse diretto, concreto e attuale, corrispondente a una situazione giuridicamente tutelata',
       'Solo a chi è parte di un giudizio pendente',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 2,
     spiegazione:
       'L’art. 22 della l. 241/1990 riconosce il diritto di accesso documentale agli interessati, cioè ai soggetti che abbiano un interesse diretto, concreto e attuale, corrispondente a una situazione giuridicamente tutelata e collegata al documento richiesto. Diverso è l’accesso civico generalizzato (FOIA, d.lgs. 33/2013), che spetta a chiunque senza obbligo di motivazione, ma con limiti a tutela di interessi pubblici e privati.',
   },
@@ -415,7 +415,7 @@ export const quizQuestions: QuizQuestion[] = [
     ],
     rispostaCorretta: 1,
     spiegazione:
-      'L’art. 13, comma 4, della l. 247/2012 e l’art. 25 del codice deontologico forense vietano i patti con i quali l’avvocato percepisca come compenso, in tutto o in parte, una quota del bene oggetto della prestazione o della ragione litigiosa. È invece consentito pattuire compensi parametrati al valore dell’affare o a percentuale su quanto si prevede possa giovarsene il cliente (palmario), purché non si traduca in una partecipazione al bene conteso.',
+      'L’art. 13, comma 4, della l. 247/2012 e l’art. 25 del codice deontologico forense vietano i patti con i quali l’avvocato percepisca come compenso, in tutto o in parte, una quota del bene oggetto della prestazione o della ragione litigiosa. È invece consentito pattuire compensi a percentuale sul valore dell’affare o su quanto si prevede possa giovarsene il destinatario della prestazione (art. 13, comma 3, l. 247/2012), purché non si traduca in una partecipazione al bene conteso.',
   },
   {
     id: 'deo-2',
@@ -423,12 +423,12 @@ export const quizQuestions: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Il segreto professionale per l’avvocato è:',
     opzioni: [
-      'Una semplice facoltà',
       'Un dovere, anche dopo la cessazione del mandato',
+      'Una semplice facoltà',
       'Un obbligo limitato ai processi penali',
       'Derogabile su richiesta del giudice civile',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 0,
     spiegazione:
       'L’art. 13 del codice deontologico forense (e l’art. 6 l. 247/2012) impone all’avvocato di mantenere il segreto e il massimo riserbo sull’attività prestata e sulle informazioni fornite dal cliente, anche dopo la conclusione del mandato o la rinuncia allo stesso. Sul piano processuale, l’avvocato può astenersi dal testimoniare (art. 200 c.p.p.; art. 249 c.p.c.) e la violazione del segreto può integrare il reato di cui all’art. 622 c.p.',
   },
@@ -439,11 +439,11 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'L’avvocato può assumere un incarico contro un proprio cliente attuale?',
     opzioni: [
       'Sì, sempre',
-      'No, deve astenersi in caso di conflitto di interessi',
       'Sì, se le cause riguardano materie diverse',
       'Solo previo pagamento di una penale',
+      'No, deve astenersi in caso di conflitto di interessi',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 3,
     spiegazione:
       'L’art. 24 del codice deontologico forense impone all’avvocato di astenersi dal prestare attività professionale quando questa possa determinare un conflitto con gli interessi della parte assistita o del cliente, o interferire con lo svolgimento di altro incarico anche non professionale. Il dovere sussiste anche se il conflitto è solo potenziale e si estende ai componenti dello studio e agli associati.',
   },
@@ -454,11 +454,11 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'La pubblicità informativa dell’avvocato è:',
     opzioni: [
       'Vietata in ogni forma',
-      'Consentita se trasparente, veritiera e non comparativa né suggestiva',
       'Libera senza alcun limite',
+      'Consentita se trasparente, veritiera e non comparativa né suggestiva',
       'Consentita solo su carta stampata',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 2,
     spiegazione:
       'Ai sensi dell’art. 10 l. 247/2012 e dell’art. 35 del codice deontologico forense, è consentita la pubblicità informativa sull’attività professionale, sulle specializzazioni e sui titoli, con ogni mezzo, purché le informazioni siano trasparenti, veritiere, corrette e non siano comparative con altri professionisti, equivoche, ingannevoli, denigratorie, suggestive o che richiamino clienti in modo non conforme al decoro della professione.',
   },
@@ -469,11 +469,11 @@ export const quizQuestions: QuizQuestion[] = [
     domanda: 'L’avvocato può mettersi in contatto diretto con la controparte che sia assistita da un collega?',
     opzioni: [
       'Sì, liberamente',
-      'No, di regola deve rivolgersi al collega che la assiste',
       'Sì, ma solo per telefono',
       'Solo se la causa è già iniziata',
+      'No, di regola deve rivolgersi al collega che la assiste',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 3,
     spiegazione:
       'L’art. 41 del codice deontologico forense vieta all’avvocato di mettersi in contatto diretto con la controparte che sappia assistita da altro collega, salvo che il collega ne sia informato o vi consenta e salvi i casi particolari (come la richiesta di adempimenti ai quali la controparte è tenuta per legge). La violazione comporta responsabilità disciplinare, a tutela della lealtà tra colleghi e del diritto di difesa.',
   },
