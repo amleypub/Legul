@@ -188,3 +188,186 @@ Fonti CM1-CM8:
 Controllate e già allineate sul CCII: comm-l1-048 (composizione negoziata), comm-l2-052 (soglie degli accordi), comm-l2-053 (PRO), comm-l2-054 e comm-l2-055 (misure protettive e contratti pendenti), comm-l2-056 (creditori pubblici qualificati), comm-l2-058 e comm-l4-030 (esdebitazione), comm-l3-047 (concordato semplificato), comm-l4-022 (transazione fiscale e IVA). Il commento in testa a `commerciale-l1.ts` cita già il d.lgs. 136/2024 come ultima modifica, ed è esatto per le modifiche di sostanza.
 
 ---
+
+## 4. Diritto del lavoro
+
+### 4.1 Novità
+
+| # | Atto | Entrata in vigore | Che cosa cambia | Affidabilità |
+|---|---|---|---|---|
+| L1 | **L. 13 dicembre 2024, n. 203** («collegato lavoro»), GU del 28.12.2024 | **12.1.2025** | **Dimissioni per fatti concludenti** (art. 19, nuovo co. 7-bis dell'art. 26 d.lgs. 151/2015): l'assenza ingiustificata oltre il termine del CCNL o, in mancanza, oltre **quindici giorni**, comunicata dal datore all'Ispettorato, risolve il rapporto per volontà del lavoratore (niente NASpI), salvo prova dell'impossibilità di comunicare. **Prova nel contratto a termine** (art. 7, co. 2, d.lgs. 104/2022): un giorno di prova ogni quindici di calendario, non meno di 2 giorni e non più di **15** (contratti fino a sei mesi) o **30** (da sei a dodici mesi); i CCNL possono derogare solo in meglio. **Lavoro agile**: comunicazione telematica entro **cinque giorni** dall'avvio o dalla modifica. Lavoro **stagionale** (art. 11: nozione non più limitata all'elenco del d.P.R.), **somministrazione** (nuove esclusioni dai limiti), conciliazioni telematiche. Circolare del Ministero del lavoro n. 6/2025. | [CONFERMATO] su data e dimissioni; [PROBABILE] sul periodo di prova («un giorno ogni quindici» da una sola fonte in sessione, ma noto) |
+| L2 | **D.l. 16 settembre 2024, n. 131** («salva-infrazioni»), conv. **l. 14 novembre 2024, n. 166** | 17.9.2024 | **Art. 28, co. 2, d.lgs. 81/2015** (termine illegittimo): resta l'indennità da 2,5 a 12 mensilità, ma il giudice può liquidarne una **maggiore se il lavoratore prova un maggior danno**; **abrogato il co. 3** (dimezzamento in presenza di CCNL con clausole di stabilizzazione). **Art. 36 d.lgs. 165/2001** (pubblico impiego): per l'abuso di contratti a termine indennità predeterminata (secondo le fonti **da 4 a 24 mensilità**), salvo prova del maggior danno; resta il divieto di conversione. | [CONFERMATO] sull'art. 28; [PROBABILE] sulla misura 4-24 dell'art. 36 |
+| L3 | **Corte cost. sent. n. 22/2024** | n.a. | Illegittimo per eccesso di delega l'**art. 2, co. 1, d.lgs. 23/2015** limitatamente alla parola «espressamente»: la reintegrazione piena vale per **tutte le nullità** del licenziamento previste dalla legge. | [CONFERMATO] (già nella banca) |
+| L4 | **Corte cost. sent. n. 128/2024** e **n. 129/2024** (depositate il 16.7.2024) | n.a. | **128**: illegittimo l'art. 3, co. 2, d.lgs. 23/2015 nella parte in cui non prevede la **reintegrazione** per il **giustificato motivo oggettivo** con **fatto materiale insussistente** (il solo repêchage resta indennitario). **129**: non fondata la questione sull'art. 3, co. 2, con **interpretazione adeguatrice**: se il CCNL punisce quella specifica condotta con una **sanzione conservativa**, spetta la reintegrazione attenuata anche nel regime delle tutele crescenti. | [CONFERMATO] |
+| L5 | **Corte cost. sent. n. 118/2025** (decisa il 23.6, depositata il 21.7.2025), su rimessione del Tribunale di Livorno | n.a. | Illegittimo l'**art. 9, co. 1, d.lgs. 23/2015** nella parte in cui fissa per i **piccoli datori** (sotto le soglie dell'art. 18) il **tetto di sei mensilità**. Resta il **dimezzamento** degli importi; cade il tetto. Secondo alcuni commenti la forbice diventa 3-18 mensilità (da verificare sul dispositivo). | [CONFERMATO] sull'illegittimità del tetto (scheda ufficiale e più commenti); [PROBABILE] sulla forbice |
+| L6 | **Referendum abrogativi dell'8-9 giugno 2025** (quattro quesiti sul lavoro: tutele crescenti, tetto per le piccole imprese nell'art. 8 l. 604/1966, causali dei contratti a termine, responsabilità solidale negli appalti) | n.a. | **Quorum non raggiunto**: le norme restano in vigore. | [CONFERMATO] (già nella banca) |
+| L7 | **Contratti a termine, causali individuate dalle parti** (art. 19, co. 1, lett. b, d.lgs. 81/2015): termine prorogato al 31.12.2025 dal d.l. 202/2024 e poi al **31.12.2026** dall'art. 14, co. 6-bis, d.l. 95/2025, conv. l. 8 agosto 2025, n. 118 | fino al 31.12.2026 | Oltre i dodici mesi, in mancanza di causali nei CCNL, le parti possono ancora individuare esigenze tecniche, organizzative o produttive fino al 31.12.2026. Al 11.12.2026 non risulta una nuova proroga. | [CONFERMATO] |
+| L8 | **D.l. 30 aprile 2026, n. 62** («decreto Primo maggio»), conv. **l. 25 giugno 2026, n. 112** (in vigore dal 28.6.2026) | 1.5.2026 | **Salario giusto**: il trattamento economico complessivo dei CCNL stipulati dalle organizzazioni comparativamente più rappresentative diventa il parametro della retribuzione «giusta», condizione per gli incentivi; meccanismi per i ritardi nei rinnovi; archivio dei contratti aziendali e territoriali. **Rider** (art. 12): **presunzione relativa di subordinazione** quando la piattaforma organizza e controlla il lavoro con strumenti digitali o algoritmici; obblighi di conservazione dei dati (art. 13); divieto di decisioni solo automatizzate su sospensione o chiusura dell'account. | [PROBABILE] (Normattiva, dossier Camera e commenti; numerazione degli articoli da verificare) |
+| L9 | **D.lgs. 2 novembre 2026, n. 208** (recepisce la dir. (UE) 2024/2831 sul **lavoro mediante piattaforme digitali**), GU n. 266 del 14.11.2026 | **2.12.2026** | **Presunzione legale di subordinazione** tra piattaforma e persona che lavora tramite essa (art. 5), con regime transitorio (per i rapporti in corso vale solo per il periodo successivo); **gestione algoritmica** sotto controllo (informazione, supervisione umana, divieti). Resta la presunzione specifica per i rider del d.l. 62/2026. | [CONFERMATO] su atto e date (sito del Ministero del lavoro, GU); [PROBABILE] sull'ambito della presunzione |
+| L10 | **D.lgs. 7 maggio 2026, n. 96** (recepisce la dir. (UE) 2023/970 sulla **trasparenza retributiva**), GU n. 125 dell'1.6.2026 | **7.6.2026** | Obblighi di trasparenza retributiva in fase di selezione e nel rapporto, rendicontazione del divario retributivo di genere (prima scadenza 7.6.2027 per i datori con almeno 150 dipendenti), valutazione congiunta dei divari ingiustificati, **inversione dell'onere della prova** nelle controversie. Si applica ai datori pubblici e privati. | [CONFERMATO] |
+| L11 | **L. 15 maggio 2025, n. 76** (partecipazione dei lavoratori, attuazione dell'**art. 46 Cost.**), GU n. 120 del 26.5.2025 | 10.6.2025 | Partecipazione **gestionale** (lavoratori nel consiglio di sorveglianza o di amministrazione, artt. 3-4), **economica e finanziaria** (distribuzione di almeno il 10% degli utili con imposta sostitutiva, art. 5), organizzativa e consultiva, per lo più rimessa alla contrattazione collettiva. | [CONFERMATO] |
+| L12 | **D.l. 31 ottobre 2025, n. 159** (salute e sicurezza sul lavoro), conv. l. 198/2025 | 1.11.2025 | **Badge di cantiere** con codice univoco anticontraffazione per le imprese in appalto e subappalto (operativo dopo il decreto attuativo); nuove decurtazioni della **patente a crediti** (art. 27 d.lgs. 81/2008, introdotto dal d.l. 19/2024 e in vigore dal 1.10.2024); più controlli e sanzioni. | [PROBABILE] |
+| L13 | **Corte cost. sent. n. 115/2025** (depositata il 21.7.2025) | effetti dal 24.7.2025 (messaggio INPS n. 2450/2025) | Illegittimo l'**art. 27-bis d.lgs. 151/2001** nella parte in cui non riconosce il **congedo di paternità obbligatorio** (10 giorni, 20 per parto plurimo) alla **madre intenzionale** in una coppia di donne risultanti genitori nei registri dello stato civile. | [CONFERMATO] |
+| L14 | **CGUE, Grande Sezione, 11.11.2025, C-19/23, *Danimarca c. Parlamento e Consiglio*** | n.a. | La **direttiva (UE) 2022/2041 sui salari minimi** resta valida, ma sono **annullati** l'art. 5, par. 2 (elementi che gli Stati con salario minimo legale devono considerare), il richiamo a essi nell'art. 5, par. 1, e la parte finale del par. 3: ingerenza diretta nella determinazione delle retribuzioni (art. 153, par. 5, TFUE). | [CONFERMATO] |
+| L15 | **Cass. SU 26.8.2025, n. 23876** | n.a. | Se il termine è dichiarato nullo e il rapporto convertito *ab origine*, l'**indennità di disoccupazione** percepita **non va restituita** all'INPS ed è cumulabile con l'indennità risarcitoria. | [PROBABILE] |
+| L16 | **Cass. SU 18.7.2026, n. 23486** | n.a. | L'**incapacità naturale** del lavoratore non sospende il termine di 60 giorni per impugnare il licenziamento (art. 6 l. 604/1966): la comunicazione si presume conosciuta quando giunge all'indirizzo; escluso l'art. 428 c.c. Le SU segnalano il possibile dubbio di costituzionalità. | [PROBABILE] |
+
+Fonti L1-L16:
+- L. 203/2024: https://www.assolombarda.it/servizi/lavoro-e-previdenza/informazioni/pubblicato-in-gu-il-collegato-lavoro ; https://www.ipsoa.it/documents/quotidiano/2025/01/10/collegato-lavoro-novita-operative-12-gennaio ; https://lavoro.gov.it/notizie/pagine/ddl-lavoro-le-principali-misure
+- D.l. 131/2024: https://www.lavoro.gov.it/notizie/pagine/modifiche-alla-disciplina-sanzionatoria-dellabuso-di-utilizzo-dei-contratti-termine ; https://www.ipsoa.it/documents/quotidiano/2024/11/15/contratti-termine-illegittimi-limiti-risarcimento-danni-casi-impatti ; https://ance.it/2024/09/dl-salva-infrazioni-modifiche-alla-disciplina-in-materia-di-risarcimento-per-contratto-a-termine-illegittimo/
+- Corte cost. 128 e 129/2024: https://www.cortecostituzionale.it/scheda-pronuncia/2024/129 ; https://www.gazzettaufficiale.it/eli/id/2024/07/17/T-240129/s1
+- Corte cost. 118/2025: https://www.cortecostituzionale.it/stampa-pdf-pronuncia/2025/118 ; https://www.bdo.it/it-it/insights-it/law/lawalert/incostituzionale-il-tetto-di-6-mensilita-per-licenziamenti-piccole-imprese ; https://studioargari.it/licenziamenti-illegittimi-nelle-piccole-imprese-la-sentenza-n-118-2025-della-corte-costituzionale-e-le-nuove-prospettive-indennitarie/
+- Causali: https://www.studiocerbone.com/contratti-a-termine-e-causali-individuati-dalle-parti-la-proroga-al-31-dicembre-2026-nel-decreto-economia-convertito-in-legge-n-118-2025/ ; https://www.eutekne.info/Sezioni/Art_1134475_il_31_dicembre_stop_alle_causali_individuali_nei_contratti_a_termine.aspx
+- D.l. 62/2026: https://www.normattiva.it/eli/id/2026/04/30/26G00082/ORIGINAL ; https://temi.camera.it/leg19/provvedimento/a-c-2700-salario-giusto-incentivi-all-occupazione-e-contrasto-al-caporalato-digitale.html ; https://edotto.com/articolo/lavoro-salario-giusto-e-rider-nuove-regole-e-tutele
+- D.lgs. 208/2026: https://lavoro.gov.it/notizie/pagine/lavoro-su-piattaforme-recepita-la-direttiva-ue ; https://www.ecnews.it/lavoro/rapporto-di-lavoro/gestione-del-rapporto/lavoro-digitale-dal-2-dicembre-nuove-tutele-e-obblighi-per-le-piattaforme/
+- D.lgs. 96/2026: https://www.normattiva.it/eli/id/2026/06/01/26G00112/ORIGINAL ; https://www.ipsoa.it/documents/quotidiano/2026/06/03/trasparenza-retributiva-parita-nuove-regole-vigore-7-giugno
+- L. 76/2025: https://www.normattiva.it/eli/id/2025/05/26/25G00081/CONSOLIDATED ; https://temi.camera.it/leg19/provvedimento/disposizioni-in-materia-di-partecipazione-dei-lavoratori-al-capitale-alla-gestione-e-ai-risultati-dell-impresa-a-c-1573-a-e-abb.html
+- D.l. 159/2025: https://pg-perugia.giustizia.it/cmsresources/cms/documents/L%20159%202025%20salute%20sicurezza%20luoghi%20lavoro.pdf ; https://www.ipsoa.it/documents/quotidiano/2026/02/12/sicurezza-lavoro-aumentano-controlli-sanzioni-obblighi-imprese
+- Corte cost. 115/2025: https://www.cortecostituzionale.it/scheda-pronuncia/2025/115 ; https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.08.coppie-omogenitoriali-femminili-novit-per-il-congedo-di-paternit-obbligatorio.html
+- C-19/23: https://curia.europa.eu/site/upload/docs/application/pdf/2025-11/cp250136it.pdf
+- SU 23876/2025 e 23486/2026: https://ntplusdiritto.ilsole24ore.com/art/termine-nullo-e-risarcimento-disoccupazione-non-va-comunque-restituita-AHr7vALC ; https://www.cortedicassazione.it/resources/cms/documents/23486_07_2026_civ_oscuramento_noindex.pdf
+
+### 4.2 Domande toccate
+
+| id | Priorità | Novità | Motivo |
+|---|---|---|---|
+| lav-l4-043 | **A** | L5 | La risposta corretta dice che per le piccole imprese il d.lgs. 23/2015 «prevede indennità dimezzate **con un tetto massimo**», e la spiegazione ripete che l'art. 9 «fissa un tetto». Dopo **Corte cost. 118/2025** il tetto di sei mensilità è caduto: resta solo il dimezzamento. Va riscritta (la parte sul referendum resta giusta). |
+| lav-l2-010 | **A** | L2 | La risposta corretta dice che l'indennità da 2,5 a 12 mensilità «**ristora per intero** il pregiudizio» e la spiegazione aggiunge il **dimezzamento** in presenza di CCNL. Dopo il d.l. 131/2024 il giudice può liquidare di più se il lavoratore prova un **maggior danno**, e il co. 3 (dimezzamento) è **abrogato**. |
+| lav-l4-008 | B | L2 | Corretta su SU 5072/2016, ma oggi l'art. 36 d.lgs. 165/2001 fissa direttamente l'indennità per l'abuso di contratti a termine nella PA (d.l. 131/2024). La spiegazione va aggiornata; la domanda insegna un criterio giurisprudenziale ormai sostituito dalla legge. |
+| lav-l2-029 | B | L2 | Corretta. La spiegazione richiama ancora il criterio di SU 5072/2016 (indennità dell'art. 32 l. 183/2010): aggiornare con il nuovo art. 36. |
+| lav-l2-041 | B | L1 | Corretta in principio («proporzionato»), ma dal 12.1.2025 la legge fissa la misura: un giorno ogni quindici di calendario, minimo 2, massimo 15 o 30 giorni. Spiegazione da aggiornare (cita solo il d.lgs. 104/2022). |
+| lav-l2-045 | B | L8, L9 | Corretta ma incompleta: oggi per i rider vale una **presunzione relativa di subordinazione** (d.l. 62/2026) e, dal 2.12.2026, una presunzione generale per il lavoro su piattaforma (d.lgs. 208/2026). |
+| lav-l4-011 | B | L14 | Corretta nella sostanza. Aggiungere che la CGUE (C-19/23) ha annullato gli elementi vincolanti dell'art. 5, par. 2, per gli Stati con salario minimo legale. |
+| lav-l1-009 | B | L8 | Corretta. Si può aggiungere il «salario giusto» del d.l. 62/2026 (parametro dei CCNL più rappresentativi). |
+| lav-l2-057 | B | L13 | Corretta. Aggiungere Corte cost. 115/2025 (congedo di paternità alla madre intenzionale). |
+| lav-l4-014 | B | L12 | Corretta. Aggiungere il d.l. 159/2025 (badge di cantiere, nuove decurtazioni) e la decorrenza 1.10.2024. |
+| lav-l1-024 | B | L7 | Corretta. La formula «nei termini consentiti dalla normativa vigente» va bene; si può indicare la scadenza del 31.12.2026 per le causali individuali, con l'avvertenza che può essere prorogata. |
+| lav-l2-002 | B | L4 | Riguarda l'art. 18 ed è corretta. Per completezza: nel regime delle tutele crescenti Corte cost. 129/2024 ammette la reintegrazione quando il CCNL prevede una sanzione conservativa per quella condotta. |
+| — | C | L5 | **Corte cost. 118/2025**: niente più tetto di sei mensilità per i piccoli datori. |
+| — | C | L4 | **Corte cost. 129/2024**: CCNL con sanzione conservativa e reintegrazione nel d.lgs. 23/2015. |
+| — | C | L2 | **Nuovo art. 28 d.lgs. 81/2015** (maggior danno, fine del dimezzamento) e **nuovo art. 36 d.lgs. 165/2001**. |
+| — | C | L8, L9 | **Presunzione di subordinazione** per rider e lavoratori delle piattaforme; gestione algoritmica. |
+| — | C | L10 | **Trasparenza retributiva** (d.lgs. 96/2026): obblighi, scadenze, inversione dell'onere della prova. Nessuna domanda in banca. |
+| — | C | L11 | **Partecipazione dei lavoratori** (l. 76/2025, art. 46 Cost.). Nessuna domanda in banca. |
+| — | C | L1 | **Lavoro agile**: comunicazione entro cinque giorni; **periodo di prova** nei contratti a termine con i nuovi limiti numerici. |
+| — | C | L15, L16 | **NASpI e termine nullo** (SU 23876/2025); **incapacità naturale e termine per impugnare il licenziamento** (SU 23486/2026). |
+
+Controllate e già allineate: lav-l1-023 (dimissioni per fatti concludenti, l. 203/2024); lav-l2-004 (Corte cost. 22/2024); lav-l2-005 (Corte cost. 128/2024); lav-l1-020 (referendum 2025 senza quorum); lav-l1-055 e lav-l1-056 (art. 18 e art. 8 l. 604/1966, quest'ultimo non toccato da Corte cost. 118/2025); lav-l2-053 (criteri di scelta); lav-l1-049 (lavoro agile, salvo la comunicazione di L1).
+
+---
+
+## 5. Previdenza forense
+
+### 5.1 Novità
+
+| # | Atto | Entrata in vigore | Che cosa cambia | Affidabilità |
+|---|---|---|---|---|
+| PF1 | **Regolamento unico della previdenza forense** (Cassa Forense), deliberato dal Comitato dei delegati e approvato dai Ministeri vigilanti nel 2024 | **1.1.2025** | Testo unico al posto dei regolamenti precedenti. **Calcolo contributivo pro rata**: retributivo per le anzianità fino al 31.12.2024, contributivo dopo; interamente contributivo per i nuovi iscritti. **Contributo soggettivo** entro il tetto: **16%** nel 2025, **17%** nel 2026, **18%** dal 2027; **3%** sul reddito oltre il tetto. Integrativo al 4%. Contributi minimi ridotti, con agevolazioni per chi si iscrive prima dei 35 anni. Pensionati di vecchiaia che continuano a esercitare: aliquota soggettiva ridotta rispetto a quella ordinaria. **Vecchiaia**: 70 anni e 35 di contribuzione (regime misto), con anticipo da 65 anni con riduzione; **vecchiaia contributiva** a 70 anni con almeno 5 anni; per i nuovi iscritti anche 65 anni con 35 di contributi se l'importo raggiunge il trattamento minimo. **Integrazione al trattamento minimo** ridotta per gradi. Sanzioni ridotte per il ravvedimento. | [CONFERMATO] su data, pro rata e aliquote (sito di Cassa Forense, Altalex, più fonti); [PROBABILE] sui requisiti di pensione e sulle agevolazioni |
+| PF2 | **Delibere del CdA della Cassa nel 2026**: n. 32 del 30.1.2026 (rivalutazione delle sanzioni dichiarative, art. 85 del Regolamento unico) e n. 342 del 3.7.2026 (rivalutazione delle pensioni, art. 80), approvate dai Ministeri | 2026 | Adempimenti periodici; nessuna modifica di struttura del Regolamento unico trovata nel 2026. | [PROBABILE] (pagine del Ministero del lavoro) |
+| PF3 | **Cass. SU n. 31908/2025** (dicembre 2025; le fonti la indicano come ordinanza o sentenza) | n.a. | **Riscossione dei contributi della Cassa Forense tramite ruoli**: le modifiche del 2012 e del 2014 (discarico per inesigibilità) si applicano anche ai procedimenti pendenti senza violare l'art. 6 CEDU; rinvio alla Prima sezione per il resto. | [PROBABILE] |
+| PF4 | **Prescrizione decennale dei contributi** (art. 66 l. 247/2012) | n.a. | Nessuna novità: la Cassazione continua ad applicare il termine decennale ai contributi la cui prescrizione è iniziata dal 2.2.2013 (Cass. 6729/2013; ord. n. 21315/2026 sugli artt. 21 e 66). | [PROBABILE] |
+| PF5 | **Regolamento per l'assistenza** di Cassa Forense (in vigore dal 2024, testo 2026) | 2024 | Tra le prestazioni compare per la prima volta un'**indennità di paternità**. | [NON VERIFICATO] (una sola fonte) |
+| PF6 | **L. 28 luglio 2026, n. 137** (delega per la riforma dell'ordinamento forense, decreti entro il 16.2.2027) | 16.8.2026 | Vedi `esame-2026.md`. Non è emerso che la delega tocchi la previdenza forense. | [NON VERIFICATO] per la parte previdenziale |
+
+Fonti PF1-PF5:
+- Regolamento unico: https://www.cassaforense.it/il-nuovo-regolamento-unico-della-previdenza ; https://www.cassaforense.it/DettaglioNews?id=14088&tipo=inEvidenza ; https://www.altalex.com/documents/news/2024/10/04/avvocati-approvata-la-riforma-forense-sistema-contributivo-dal-2025 ; https://www.cassaforense.it/media/4vuhg4fg/vademecum_gennaio-2025.pdf ; https://www.diritto.it/riforma-pensioni-avvocati-2025-sistema-contributivo/
+- Delibere 2026: https://www.lavoro.gov.it/temi-e-priorita-previdenza/focus/avvocati-avv-l-219-30012026 ; https://lavoro.gov.it/temi-e-priorita-previdenza/focus/avvocati-avv-l-222-03072026
+- SU 31908/2025: https://ntplusdiritto.ilsole24ore.com/art/riscossione-cassa-forense-su-salvano-riforme-2012-2014-AIIVBzK ; https://edotto.com/articolo/riscossione-contributi-cassa-forense-le-sezioni-unite-sulle-riforme-2012-2014
+- Prescrizione: https://miolegale.it/massime/prescrizione-crediti-cassa-forense/ ; https://lentepubblica.it/wp-content/uploads/2026/07/ordinanza_21315_2026_oscurata.pdf
+- Assistenza: https://www.ordineavvocatitorino.it/sites/default/files/documents/cassa/Regolamento%20Assistenza%202026.pdf
+
+### 5.2 Domande toccate
+
+La banca di previdenza è già costruita sul Regolamento unico in vigore dal 1.1.2025 (pro rata, aliquote 16-17-18%, 3% oltre il tetto, vecchiaia a 70 anni, vecchiaia contributiva, riduzione del trattamento minimo) e non contiene importi in euro, come vogliono i test. **Nessuna domanda di priorità A.**
+
+| id | Priorità | Novità | Motivo |
+|---|---|---|---|
+| prev-l2-003 | B (da verificare) | PF1 | Dice che chi si iscrive prima dei 35 anni versa **la metà dei contributi minimi** (soggettivo e integrativo) per i primi sei anni. Alcune fonti descrivono per l'integrativo un regime diverso (minimo non dovuto per il praticantato e i primi anni di iscrizione all'albo, poi ridotto), ma potrebbero riferirsi al regolamento del 2014. Controllare gli articoli del Regolamento unico sulle agevolazioni prima di toccare la domanda. |
+| prev-l3-013 | B | PF1 | Corretta («aliquota ridotta»). Una fonte indica che per i pensionati attivi l'aliquota è salita (12% del reddito netto): se confermato, conviene citarla nella spiegazione senza cambiare la chiave. [NON VERIFICATO] |
+| — | C | PF3 | **Riscossione dei contributi tramite ruoli** e SU 31908/2025 (domanda di livello 4). |
+| — | C | PF5 | **Indennità di paternità** nel regolamento di assistenza, dopo averla verificata. |
+| — | C | L13 | Collegamento con il lavoro dipendente: congedo di paternità alla madre intenzionale (Corte cost. 115/2025), utile per una domanda comparativa con le tutele della libera professionista (art. 70 d.lgs. 151/2001). |
+
+Controllate e già allineate: prev-l1-012 (data del Regolamento unico); prev-l1-013 (70 anni); prev-l2-001 (aliquote 16-17-18%); prev-l2-002 (3% oltre il tetto); prev-l2-013 (anticipo da 65 anni); prev-l3-001 (pro rata); prev-l3-002 e prev-l3-008 (vecchiaia contributiva e nuovi iscritti); prev-l3-007 (requisiti invariati per gli iscritti); prev-l3-009 (riduzione graduale del trattamento minimo); prev-l3-015 (ravvedimento); prev-l4-001 e prev-l4-002 (prescrizione decennale).
+
+---
+
+## 6. Deontologia forense
+
+### 6.1 Novità
+
+| # | Atto | Entrata in vigore | Che cosa cambia | Affidabilità |
+|---|---|---|---|---|
+| D1 | **Delibera CNF n. 636 del 21.3.2025** (modifiche al Titolo IV del codice deontologico), comunicato in GU n. 202 dell'1.9.2025 | **1.11.2025** (60 giorni dalla pubblicazione) | Modifica gli **artt. 48** (corrispondenza riservata: cessato il mandato può essere trasmessa solo al collega che subentra, vincolato al riserbo), **50** (dovere di verità: nelle istanze relative al medesimo fatto vanno indicati i provvedimenti già ottenuti, anche di rigetto), **51** (testimonianza: astensione «comunque» dovuta su colloqui e corrispondenza riservati e proposte transattive), **56** (ascolto del minore: consenso degli esercenti la responsabilità genitoriale, salvo nomina del curatore speciale, e assenza di conflitto di interessi), **61** (arbitrato) e **62** (mediazione: incompatibilità estese a soci, associati e a chi esercita negli stessi locali, anche negli ultimi due anni); introduce l'**art. 62-bis** (negoziazione assistita: riservatezza, divieto di impugnare l'accordo alla cui redazione si è partecipato); cambia la titolazione del Titolo IV. Alcune fonti datano per errore la delibera al 2024. | [CONFERMATO] (sito del CNF, Ordine di Como, più fonti) |
+| D2 | **Art. 25-bis cdf** (violazione delle norme sull'**equo compenso**): introdotto con **delibera CNF n. 275**, GU n. 102 del 3.5.2024, in vigore dal **2.7.2024**; riscritto con **delibera n. 959 del 23.1.2026**, GU n. 29 del 5.2.2026, in vigore dal **7.4.2026** (alcune fonti: 6.4.2026) | 2.7.2024; nuovo testo dal 7.4.2026 | Dopo un procedimento dell'**AGCM** (marzo 2025) chiuso con impegni, il nuovo testo vale solo per i rapporti con i **committenti «forti»** della l. 49/2023 (banche, assicurazioni, grandi imprese, PA e loro controllate). Vieta di concordare compensi non equi e prevede un obbligo di informazione scritta. Sanzioni: **censura** per la violazione del divieto, **avvertimento** per l'obbligo informativo. Circolare CNF n. 1-C-2026 dell'8.4.2026. | [CONFERMATO] su delibere e date; [PROBABILE] sui commi |
+| D3 | **L. 23 settembre 2025, n. 132** (intelligenza artificiale), **art. 13** | 10.10.2025 | Nelle **professioni intellettuali** l'IA può servire solo ad attività **strumentali e di supporto**, con prevalenza del lavoro intellettuale del professionista; il professionista deve **informare il cliente**, in modo chiaro e semplice, dei sistemi di IA usati. Non risulta, al dicembre 2026, una norma del codice deontologico che ne sanzioni la violazione; la responsabilità resta del professionista. | [CONFERMATO] su norma e data; [NON VERIFICATO] su eventuali linee guida del CNF |
+| D4 | **L. 28 luglio 2026, n. 137** (delega per la riforma dell'ordinamento forense), GU dell'1.8.2026 | 16.8.2026; decreti entro il **16.2.2027** | Delega, non ancora attuata: fino ai decreti si applica la **l. 247/2012**. Fra i principi: incompatibilità ridisegnate (per esempio l'amministrazione di condomini resa espressamente compatibile), avvocato al vertice di società di capitali senza cancellarsi, società e reti tra avvocati, consiliatura di **tre anni** e limite di **tre mandati**, nuovo procedimento disciplinare, riserva della consulenza stragiudiziale continuativa e organizzata. | [CONFERMATO] su legge e date (Normattiva); [PROBABILE] sui contenuti |
+| D5 | **Delibera CNF n. 916 del 21.11.2025** (formazione continua per il 2026) | 2026 | Obbligo annuo di **15 crediti**, assolvibile interamente a distanza (FAD); resta in vigore il regolamento CNF n. 6 del 16.7.2014. | [PROBABILE] |
+| D6 | **Cass. SU n. 22199/2026** (giugno 2026) | n.a. | Il termine breve per impugnare la decisione disciplinare del CNF decorre solo dalla notificazione alla **PEC dell'incolpato**; nel caso, l'azione era prescritta per decorso del termine massimo (sette anni e sei mesi, art. 56 l. 247/2012). | [PROBABILE] (una fonte secondaria e l'intestazione del PDF ufficiale) |
+
+L'esame di avvocato (d.l. 100/2026, d.l. 144/2026, bando del 3.9.2026) è trattato in `esame-2026.md`. Una fonte segnala novità sull'esame anche nel d.l. 168/2026 (conv. l. 218/2026, vedi CM5): da controllare in quel dossier.
+
+Fonti D1-D6:
+- Delibera 636/2025: https://www.consiglionazionaleforense.it/modifiche-al-nuovo-codice-deontologico ; https://www.consiglionazionaleforense.it/documents/20182/40227/Codice+deontologico+forense+(in+vigore+dal+1%C2%B0+novembre+2025)+con+specchietti+sanzionatori.pdf/59a7696f-92a4-cef9-ab87-4afd4bb74e7f?t=1761942382820 ; https://ordineavvocaticomo.it/pubblicazione-in-gazzetta-ufficiale-modifiche-del-titolo-iv-del-codice-deontologico/
+- Art. 25-bis: https://www.consiglionazionaleforense.it/documents/20182/0/N.+1-C-2026+-+Entrata+in+vigore+art.+25+bis+Codice+Deontologico+Forense.pdf/9bc6368e-033b-f529-1ea0-3d70cda356f1?t=1775639194562 ; https://www.dirittobancario.it/art/equo-compenso-avvocati-le-novita-in-gazzetta-ufficiale/ ; https://www.ecnews.it/legale/mondo-professione/competenze_organizzazione/equo-compenso-e-responsabilita-disciplinare-il-nuovo-perimetro-applicativo-dellart-25-bis-del-codice-deontologico-forense/ ; https://www.agcm.it/dotcmsdoc/impegni/p31637_all.pdf
+- L. 132/2025, art. 13: https://www.ecnews.it/legale/mondo-professione/ai-digitalizzazione/intelligenza-artificiale-professioni-intellettuali-lobbligo-trasparenza-verso-cliente/ ; https://www.assolombarda.it/servizi/diritto-di-impresa/informazioni/intelligenza-artificiale-art-50-ai-act-e-art-13-legge-132-2025-a-confronto
+- L. 137/2026: https://www.normattiva.it/eli/id/2026/08/01/26G00153/ORIGINAL ; https://ntplusdiritto.ilsole24ore.com/art/la-riforma-forense-approda-gazzetta-ufficiale-parte-percorso-l-attuazione-delega-AJ5Viqd ; https://www.pmi.it/professioni/regole-e-compensi/498299/riforma-ordinamento-forense.html
+- Delibera 916/2025: https://www.fiscoetasse.com/files/21028/delibera-cnf-916-2025.pdf ; https://www.diritto.it/formazione-continua-2026-cnf-conferma-deroghe-moda/
+- SU 22199/2026: https://www.cortedicassazione.it/resources/cms/documents/22199_06_2026_civ_oscuramento_noindex.pdf ; https://www.diritto.it/avvocati-notifica-cnf-valida-solo-via-pec-incolpato/
+
+### 6.2 Domande toccate
+
+Il file `deontologia-2025.ts` copre già la delibera 636/2025 (16 domande, deo-25-001…016). Nelle domande dei livelli 1-4 non sono emerse risposte contrarie al testo vigente. **Nessuna domanda di priorità A.**
+
+| id | Priorità | Novità | Motivo |
+|---|---|---|---|
+| deo-l4-045 | B | D2 | Corretta («può rispondere sul piano deontologico»), ma la spiegazione fonda la responsabilità solo su decoro e dignità. Oggi c'è una norma specifica, l'**art. 25-bis**, con la **censura** per chi concorda compensi non equi con i committenti forti. |
+| deo-l1-029, deo-l2-055, deo-l4-043 | B | D2 | Corrette sull'ambito della l. 49/2023. Si può aggiungere che dal 7.4.2026 l'art. 25-bis è espressamente limitato agli stessi rapporti. |
+| deo-l1-045, deo-l3-011 | B | D1 | Corrette sulla regola generale dell'art. 51 (astensione salvo casi eccezionali, rinuncia al mandato). Aggiungere il nuovo dovere di astenersi «comunque» su colloqui e corrispondenza riservati e su proposte transattive. |
+| deo-l1-041 | B | D1 | Corretta. Aggiungere il nuovo comma dell'art. 50 (indicare i provvedimenti già ottenuti sul medesimo fatto, anche di rigetto). |
+| commento in testa a `deontologia-2025.ts` | B | D1 | Elenca fra gli articoli modificati anche l'**art. 49**; il CNF e il comunicato in GU elencano 48, 50, 51, 56, 61, 62 e 62-bis. Verificare sul testo prima di correggere (nessuna domanda riguarda l'art. 49). |
+| — | C | D2 | **Art. 25-bis**: storia (2024, AGCM, 2026), ambito, sanzioni differenziate. |
+| — | C | D3 | **IA e professione forense**: art. 13 l. 132/2025 (uso solo strumentale, informativa al cliente). |
+| — | C | D4 | **Legge delega 137/2026**: domanda «trappola» su che cosa è già in vigore (niente: si applica ancora la l. 247/2012) e sui principi principali. |
+| — | C | D6 | **Notifica via PEC della decisione del CNF e termine breve** (SU 22199/2026). |
+| — | C | D5 | **Formazione continua 2026**: 15 crediti, FAD integrale (domanda da aggiornare ogni anno: meglio evitare il numero nella chiave). |
+
+Controllate e già allineate: deo-25-001…016; deo-l2-022, deo-l2-023, deo-l2-024, deo-l3-002, deo-l3-003, deo-l3-029, deo-l3-052 (art. 48); deo-l1-033 (mediatore, art. 62); deo-l1-049, deo-l2-046, deo-l4-023, deo-l4-056 (prescrizione disciplinare, art. 56 l. 247/2012 invariato); deo-l1-012 (formazione continua).
+
+---
+
+## 7. Riepilogo
+
+### 7.1 Domande di priorità A (risposta indicata come corretta oggi sbagliata)
+
+| id | File | Novità | In breve |
+|---|---|---|---|
+| prc-l1-151 | proc-civile-l1 | d.lgs. 216/2024 (PC3) | Mediazione: durata massima di **sei mesi**, non tre più tre. |
+| civ-l4-147 | civile-l4 | l. 182/2025, art. 44 (CV1) | **Azione di restituzione contro i terzi acquirenti dal donatario e opposizione alla donazione soppresse** (successioni aperte dal 18.12.2025). |
+| lav-l4-043 | lavoro-l4 | Corte cost. 118/2025 (L5) | Piccole imprese: **niente più tetto** di sei mensilità, resta il dimezzamento. |
+| lav-l2-010 | lavoro-l2 | d.l. 131/2024 (L2) | Termine illegittimo: l'indennità 2,5-12 **non ristora più per intero** (maggior danno provabile) e il **dimezzamento è abrogato**. |
+| comm-l4-050 | commerciale-l4 | SU 19750/2025 (CM6) | A/B: la «rinuncia tacita ai crediti illiquidi» della società cancellata è superata. |
+
+Nessuna priorità A in previdenza forense e in deontologia.
+
+### 7.2 Novità più importanti per l'esame
+
+1. **Mediazione a sei mesi** (d.lgs. 216/2024) e **correttivo Cartabia** (d.lgs. 164/2024: nuove verifiche preliminari dell'art. 171-bis, Corte cost. 96/2024).
+2. **Tribunale per le persone, i minorenni e le famiglie rinviato al 17.10.2027** (d.l. 100/2026).
+3. **Riforma degli artt. 561-563 c.c.** (l. 182/2025): fine della tutela reale contro i terzi acquirenti di beni donati.
+4. **Filiazione e adozione**: Corte cost. 68/2025 (madre intenzionale), 33/2025 (adozione internazionale dei singoli), 195/2026 (adozione del maggiorenne da parte della coppia unita civilmente); 148/2024 (impresa familiare e convivente).
+5. **Sezioni unite civili**: 15130/2024 (ammortamento alla francese), 5841/2025 (mutuo solutorio), 19750/2025 (crediti della società cancellata), 6474/2026 (notifica nulla e prescrizione), 24599/2026 (prescrizione del danno da reato), 24825/2026 (fideiussioni ABI).
+6. **Diritto commerciale**: art. 2407 c.c. con tetto alla responsabilità dei sindaci (l. 35/2025); voto plurimo fino a dieci voti (l. 21/2024); OPA al 30% (d.lgs. 47/2026); correttivo-ter del CCII (d.lgs. 136/2024).
+7. **Lavoro**: Corte cost. 118/2025, 128 e 129/2024; collegato lavoro (dimissioni per fatti concludenti, prova nei contratti a termine); d.l. 131/2024 sui contratti a termine; presunzione di subordinazione per rider e piattaforme (d.l. 62/2026, d.lgs. 208/2026); trasparenza retributiva (d.lgs. 96/2026).
+8. **Consumo**: nuova responsabilità da prodotto difettoso (d.lgs. 211/2026, prodotti dal 9.12.2026), credito ai consumatori (d.lgs. 212/2025, dal 20.11.2026), diritto alla riparazione (d.lgs. 176/2026).
+9. **Deontologia**: delibera CNF 636/2025 (Titolo IV, in vigore dall'1.11.2025) e nuovo art. 25-bis sull'equo compenso (dal 7.4.2026); obbligo di informare il cliente sull'uso dell'IA (art. 13 l. 132/2025); legge delega 137/2026 non ancora attuata.
+10. **Previdenza**: Regolamento unico in vigore dall'1.1.2025 (pro rata contributivo, aliquote 16-17-18%), già recepito dalla banca.
+
+### 7.3 Punti da verificare prima di correggere
+
+- Testo esatto dell'art. 6 d.lgs. 28/2010 dopo il d.lgs. 216/2024 (numero delle proroghe nella mediazione non demandata).
+- Dispositivo di Corte cost. 118/2025 (forbice 3-18 mensilità o solo eliminazione del tetto).
+- Misura dell'indennità del nuovo art. 36 d.lgs. 165/2001 (4-24 mensilità).
+- Regime transitorio dell'art. 44 l. 182/2025 e sorte delle opposizioni già trascritte.
+- Agevolazioni del Regolamento unico per i giovani iscritti (prev-l2-003).
+- Elenco degli articoli toccati dalla delibera CNF 636/2025 (art. 49 sì o no).

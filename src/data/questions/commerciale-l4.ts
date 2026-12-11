@@ -799,16 +799,16 @@ export const commercialeL4: QuizQuestion[] = [
     materia: 'Diritto commerciale',
     difficolta: 4,
     domanda:
-      'La cancellazione della società dal registro delle imprese, secondo le Sezioni Unite del 2013:',
+      'Secondo le Sezioni Unite (sentenze del 2013 e n. 19750 del 2025), la cancellazione della società di capitali dal registro delle imprese:',
     opzioni: [
-      'Ha efficacia meramente dichiarativa',
-      'Determina l’estinzione dell’ente, con fenomeno successorio in capo ai soci per i rapporti pendenti e rinuncia tacita ai crediti meramente illiquidi',
-      'Non produce alcun effetto se vi sono rapporti pendenti',
-      'Comporta la nullità degli atti anteriori',
+      'Ha efficacia meramente dichiarativa, sicché la società sopravvive finché restano rapporti attivi o passivi non definiti',
+      'Estingue la società, ma i crediti non liquidati, anche incerti o illiquidi, passano ai soci, salvo prova di una rinuncia da parte di chi la eccepisce',
+      'Estingue la società, e i crediti incerti o illiquidi non iscritti nel bilancio finale di liquidazione si intendono tacitamente rinunciati',
+      'Estingue la società con tutti i suoi rapporti, compresi i debiti, che i creditori sociali non possono più far valere nei confronti dei soci',
     ],
     rispostaCorretta: 1,
     spiegazione:
-      'Le sentenze nn. 6070, 6071 e 6072 del 2013 hanno affermato l’efficacia costitutiva della cancellazione, con estinzione dell’ente anche in presenza di rapporti pendenti, e hanno ricostruito la posizione dei soci in termini successori. La mancata inclusione nel bilancio finale di un credito incerto o illiquido è stata interpretata come rinuncia, mentre i beni e i diritti non liquidati si trasferiscono in comunione ai soci.',
+      'Con le sentenze nn. 6070, 6071 e 6072 del 2013 le Sezioni Unite hanno affermato l’efficacia costitutiva della cancellazione (art. 2495 c.c.): la società si estingue anche se restano rapporti pendenti, e si apre un fenomeno successorio in capo ai soci, che rispondono dei debiti sociali nei limiti di quanto riscosso in base al bilancio finale di liquidazione. Quelle sentenze leggevano però la mancata iscrizione in bilancio di un credito incerto o illiquido come rinuncia tacita. Con la sentenza n. 19750 del 16 luglio 2025 le Sezioni Unite hanno superato questo punto: la cancellazione non vale come rinuncia, i crediti anche illiquidi si trasmettono ai soci, e la rinuncia va provata da chi la eccepisce.',
   },
   {
     id: 'comm-l4-051',

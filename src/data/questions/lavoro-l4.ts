@@ -687,16 +687,16 @@ export const lavoroL4: QuizQuestion[] = [
     materia: 'Diritto del lavoro',
     difficolta: 4,
     domanda:
-      'Il regime sanzionatorio applicabile alle piccole imprese nel d.lgs. n. 23/2015:',
+      'Per il licenziamento illegittimo intimato da un piccolo datore di lavoro, l’art. 9 del d.lgs. n. 23/2015, dopo la sentenza della Corte costituzionale n. 118 del 2025:',
     opzioni: [
-      'Prevede sempre la reintegrazione',
-      'Coincide con quello ordinario',
-      'Prevede indennità dimezzate con un tetto massimo, ed è stato oggetto di uno dei quesiti referendari del giugno 2025, non approvato per mancato raggiungimento del quorum',
-      'Esclude ogni tutela',
+      'Prevede la reintegrazione nel posto di lavoro, che la Corte ha esteso ai datori sotto soglia per ogni licenziamento privo di giusta causa',
+      'Prevede le stesse indennità stabilite per i datori sopra soglia, perché la Corte ha dichiarato illegittimo anche il dimezzamento degli importi',
+      'Prevede ancora il dimezzamento degli importi indennitari, ma non più il limite massimo di sei mensilità, dichiarato illegittimo',
+      'Prevede ancora il dimezzamento degli importi e il limite di sei mensilità, che la Corte ha ritenuto ragionevole per le piccole imprese',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'L’art. 9 del d.lgs. n. 23/2015 dimezza gli importi indennitari e fissa un tetto per i datori che non raggiungono i requisiti dimensionali, escludendo per essi la reintegrazione salvo le ipotesi di nullità e di licenziamento orale. Il quesito referendario del giugno 2025 mirava a rimuovere il tetto dell’art. 8 della l. n. 604/1966: la consultazione non ha raggiunto il quorum.',
+      'Con la sentenza n. 118 del 2025 la Corte costituzionale ha dichiarato illegittimo l’art. 9, comma 1, del d.lgs. n. 23/2015 nella parte in cui fissava, per i datori che non raggiungono i requisiti dimensionali dell’art. 18 dello Statuto dei lavoratori, il limite massimo di sei mensilità. Resta il dimezzamento degli importi previsti per gli altri datori, e resta esclusa la reintegrazione, salvo le ipotesi di nullità e di licenziamento orale. Il referendum del giugno 2025, che fra l’altro chiedeva di abrogare il d.lgs. n. 23/2015 e il tetto dell’art. 8 della l. n. 604/1966, non ha raggiunto il quorum.',
   },
   {
     id: 'lav-l4-044',

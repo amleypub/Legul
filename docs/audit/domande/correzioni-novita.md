@@ -39,3 +39,15 @@ Le voci di priorità B e C del dossier (pen-l3-108, prp-l1-058, prp-l2-027,
 amm-l2-093 sulla soglia europea dei lavori, i termini della conferenza di
 servizi dopo il d.l. 19/2026) restano da sistemare nella revisione
 completa dei file.
+
+## Seconda sessione (11 dicembre 2026): priorità A dal dossier dell'area civile
+
+Fonte: `docs/audit/fonti/novita-area-civile.md`. prc-l1-151 (mediazione a
+sei mesi) è stata corretta dal revisore di `proc-civile-l1`.
+
+| id | Problema | Correzione | Fonte |
+|---|---|---|---|
+| civ-l4-147 | Insegnava l'azione di restituzione contro il terzo acquirente dal donatario e l'opposizione alla donazione | Riscritta sul nuovo art. 563 c.c.: per le successioni aperte dal 18.12.2025 niente restituzione contro i terzi, opposizione soppressa; cenno al regime transitorio | l. 2 dicembre 2025, n. 182, art. 44 (dirittobancario.it, ecnews.it, diritto.it) |
+| lav-l4-043 | Diceva che per i piccoli datori c'è un tetto all'indennità | Dimezzamento sì, tetto di sei mensilità no | Corte cost. n. 118/2025 |
+| lav-l2-010 | L'indennità «ristora per intero» il danno ed è dimezzata con certi CCNL | Il giudice può liquidare di più se il lavoratore prova un maggior danno; comma 3 abrogato | d.l. 131/2024, conv. l. 166/2024, art. 11 (lavoro.gov.it, ipsoa.it) |
+| comm-l4-050 | Dava come regola la «rinuncia tacita» ai crediti illiquidi della società cancellata | I crediti anche illiquidi passano ai soci; la rinuncia va provata | Cass. SU n. 19750/2025 |

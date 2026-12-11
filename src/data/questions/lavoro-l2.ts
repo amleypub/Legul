@@ -158,16 +158,16 @@ export const lavoroL2: QuizQuestion[] = [
     materia: 'Diritto del lavoro',
     difficolta: 2,
     domanda:
-      'In caso di trasformazione del contratto a termine per illegittimità del termine, il lavoratore ha diritto:',
+      'Quando il giudice converte il contratto a termine per illegittimità del termine, il lavoratore ha diritto anche:',
     opzioni: [
-      'Alla sola reintegrazione, senza somme',
-      'A un’indennità pari a ventiquattro mensilità',
-      'Al risarcimento integrale delle retribuzioni perdute',
-      'A un’indennità onnicomprensiva fra 2,5 e 12 mensilità, che ristora per intero il pregiudizio subito dalla scadenza del termine fino alla sentenza',
+      'A un’indennità onnicomprensiva fra 2,5 e 12 mensilità, con limite massimo ridotto alla metà se il contratto collettivo prevede l’assunzione dei lavoratori già occupati a termine',
+      'A nessuna somma per il periodo fra la scadenza del termine e la sentenza, perché la conversione assorbe ogni pregiudizio',
+      'Al risarcimento integrale delle retribuzioni perdute dalla scadenza del termine fino all’effettiva riammissione in servizio',
+      'A un’indennità onnicomprensiva fra 2,5 e 12 mensilità, che il giudice può liquidare in misura superiore se il lavoratore prova un maggior danno',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'L’art. 28 del d.lgs. n. 81/2015 prevede un’indennità onnicomprensiva compresa fra 2,5 e 12 mensilità dell’ultima retribuzione di riferimento per il TFR, che copre integralmente il danno subito dal lavoratore dalla scadenza del termine sino alla pronuncia. La misura è dimezzata in presenza di contratti collettivi che prevedano l’assunzione di lavoratori già occupati a termine.',
+      'L’art. 28, comma 2, del d.lgs. n. 81/2015 prevede, oltre alla conversione, un’indennità onnicomprensiva compresa fra 2,5 e 12 mensilità dell’ultima retribuzione di riferimento per il TFR, per il periodo dalla scadenza del termine alla pronuncia. Il d.l. n. 131/2024 (in vigore dal 17 settembre 2024), convertito dalla l. n. 166/2024, ha aggiunto che il giudice può stabilire un’indennità superiore se il lavoratore dimostra di aver subito un maggior danno, e ha abrogato il comma 3, che riduceva alla metà il limite massimo in presenza di contratti collettivi con graduatorie per l’assunzione dei lavoratori a termine.',
   },
   {
     id: 'lav-l2-011',
