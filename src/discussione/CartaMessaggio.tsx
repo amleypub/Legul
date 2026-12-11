@@ -96,7 +96,7 @@ export function CartaMessaggio({
   if (messaggio.eliminato) {
     return (
       <View style={[styles.lapide, risposta && styles.rientro]}>
-        <Icona nome="remove-circle-outline" size={15} color="#B6BECC" />
+        <Icona nome="remove-circle-outline" size={15} color={colors.titanio} />
         <Text style={styles.lapideTesto}>Messaggio eliminato dall’autore</Text>
       </View>
     );
@@ -262,5 +262,5 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.sm,
     paddingHorizontal: spacing.sm,
   },
-  lapideTesto: { fontSize: 13, color: '#B6BECC', fontStyle: 'italic' },
+  lapideTesto: { fontSize: 13, color: colors.textMuted, fontStyle: 'italic' },
 });

@@ -40,9 +40,15 @@ export function FoglioAzioni({
       onRequestClose={onChiudi}
       statusBarTranslucent
     >
-      <Pressable style={styles.velo} onPress={onChiudi} accessibilityLabel="Chiudi">
-        {/* Il tocco dentro il foglio non deve chiuderlo. */}
-        <Pressable style={styles.foglio} onPress={() => {}}>
+      <Pressable
+        style={styles.velo}
+        onPress={onChiudi}
+        accessibilityRole="button"
+        accessibilityLabel="Chiudi"
+      >
+        {/* Il tocco dentro il foglio non deve chiuderlo; per un lettore di
+            schermo però non è un pulsante, sono le righe a esserlo. */}
+        <Pressable style={styles.foglio} onPress={() => {}} accessible={false}>
           <View style={styles.maniglia} />
           {titolo ? <Text style={styles.titolo}>{titolo}</Text> : null}
           {azioni.map((azione) => (

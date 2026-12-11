@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Alert, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { lezioneSbloccata, trovaLezione } from '../data/percorso';
+import { lezioneSbloccata, NOMI_UNITA, trovaLezione } from '../data/percorso';
 import { useGamification } from '../gamification/GamificationContext';
 import { Bottone } from '../components/Bottone';
 import { Monolite } from '../components/Monolite';
@@ -137,7 +137,9 @@ export default function LezioneScreen({ route, navigation }: RootStackScreenProp
     <EsecuzioneQuiz
       domande={lezione.domande}
       tinte={tinte}
-      kicker={`${materia} · Lezione ${lezione.indice + 1}`}
+      // Con l'unità: la numerazione riparte da uno a ogni unità, e
+      // «Lezione 1» da solo non dice quale delle quattro.
+      kicker={`${materia} · ${NOMI_UNITA[lezione.difficolta]} · Lezione ${lezione.indice + 1}`}
       onEsci={() => indietroOppureHome(navigation)}
       onIniziata={setIniziata}
       onFine={onFine}

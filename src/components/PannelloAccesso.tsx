@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
@@ -32,11 +32,32 @@ import { alpha, colors, molla, ombra, radius, SCALA_PRESSIONE, spacing } from '.
 
 const EMAIL_VALIDA = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-/** Messaggio leggibile da un errore di rete o di Supabase. */
+/**
+ * Messaggio leggibile da un errore di rete o di Supabase.
+ *
+ * Supabase risponde in inglese: «For security purposes, you can only
+ * request this after 60 seconds» arrivava tale e quale nell'avviso, a
+ * chi aveva appena toccato due volte «Inviami il link». Gli errori che
+ * capitano davvero si traducono; gli altri passano com'erano, perché un
+ * messaggio generico al posto di uno raro toglierebbe l'unico indizio.
+ */
 export function messaggioErrore(e: unknown): string {
-  const testo = e instanceof Error ? e.message : String(e);
-  if (/network|fetch/i.test(testo)) {
+  const testo = e instanceof Error ? e.message : String(e ?? '');
+  const campo = (nome: 'code' | 'status' | 'name') =>
+    typeof e === 'object' && e !== null && nome in e ? String((e as Record<string, unknown>)[nome]) : '';
+  const tutto = `${campo('name')} ${campo('code')} ${testo}`;
+
+  if (/network|fetch|timed? ?out|AuthRetryableFetchError/i.test(tutto)) {
     return 'Connessione assente. Controlla la rete e riprova.';
+  }
+  if (campo('status') === '429' || /rate.?limit|too many|security purposes/i.test(tutto)) {
+    return 'Troppi tentativi in poco tempo. Aspetta un minuto e riprova.';
+  }
+  if (/email_address_invalid|invalid.{0,20}email|email.{0,40}invalid|validate email/i.test(tutto)) {
+    return 'Questo indirizzo email non risulta valido. Controllalo e riprova.';
+  }
+  if (/otp_disabled|signups? not allowed|email_provider_disabled|logins are disabled/i.test(tutto)) {
+    return 'L’accesso con l’email non è disponibile in questo momento. Prova con Apple o Google.';
   }
   return testo || 'Riprova tra qualche istante.';
 }
@@ -123,8 +144,18 @@ export function PannelloAccesso() {
   const [email, setEmail] = useState('');
   const [linkInviato, setLinkInviato] = useState(false);
   const [campoAttivo, setCampoAttivo] = useState(false);
+  /*
+    Un accesso alla volta, controllato subito.
+
+    Il tasto «invia» della tastiera non passava dal pulsante disattivato:
+    due tocchi rapidi mandavano due link, e il secondo tornava indietro
+    con l'errore di Supabase sui tentativi troppo ravvicinati. Lo stato
+    `inCorso` arriva al render dopo, troppo tardi per il secondo tocco.
+  */
+  const inVolo = useRef(false);
 
   async function esegui(chi: 'apple' | 'google' | 'email', azione: () => Promise<void>) {
+    if (inVolo.current) return;
     if (!configurato) {
       Alert.alert(
         'Accesso non ancora attivo',
@@ -133,17 +164,20 @@ export function PannelloAccesso() {
       );
       return;
     }
+    inVolo.current = true;
     setInCorso(chi);
     try {
       await azione();
     } catch (e) {
       Alert.alert('Accesso non riuscito', messaggioErrore(e), [{ text: 'Chiudi' }]);
     } finally {
+      inVolo.current = false;
       setInCorso(null);
     }
   }
 
   function inviaEmail() {
+    if (inCorso !== null || inVolo.current) return;
     if (!EMAIL_VALIDA.test(email.trim())) {
       Alert.alert('Indirizzo non valido', 'Controlla l’email e riprova.', [{ text: 'Chiudi' }]);
       return;
@@ -216,6 +250,7 @@ export function PannelloAccesso() {
             keyboardType="email-address"
             textContentType="emailAddress"
             autoFocus
+            editable={inCorso === null}
             onSubmitEditing={inviaEmail}
             returnKeyType="send"
             accessibilityLabel="Indirizzo email"

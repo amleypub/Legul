@@ -17,7 +17,9 @@ import { colors, radius, spacing } from '../theme';
  * testo che nessuno legge, e questo vale anche davanti a un giudice.
  */
 export function ContenutoDocumento({ documento }: { documento: DocumentoLegale['id'] }) {
-  const doc = DOCUMENTI[documento];
+  // Il parametro può arrivare da un link scritto da chiunque: un nome che
+  // non esiste mostra la privacy invece di far crollare la schermata.
+  const doc = DOCUMENTI[documento] ?? DOCUMENTI.privacy;
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>

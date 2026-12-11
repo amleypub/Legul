@@ -1,5 +1,7 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useContext, useEffect, useRef, useState } from 'react';
 import { Animated, Easing, type ViewStyle } from 'react-native';
+import { useReducedMotion } from 'react-native-reanimated';
+import { NavigationContext } from '@react-navigation/native';
 import Svg, {
   Circle,
   Defs,
@@ -77,11 +79,40 @@ const TACCHE = Array.from({ length: 12 }, (_, i) => {
   };
 });
 
+/**
+ * Se la schermata che contiene il segno è quella in primo piano.
+ *
+ * Fuori dalla navigazione — l'intro, le domande d'apertura, la scheda
+ * d'errore — è sempre vero: lì una schermata nascosta non esiste. Dentro,
+ * la schermata coperta da un'altra resta montata, e un'animazione
+ * infinita che nessuno vede consuma batteria lo stesso.
+ */
+function useInPrimoPiano(): boolean {
+  const navigation = useContext(NavigationContext);
+  const [inPrimoPiano, setInPrimoPiano] = useState(() => navigation?.isFocused() ?? true);
+  useEffect(() => {
+    if (!navigation) return;
+    setInPrimoPiano(navigation.isFocused());
+    const via = navigation.addListener('blur', () => setInPrimoPiano(false));
+    const torna = navigation.addListener('focus', () => setInPrimoPiano(true));
+    return () => {
+      via();
+      torna();
+    };
+  }, [navigation]);
+  return inPrimoPiano;
+}
+
 export function Monolite({ state = 'neutral', size = 120, animated = false, style }: Props) {
   const respiro = useRef(new Animated.Value(0)).current;
+  // Chi ha chiesto al sistema di ridurre il movimento non deve vedere
+  // nulla che pulsa all'infinito, per quanto lento.
+  const ridotto = useReducedMotion();
+  const inPrimoPiano = useInPrimoPiano();
+  const respira = animated && !ridotto && inPrimoPiano;
 
   useEffect(() => {
-    if (!animated) return;
+    if (!respira) return;
     const loop = Animated.loop(
       Animated.sequence([
         Animated.timing(respiro, {
@@ -100,7 +131,7 @@ export function Monolite({ state = 'neutral', size = 120, animated = false, styl
     );
     loop.start();
     return () => loop.stop();
-  }, [animated, respiro]);
+  }, [respira, respiro]);
 
   /* Il movimento è sull'opacità e su una scala minima: la traslazione
      verticale era il dondolio della mascotte, e qui sembrerebbe che il

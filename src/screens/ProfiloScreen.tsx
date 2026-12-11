@@ -101,7 +101,7 @@ function Voce({
       ) : valore ? (
         <Text style={styles.voceValore}>{valore}</Text>
       ) : onPress ? (
-        <Icona nome="chevron-forward" size={17} color="#B6BECC" />
+        <Icona nome="chevron-forward" size={17} color={colors.titanio} />
       ) : null}
     </>
   );

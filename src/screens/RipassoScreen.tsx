@@ -12,6 +12,7 @@ import {
 import { Bottone } from '../components/Bottone';
 import { Monolite } from '../components/Monolite';
 import { EsecuzioneQuiz, type EsitoQuiz } from './EsecuzioneQuiz';
+import { indietroOppureHome } from '../navigation/linking';
 import type { RootStackScreenProps } from '../navigation/types';
 import type { QuizQuestion } from '../types';
 import { colors, materiaColors, spacing } from '../theme';
@@ -123,7 +124,7 @@ export default function RipassoScreen({ navigation }: RootStackScreenProps<'Ripa
         </Text>
         <Bottone
           label="Torna indietro"
-          onPress={() => navigation.goBack()}
+          onPress={() => indietroOppureHome(navigation)}
           variante="scuro"
           style={styles.vuotoBtn}
         />
@@ -137,7 +138,7 @@ export default function RipassoScreen({ navigation }: RootStackScreenProps<'Ripa
       tinte={materiaColors.Ripasso}
       kicker="Ripasso degli errori"
       cuoriIniziali={null}
-      onEsci={() => navigation.goBack()}
+      onEsci={() => indietroOppureHome(navigation)}
       onIniziata={setIniziata}
       onFine={onFine}
     />

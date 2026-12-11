@@ -50,7 +50,13 @@ function MateriaBlock({
   };
 
   return (
-    <Pressable onPressIn={() => press(true)} onPressOut={() => press(false)} onPress={onPress}>
+    <Pressable
+      onPressIn={() => press(true)}
+      onPressOut={() => press(false)}
+      onPress={onPress}
+      accessibilityRole="button"
+      accessibilityLabel={`${materia}: ${completate} lezioni completate su ${lezioni.length}, ${stelleTotali} stelle`}
+    >
       <View style={styles.blockWrap}>
         <Animated.View style={{ transform: [
                 {
@@ -95,7 +101,7 @@ function MateriaBlock({
                   </Text>
                 </View>
               </View>
-              <Icona nome="chevron-forward" size={18} color={colors.textFaint} />
+              <Icona nome="chevron-forward" size={18} color={colors.titanio} />
             </View>
             <View style={styles.progressTrack}>
               <View

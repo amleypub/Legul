@@ -11,9 +11,12 @@ import {
 } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { StatusBar } from 'expo-status-bar';
+import { useReducedMotion } from 'react-native-reanimated';
+import { useIsFocused } from '@react-navigation/native';
 import * as Haptics from 'expo-haptics';
 import { Icona } from '../components/Icona';
 import {
+  NOMI_UNITA,
   percorsoPerMateria,
   statiLezioni,
   type Lezione,
@@ -74,9 +77,22 @@ function Nodo({
   const premuto = useRef(new Animated.Value(0)).current;
   const bounce = useRef(new Animated.Value(0)).current;
   const halo = useRef(new Animated.Value(0)).current;
+  /*
+    Il fumetto saltella e l'alone pulsa all'infinito: con la riduzione
+    del movimento attiva restano fermi — il fumetto basta a dire dove
+    cominciare — e quando una lezione copre il percorso si fermano, invece
+    di girare per tutta la lezione dietro una schermata che non si vede.
+  */
+  const ridotto = useReducedMotion();
+  const inPrimoPiano = useIsFocused();
+  const anima = mostraInizia && !ridotto && inPrimoPiano;
 
   useEffect(() => {
-    if (!mostraInizia) return;
+    if (!anima) {
+      bounce.setValue(0);
+      halo.setValue(0);
+      return;
+    }
     const loopBounce = Animated.loop(
       Animated.sequence([
         Animated.timing(bounce, { toValue: -7, duration: 550, useNativeDriver: true }),
@@ -95,7 +111,7 @@ function Nodo({
       loopBounce.stop();
       loopHalo.stop();
     };
-  }, [mostraInizia, bounce, halo]);
+  }, [anima, bounce, halo]);
 
   const bloccata = stato === 'bloccata';
   const premium = stato === 'premium';
@@ -131,7 +147,7 @@ function Nodo({
       )}
       <Pressable
         accessibilityRole="button"
-        accessibilityLabel={`Lezione ${lezione.indice + 1}, ${ETICHETTA_STATO[stato]}`}
+        accessibilityLabel={`Lezione ${lezione.indice + 1}, unità ${NOMI_UNITA[lezione.difficolta]}, ${ETICHETTA_STATO[stato]}`}
         onPressIn={() => {
           Animated.spring(premuto, {
             toValue: 1,
@@ -218,16 +234,28 @@ function Nodo({
  * Meglio di sedici lucchetti identici da scorrere.
  */
 /**
+ * Che cosa sblocca una lezione chiusa, detto come lo cercherà l'occhio.
+ *
+ * La numerazione riparte da uno a ogni unità, quindi per la prima
+ * lezione di un'unità il numero da solo non basta: diceva «completa la
+ * lezione 1», cioè sé stessa, mentre quella da fare era l'ultima
+ * dell'unità precedente.
+ */
+export function testoBlocco(lezione: Lezione, precedente: Lezione | undefined): string {
+  if (!precedente) return 'Completa la lezione precedente con almeno una stella per sbloccare questa.';
+  const numero = precedente.indice + 1;
+  return precedente.difficolta === lezione.difficolta
+    ? `Completa la lezione ${numero} con almeno una stella per sbloccare questa.`
+    : `Completa la lezione ${numero} dell’unità ${NOMI_UNITA[precedente.difficolta]}, l’ultima, con almeno una stella per sbloccare questa.`;
+}
+
+/**
  * Un nodo bloccato prima non reagiva al tocco: premevi e non succedeva
  * nulla, che è come si comporta un'app rotta. Ora dice perché.
  */
-function spiegaBlocco(indicePrecedente: number) {
+function spiegaBlocco(lezione: Lezione, precedente: Lezione | undefined) {
   Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning).catch(() => {});
-  Alert.alert(
-    'Lezione ancora chiusa',
-    `Completa la lezione ${indicePrecedente + 1} con almeno una stella per sbloccare questa.`,
-    [{ text: 'Ho capito' }]
-  );
+  Alert.alert('Lezione ancora chiusa', testoBlocco(lezione, precedente), [{ text: 'Ho capito' }]);
 }
 
 /** Le righe che compongono il percorso, appiattite per la lista. */
@@ -242,7 +270,8 @@ type Riga =
       stelle: number;
       inizia: boolean;
       offset: number;
-      indicePrecedente: number;
+      /** La lezione che la sblocca, anche quando sta nell'unità prima. */
+      precedente: Lezione | undefined;
     };
 
 export default function PercorsoScreen({ route, navigation }: RootStackScreenProps<'Percorso'>) {
@@ -275,7 +304,7 @@ export default function PercorsoScreen({ route, navigation }: RootStackScreenPro
         completate: u.lezioni.filter((l) => (state.lezioni[l.id] ?? 0) >= 1).length,
       });
 
-      u.lezioni.forEach((lezione, i) => {
+      u.lezioni.forEach((lezione) => {
         contatore += 1;
         out.push({
           chiave: lezione.id,
@@ -285,7 +314,7 @@ export default function PercorsoScreen({ route, navigation }: RootStackScreenPro
           stelle: state.lezioni[lezione.id] ?? 0,
           inizia: lezione.id === primaDaFare,
           offset: OFFSETS[contatore % OFFSETS.length],
-          indicePrecedente: u.lezioni[i - 1]?.indice ?? lezione.indice,
+          precedente: ordine[contatore - 1],
         });
       });
     }
@@ -363,7 +392,7 @@ export default function PercorsoScreen({ route, navigation }: RootStackScreenPro
               tinte={tinte}
               onPress={() =>
                 item.stato === 'bloccata'
-                  ? spiegaBlocco(item.indicePrecedente)
+                  ? spiegaBlocco(item.lezione, item.precedente)
                   : navigation.navigate('Lezione', { materia, lezioneId: item.lezione.id })
               }
             />
