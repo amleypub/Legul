@@ -139,8 +139,17 @@ function Scorciatoia({
 }
 
 export default function HomeScreen() {
-  const { state, streak, livello, prossimoLivello, progressoLivello, copertura, obiettivoOggi } =
-    useGamification();
+  const {
+    state,
+    streak,
+    puntiOggi,
+    materieProgramma,
+    livello,
+    prossimoLivello,
+    progressoLivello,
+    copertura,
+    obiettivoOggi,
+  } = useGamification();
   // La Home sta dentro il tab navigator: la tab «Quiz» è una sorella.
   const navigation = useNavigation<{
     navigate: (schermata: string, parametri?: object) => void;
@@ -158,9 +167,13 @@ export default function HomeScreen() {
     [state.mazzoRipasso]
   );
 
-  // Il calcolo attraversa i percorsi di tutte le materie: va fatto una
-  // volta e rifatto solo quando cambiano le stelle.
-  const ripresa = useMemo(() => lezioneDoveRiprendere(materie, state.lezioni), [state.lezioni]);
+  // Il calcolo attraversa i percorsi delle materie del programma: va
+  // fatto una volta e rifatto solo quando cambiano le stelle. Le materie
+  // della rosa che non si portano non sono un posto da cui riprendere.
+  const ripresa = useMemo(
+    () => lezioneDoveRiprendere(materieProgramma, state.lezioni),
+    [materieProgramma, state.lezioni]
+  );
   const etichettaRipresa = !ripresa
     ? 'Rivedi il percorso'
     : state.quizCompletati > 0
@@ -177,9 +190,9 @@ export default function HomeScreen() {
    */
   const lezioniAlProssimo = useMemo(() => {
     if (!prossimoLivello) return 0;
-    const totali = totaleLezioni(materie);
+    const totali = totaleLezioni(materieProgramma);
     return Math.max(1, Math.ceil((prossimoLivello.sogliaCopertura - copertura) * totali));
-  }, [prossimoLivello, copertura]);
+  }, [prossimoLivello, copertura, materieProgramma]);
 
   /**
    * Il conto alla rovescia e il ritmo che serve.
@@ -192,10 +205,29 @@ export default function HomeScreen() {
     if (!state.esame.dataEsame) return null;
     const oggi = oggiISO();
     const giorni = giorniAllEsame(state.esame.dataEsame, oggi);
-    const totali = totaleLezioni(materie);
+    const totali = totaleLezioni(materieProgramma);
     const rimaste = Math.max(0, Math.round(totali * (1 - copertura)));
     return { giorni, ritmo: ritmoNecessario(rimaste, giorni), rimaste };
-  }, [state.esame.dataEsame, copertura]);
+  }, [state.esame.dataEsame, copertura, materieProgramma]);
+
+  /*
+    La riga sotto il conto alla rovescia.
+
+    Il ritmo è nullo in due casi diversi: programma finito, oppure
+    nessun giorno rimasto. Il giorno dell'esame la Home diceva «Hai
+    svolto tutto il programma» anche a chi ne aveva fatto un terzo.
+  */
+  const testoRitmo = !esame
+    ? ''
+    : esame.rimaste === 0
+      ? 'Hai svolto tutto il programma: da qui in avanti è ripasso.'
+      : esame.ritmo === null
+        ? 'Oggi niente lezioni nuove: è il giorno della prova, concentrati su quella.'
+        : esame.ritmo === 1
+          ? 'Per finire il programma in tempo serve una lezione al giorno.'
+          : `Per finire il programma in tempo servono ${esame.ritmo.toLocaleString(
+              'it-IT'
+            )} lezioni al giorno.`;
 
   /**
    * La materia su cui conviene lavorare adesso, se i dati bastano per
@@ -217,12 +249,10 @@ export default function HomeScreen() {
     [state.lezioni, state.perMateria, state.mazzoRipasso, state.esame]
   );
 
-  const obiettivoRaggiunto = state.puntiOggi >= obiettivoOggi;
-  const testoObiettivo = messaggioObiettivo(
-    state.puntiOggi,
-    state.andatura,
-    PUNTI.rispostaCorretta
-  );
+  // I punti di oggi, non quelli dell'ultimo giorno di attività: vedi
+  // `puntiDiOggi`.
+  const obiettivoRaggiunto = puntiOggi >= obiettivoOggi;
+  const testoObiettivo = messaggioObiettivo(puntiOggi, state.andatura, PUNTI.rispostaCorretta);
 
   // Alla striscia serve la streak *salvata*, non quella corretta: i giorni
   // accesi sono la cronologia vera, e vanno mostrati anche quando la serie
@@ -333,13 +363,7 @@ export default function HomeScreen() {
               </LinearGradient>
               <View style={styles.contoTesto}>
                 <Text style={styles.contoTitolo}>{testoConto(esame.giorni)}</Text>
-                <Text style={styles.contoSub}>
-                  {esame.ritmo === null
-                    ? 'Hai svolto tutto il programma: da qui in avanti è ripasso.'
-                    : `Per finire il programma in tempo servono ${esame.ritmo.toLocaleString(
-                        'it-IT'
-                      )} lezioni al giorno.`}
-                </Text>
+                <Text style={styles.contoSub}>{testoRitmo}</Text>
               </View>
               <Icona nome="chevron-forward" size={20} color={colors.accentEdge} />
             </Superficie>
@@ -398,7 +422,7 @@ export default function HomeScreen() {
             icona="school"
             etichetta="Nuove regole"
             titolo="Come funziona l’esame"
-            sottotitolo="Due scritti e un orale in cinque parti: che cosa cambia dalla sessione 2026-2027."
+            sottotitolo="Due scritti e un orale in cinque parti: che cosa cambia dalla sessione 2026."
             onPress={() => navigation.navigate('Esame')}
           />
         </Entrata>
@@ -438,8 +462,8 @@ export default function HomeScreen() {
               style={styles.obiettivo}
             >
               <View style={styles.obiettivoTop}>
-                <AnelloProgresso progresso={state.puntiOggi / obiettivoOggi} size={106}>
-                  <EtichettaAnello valore={`${state.puntiOggi}`} unita="punti" />
+                <AnelloProgresso progresso={puntiOggi / obiettivoOggi} size={106}>
+                  <EtichettaAnello valore={`${puntiOggi}`} unita="punti" />
                 </AnelloProgresso>
                 <View style={styles.obiettivoTesto}>
                   <Text style={styles.obiettivoTitolo}>Obiettivo di oggi</Text>
@@ -829,7 +853,7 @@ const styles = StyleSheet.create({
   },
   stat: { flex: 1, alignItems: 'center', gap: 3 },
   statValore: { ...type.sezione, fontSize: 21, color: colors.text },
-  statLabel: { ...type.etichetta, fontSize: 9.5, color: colors.textFaint },
+  statLabel: { ...type.etichetta, fontSize: 9.5, color: colors.textMuted },
   statsDivider: { width: StyleSheet.hairlineWidth * 1.5, height: 34, backgroundColor: alpha.bordo },
 
   badgeGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm + 2 },
@@ -863,7 +887,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     lineHeight: 16,
   },
-  badgeSpento: { color: colors.textFaint },
+  badgeSpento: { color: colors.textMuted },
   badgeLockPill: {
     position: 'absolute',
     top: 10,

@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   AccessibilityInfo,
+  BackHandler,
   Platform,
   Pressable,
   StyleSheet,
@@ -48,18 +49,26 @@ import { colors, FONT_INTRO, ombra, radius } from '../theme';
      del metodo, con il grafico di una ricerca e le fonti in nota.
 
   Le pagine avanzano da sole. Toccando si va avanti subito, tenendo
-  premuto ci si ferma a leggere, «Salta» porta all'accesso. Con un
-  lettore di schermo attivo non avanza niente da solo: un testo che
-  scappa mentre lo si ascolta è peggio di un testo assente.
+  premuto ci si ferma a leggere, «Salta» porta all'accesso; il tasto
+  indietro di Android torna alla pagina prima. Con un lettore di schermo
+  attivo non avanza niente da solo: un testo che scappa mentre lo si
+  ascolta è peggio di un testo assente.
 */
 
 const MORBIDA = Easing.out(Easing.cubic);
 
-/** Un valore che va da 0 a 1 dopo un ritardo, quando `attivo` diventa vero. */
+/**
+ * Un valore che va da 0 a 1 dopo un ritardo, quando `attivo` diventa vero,
+ * e torna a 0 quando smette di esserlo: tornando a una pagina precedente
+ * il testo di quella dopo non deve restare sovrapposto.
+ */
 function useComparsa(attivo: boolean, ritardo: number, ridotto: boolean, durata = 560) {
   const v = useSharedValue(0);
   useEffect(() => {
-    if (!attivo) return;
+    if (!attivo) {
+      v.value = withTiming(0, { duration: ridotto ? 0 : 200 });
+      return;
+    }
     v.value = ridotto
       ? withTiming(1, { duration: 220 })
       : withDelay(ritardo, withTiming(1, { duration: durata, easing: MORBIDA }));
@@ -266,6 +275,25 @@ export default function IntroScreen({ onFine }: { onFine: () => void }) {
     setPagina(paginaRef.current);
   }, [chiudi]);
 
+  /*
+    Il tasto indietro di Android torna alla pagina prima.
+
+    L'intro sta fuori dalla navigazione e nessuno intercettava il tasto:
+    chi lo premeva per rileggere la pagina appena passata chiudeva l'app.
+    Sulla prima pagina non fa nulla: uscire dall'app al primissimo
+    avvio non è mai ciò che si voleva.
+  */
+  useEffect(() => {
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+      if (paginaRef.current > 0) {
+        paginaRef.current -= 1;
+        setPagina(paginaRef.current);
+      }
+      return true;
+    });
+    return () => sub.remove();
+  }, []);
+
   // ——— Il tempo di ciascuna pagina ———
   const avanzamento = useSharedValue(0);
   const inPausa = useRef(false);
@@ -343,11 +371,11 @@ export default function IntroScreen({ onFine }: { onFine: () => void }) {
   }, [luce, logo, fuoco, ridotto]);
 
   const fase3 = useSharedValue(0);
+  // In entrambi i versi: con il tasto indietro le pagine si ripercorrono.
   useEffect(() => {
-    if (pagina < 1) return;
     const andatura = { duration: ridotto ? 250 : 950, easing: Easing.inOut(Easing.cubic) };
-    fase.value = withTiming(1, andatura);
-    if (pagina >= 2) fase3.value = withTiming(1, { ...andatura, duration: ridotto ? 250 : 700 });
+    fase.value = withTiming(pagina >= 1 ? 1 : 0, andatura);
+    fase3.value = withTiming(pagina >= 2 ? 1 : 0, { ...andatura, duration: ridotto ? 250 : 700 });
   }, [pagina, fase, fase3, ridotto]);
 
   const stileAurora = useAnimatedStyle(() => ({
@@ -390,7 +418,13 @@ export default function IntroScreen({ onFine }: { onFine: () => void }) {
   const principi = useComparsa(seconda, 1500, ridotto, 640);
   const scheda = useComparsa(seconda, 1850, ridotto, 700);
   const note = useComparsa(seconda, 3300, ridotto, 700);
-  const suggerimento = useComparsa(seconda && !lettore, 3900, ridotto, 700);
+  /*
+    Il suggerimento compare già sulla prima pagina, appena il benvenuto è
+    stato letto. Prima arrivava solo sulla seconda e diceva soltanto di
+    tenere premuto: che un tocco portasse avanti non lo diceva nessuno, e
+    chi aspettava pensava che l'app fosse lenta.
+  */
+  const suggerimento = useComparsa(!lettore, 2600, ridotto, 700);
   const stileOcchiello = useStileComparsa(occhiello, ridotto, 6);
   const stileCorpo = useStileComparsa(corpo, ridotto, 8);
   const stilePrincipi = useStileComparsa(principi, ridotto, 8);
@@ -601,7 +635,7 @@ export default function IntroScreen({ onFine }: { onFine: () => void }) {
             style={[styles.suggerimento, { bottom: insets.bottom + 18 }, stileSuggerimento]}
             maxFontSizeMultiplier={1.2}
           >
-            Tieni premuto per leggere con calma
+            Tocca per andare avanti · tieni premuto per leggere
           </Animated.Text>
         )}
       </Pressable>

@@ -61,9 +61,21 @@ export function preparaAudio(): Promise<void> {
   if (preparazione) return preparazione;
   preparazione = (async () => {
     try {
-      // Suona anche con l'interruttore silenzioso, come nei giochi; e va
-      // impostato prima del primo suono, non insieme.
-      await setAudioModeAsync({ playsInSilentMode: true });
+      /*
+        Con l'interruttore silenzioso l'app tace, come ogni app che non
+        è un lettore musicale.
+
+        Prima suonava comunque, «come nei giochi». Ma Legul si apre in
+        biblioteca, in treno, in aula studio: chi abbassa l'interruttore
+        lo fa proprio perché nessuno senta, e un rintocco a ogni risposta
+        esatta lì è il modo più rapido per farsi disinstallare. I suoni
+        si mescolano all'audio delle altre app invece di interromperlo:
+        sono conferme di un istante, non devono fermare la musica di chi
+        studia con le cuffie.
+
+        Va impostato prima del primo suono, non insieme.
+      */
+      await setAudioModeAsync({ playsInSilentMode: false, interruptionMode: 'mixWithOthers' });
     } catch {
       // Sul web e su qualche simulatore la sessione non è configurabile.
     }

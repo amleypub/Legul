@@ -90,7 +90,13 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   const esci = useCallback(async () => {
     if (!supabase) return;
-    await supabase.auth.signOut();
+    /*
+      Solo questo dispositivo. Senza `scope` Supabase revoca tutte le
+      sessioni dell'utente: uscire dal telefono di un amico chiudeva in
+      silenzio anche l'app sul proprio tablet. Con `local` la sessione di
+      qui viene revocata sul server e dimenticata, le altre restano.
+    */
+    await supabase.auth.signOut({ scope: 'local' });
     setSession(null);
   }, []);
 

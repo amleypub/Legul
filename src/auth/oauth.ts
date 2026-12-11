@@ -1,4 +1,5 @@
 import { Platform } from 'react-native';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as WebBrowser from 'expo-web-browser';
 import * as Linking from 'expo-linking';
 import type { Provider } from '@supabase/supabase-js';
@@ -6,6 +7,54 @@ import { supabase } from './supabase';
 
 // Chiude il popup di autenticazione rimasto aperto dopo un reload (solo web).
 WebBrowser.maybeCompleteAuthSession();
+
+/*
+  Quando è partito dall'app l'ultimo accesso.
+
+  Il ritorno con i token nell'indirizzo è un link come un altro: chiunque
+  può costruirne uno con i token del *proprio* account e farlo aprire a
+  qualcun altro. Prima l'app lo accettava sempre, e la vittima si
+  ritrovava dentro l'account dell'altro senza accorgersene — a studiare,
+  e a riversarci i propri progressi. Ora un ritorno vale solo se un
+  accesso è stato avviato da qui, di recente.
+
+  La soluzione vera è il flusso PKCE (`flowType: 'pkce'` nel client):
+  il ritorno porta un codice che vale solo insieme a un segreto rimasto
+  sul telefono, e un link costruito altrove non può aprire nulla. Va però
+  provato con un progetto Supabase vero, sui link dell'email e su
+  entrambi i provider, prima di cambiare il modo in cui si entra.
+*/
+const CHIAVE_ACCESSO_AVVIATO = '@legul/auth/accesso-avviato';
+
+/** Il link dell'email si apre anche il giorno dopo: oltre, si richiede. */
+export const VALIDITA_ACCESSO_MS = 24 * 60 * 60 * 1000;
+
+async function segnaAccessoAvviato(): Promise<void> {
+  await AsyncStorage.setItem(CHIAVE_ACCESSO_AVVIATO, String(Date.now())).catch(() => {});
+}
+
+/** Un accesso usato non deve poterne autorizzare un secondo. */
+async function chiudiAccessoAvviato(): Promise<void> {
+  await AsyncStorage.removeItem(CHIAVE_ACCESSO_AVVIATO).catch(() => {});
+}
+
+async function accessoAvviatoDiRecente(): Promise<boolean> {
+  const salvato = await AsyncStorage.getItem(CHIAVE_ACCESSO_AVVIATO).catch(() => null);
+  if (!salvato) return false;
+  const trascorso = Date.now() - Number(salvato);
+  return trascorso >= 0 && trascorso <= VALIDITA_ACCESSO_MS;
+}
+
+/**
+ * L'indirizzo è il ritorno di accesso di questa app: esattamente quello
+ * passato a Supabase, non uno qualunque che contenga la parola.
+ */
+function eRitornoDiAccesso(url: string): boolean {
+  const prefisso = Linking.createURL('accedi');
+  if (!url.startsWith(prefisso)) return false;
+  const resto = url.slice(prefisso.length);
+  return resto === '' || /^[/?#]/.test(resto);
+}
 
 /**
  * Estrae i token dal frammento (`#access_token=...`) o dalla query string
@@ -34,6 +83,9 @@ export async function accediConProvider(provider: Provider): Promise<void> {
   if (!supabase) throw new Error('Supabase non configurato.');
 
   const redirectTo = Linking.createURL('accedi');
+  // Prima di aprire il browser: su Android il ritorno può arrivare anche
+  // come link, e lì viene accettato solo se l'accesso risulta avviato.
+  await segnaAccessoAvviato();
 
   const { data, error } = await supabase.auth.signInWithOAuth({
     provider,
@@ -56,7 +108,7 @@ export async function accediConProvider(provider: Provider): Promise<void> {
 
   const token = estraiToken(esito.url);
   if (!token) throw new Error('Risposta di accesso non valida.');
-  await consegnaToken(token);
+  if (await consegnaToken(token)) await chiudiAccessoAvviato();
 }
 
 /** Il messaggio d'errore che Supabase mette nell'indirizzo di ritorno, se c'è. */
@@ -100,12 +152,18 @@ async function consegnaToken(token: { access_token: string; refresh_token: strin
  * il link non era più valido, `null` se l'indirizzo non era un ritorno di
  * accesso. Lo stesso link può arrivare due volte — all'avvio e come
  * evento — e la seconda viene ignorata.
+ *
+ * Anche un ritorno con token validi viene ignorato se da questa app non è
+ * partito un accesso nelle ultime ventiquattro ore: vedi in cima al file.
  */
 export async function accettaLinkDiAccesso(url: string): Promise<'ok' | string | null> {
-  if (!supabase || !url.includes('accedi')) return null;
+  if (!supabase || !eRitornoDiAccesso(url)) return null;
   const token = estraiToken(url);
   if (!token) return estraiErrore(url);
-  return (await consegnaToken(token)) ? 'ok' : null;
+  if (!(await accessoAvviatoDiRecente())) return null;
+  const accettato = await consegnaToken(token);
+  if (accettato) await chiudiAccessoAvviato();
+  return accettato ? 'ok' : null;
 }
 
 /**
@@ -114,6 +172,7 @@ export async function accettaLinkDiAccesso(url: string): Promise<'ok' | string |
  */
 export async function inviaLinkEmail(email: string): Promise<void> {
   if (!supabase) throw new Error('Supabase non configurato.');
+  await segnaAccessoAvviato();
   const { error } = await supabase.auth.signInWithOtp({
     email: email.trim(),
     options: { emailRedirectTo: Linking.createURL('accedi') },

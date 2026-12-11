@@ -1,5 +1,12 @@
 import React from 'react';
-import { Pressable, StyleSheet, View, type ViewStyle } from 'react-native';
+import {
+  Pressable,
+  StyleSheet,
+  View,
+  type AccessibilityRole,
+  type AccessibilityState,
+  type ViewStyle,
+} from 'react-native';
 import { BlurView } from 'expo-blur';
 import { LinearGradient } from 'expo-linear-gradient';
 import Animated, { useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
@@ -40,6 +47,13 @@ interface Props {
    */
   tinta?: string;
   accessibilityLabel?: string;
+  /**
+   * Il ruolo per i lettori di schermo, quando la superficie è toccabile.
+   * Di norma è un bottone; una scelta fra opzioni esclusive è un `radio`,
+   * e va detto, altrimenti chi non vede non sa che le altre si spengono.
+   */
+  accessibilityRole?: AccessibilityRole;
+  accessibilityState?: AccessibilityState;
 }
 
 const RIEMPIMENTO: Record<Tono, string> = {
@@ -94,6 +108,8 @@ export function Superficie({
   attiva = false,
   tinta,
   accessibilityLabel,
+  accessibilityRole = 'button',
+  accessibilityState,
 }: Props) {
   const scala = useSharedValue(1);
   const stileAnimato = useAnimatedStyle(() => ({ transform: [{ scale: scala.value }] }));
@@ -173,8 +189,9 @@ export function Superficie({
         scala.value = withSpring(1, molla.tocco);
       }}
       onPress={onPress}
-      accessibilityRole="button"
+      accessibilityRole={accessibilityRole}
       accessibilityLabel={accessibilityLabel}
+      accessibilityState={{ disabled, ...accessibilityState }}
     >
       {involucro}
     </Pressable>

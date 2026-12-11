@@ -6,6 +6,7 @@ import {
   MAX_CARTE,
   piuGiorni,
   prossimaScadenza,
+  unisciMazzi,
   type CartaRipasso,
 } from '../ripasso';
 
@@ -22,25 +23,53 @@ describe('conRisposta', () => {
     expect(conRisposta(mazzo, true, 'altra', OGGI)).toBe(mazzo);
   });
 
-  it('allontana la scadenza a ogni risposta giusta, seguendo gli intervalli', () => {
+  it('allontana la scadenza a ogni risposta giusta, seguendo tutti gli intervalli', () => {
     let mazzo = conRisposta([], false, 'd1', OGGI);
     let giorno = OGGI;
-    for (let i = 0; i < INTERVALLI.length - 1; i++) {
+    for (let i = 0; i < INTERVALLI.length; i++) {
       mazzo = conRisposta(mazzo, true, 'd1', giorno);
       expect(mazzo[0].successi).toBe(i + 1);
       expect(mazzo[0].dovutaIl).toBe(piuGiorni(giorno, INTERVALLI[i]));
       giorno = mazzo[0].dovutaIl;
     }
+    // Anche l'ultimo intervallo, i trentacinque giorni, viene usato.
+    expect(mazzo[0].successi).toBe(INTERVALLI.length);
   });
 
-  it('toglie la carta dal mazzo dopo l’ultimo intervallo', () => {
+  it('toglie la carta dal mazzo solo dopo l’ultimo intervallo', () => {
     let mazzo = conRisposta([], false, 'd1', OGGI);
     let giorno = OGGI;
     for (let i = 0; i < INTERVALLI.length; i++) {
       mazzo = conRisposta(mazzo, true, 'd1', giorno);
-      giorno = mazzo[0]?.dovutaIl ?? giorno;
+      giorno = mazzo[0].dovutaIl;
     }
-    expect(mazzo).toEqual([]);
+    expect(mazzo).toHaveLength(1);
+    expect(conRisposta(mazzo, true, 'd1', giorno)).toEqual([]);
+  });
+
+  /**
+   * Un errore e cinque risposte giuste nello stesso pomeriggio — la
+   * stessa domanda ritrovata in una lezione — toglievano la carta dal
+   * mazzo. La ripetizione dilazionata misura il ricordo a distanza: una
+   * risposta data prima della scadenza non dice nulla.
+   */
+  it('ignora le risposte giuste su una carta non ancora dovuta', () => {
+    let mazzo = conRisposta([], false, 'd1', OGGI);
+    mazzo = conRisposta(mazzo, true, 'd1', OGGI);
+    expect(mazzo[0]).toEqual({ id: 'd1', successi: 1, dovutaIl: piuGiorni(OGGI, 1) });
+    for (let i = 0; i < 6; i++) {
+      const dopo = conRisposta(mazzo, true, 'd1', OGGI);
+      expect(dopo).toBe(mazzo);
+    }
+    // Alla scadenza la risposta torna a contare.
+    expect(conRisposta(mazzo, true, 'd1', piuGiorni(OGGI, 1))[0].successi).toBe(2);
+  });
+
+  it('conta un errore anche su una carta non ancora dovuta', () => {
+    const mazzo: CartaRipasso[] = [{ id: 'd1', successi: 3, dovutaIl: piuGiorni(OGGI, 7) }];
+    expect(conRisposta(mazzo, false, 'd1', OGGI)).toEqual([
+      { id: 'd1', successi: 0, dovutaIl: OGGI },
+    ]);
   });
 
   /**
@@ -78,6 +107,40 @@ describe('conRisposta', () => {
     expect(dopo).toHaveLength(MAX_CARTE);
     expect(dopo.map((c) => c.id)).toContain('nuova');
     expect(dopo.map((c) => c.id)).not.toContain(`d${MAX_CARTE - 1}`);
+  });
+});
+
+describe('unisciMazzi', () => {
+  it('tiene le carte presenti da una parte sola', () => {
+    const esito = unisciMazzi(
+      [{ id: 'a', successi: 0, dovutaIl: OGGI }],
+      [{ id: 'b', successi: 1, dovutaIl: piuGiorni(OGGI, 1) }]
+    );
+    expect(esito.map((c) => c.id).sort()).toEqual(['a', 'b']);
+  });
+
+  it('per la stessa domanda tiene la carta più avanti', () => {
+    const indietro: CartaRipasso = { id: 'a', successi: 1, dovutaIl: piuGiorni(OGGI, 1) };
+    const avanti: CartaRipasso = { id: 'a', successi: 3, dovutaIl: piuGiorni(OGGI, 7) };
+    expect(unisciMazzi([indietro], [avanti])).toEqual([avanti]);
+    expect(unisciMazzi([avanti], [indietro])).toEqual([avanti]);
+  });
+
+  it('a parità di successi tiene la scadenza più lontana', () => {
+    const prima: CartaRipasso = { id: 'a', successi: 2, dovutaIl: piuGiorni(OGGI, 2) };
+    const dopo: CartaRipasso = { id: 'a', successi: 2, dovutaIl: piuGiorni(OGGI, 5) };
+    expect(unisciMazzi([prima], [dopo])).toEqual([dopo]);
+    expect(unisciMazzi([dopo], [prima])).toEqual([dopo]);
+  });
+
+  it('non supera il tetto', () => {
+    const molte = (prefisso: string): CartaRipasso[] =>
+      Array.from({ length: MAX_CARTE }, (_, i) => ({
+        id: `${prefisso}${i}`,
+        successi: 0,
+        dovutaIl: OGGI,
+      }));
+    expect(unisciMazzi(molte('a'), molte('b'))).toHaveLength(MAX_CARTE);
   });
 });
 

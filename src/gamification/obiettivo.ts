@@ -62,6 +62,22 @@ export function puntiObiettivo(andatura: Andatura): number {
 }
 
 /**
+ * I punti guadagnati oggi, secondo il calendario e non lo stato salvato.
+ *
+ * Il valore salvato si azzera solo alla prima attività del giorno nuovo:
+ * preso alla lettera, l'obiettivo di stamattina mostrava i punti di ieri
+ * — magari già «completato» — finché non si rispondeva a una domanda.
+ * Come per la streak, vale solo se l'ultima attività è di oggi.
+ */
+export function puntiDiOggi(
+  puntiOggi: number,
+  ultimaAttivita: string | null,
+  oggi: string
+): number {
+  return ultimaAttivita === oggi ? puntiOggi : 0;
+}
+
+/**
  * Il messaggio sotto l'anello dei progressi.
  *
  * Quando mancano dei punti li traduce in risposte esatte: «ti mancano 40

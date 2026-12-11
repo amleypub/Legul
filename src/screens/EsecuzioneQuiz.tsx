@@ -1,5 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Animated, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import {
+  AccessibilityInfo,
+  Animated,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
 import Rianimato, {
   useAnimatedStyle,
   useSharedValue,
@@ -25,6 +33,11 @@ export interface Tinte {
 
 export interface EsitoQuiz {
   corrette: number;
+  /**
+   * Le domande a cui si è risposto. A cuori esauriti sono meno di quelle
+   * della serie: contare anche quelle mai viste dava a chi si ferma alla
+   * quarta domanda con tre giuste una precisione del trenta per cento.
+   */
   totale: number;
   punti: number;
   badge: string[];
@@ -90,6 +103,7 @@ function Opzione({
       disabled={disabled}
       accessibilityRole="button"
       accessibilityLabel={`${testo}${etichetta}`}
+      accessibilityState={{ selected: stato === 'selezionata', disabled }}
       onPressIn={() => giu(true)}
       onPressOut={() => giu(false)}
       onPress={onPress}
@@ -165,6 +179,19 @@ export function EsecuzioneQuiz({
   const corrette = useRef(0);
   const puntiTotali = useRef(0);
   const badgeRaccolti = useRef<string[]>([]);
+  /*
+    Alzato quando la serie è chiusa. Un doppio tocco su «Vedi il
+    risultato» arrivava prima che la schermata se ne andasse e
+    registrava la stessa lezione due volte: punti e badge doppi.
+  */
+  const finito = useRef(false);
+  /**
+   * Quanto è alto il foglio della spiegazione: sui telefoni piccoli
+   * copriva le ultime opzioni, e con lui sopra non si poteva scorrere
+   * fino a vedere quale fosse la risposta giusta evidenziata.
+   */
+  const [altezzaFoglio, setAltezzaFoglio] = useState(0);
+  const titoloFoglio = useRef<Text>(null);
 
   /*
     La barra di avanzamento anima una larghezza in percentuale, che il
@@ -200,6 +227,22 @@ export function EsecuzioneQuiz({
       sheet.setValue(400);
     }
   }, [confermata, sheet]);
+
+  /*
+    Il lettore di schermo si sposta sull'esito.
+
+    Il foglio compare in fondo mentre il fuoco è rimasto sull'opzione
+    toccata: chi non vede lo schermo non sapeva se aveva risposto giusto
+    finché non andava a cercarlo. L'annuncio lo dice subito, il fuoco
+    sul titolo lo mette dove si continua a leggere.
+  */
+  useEffect(() => {
+    if (!confermata || !titoloFoglio.current) return;
+    const t = setTimeout(() => {
+      if (titoloFoglio.current) AccessibilityInfo.sendAccessibilityEvent(titoloFoglio.current, 'focus');
+    }, 350);
+    return () => clearTimeout(t);
+  }, [confermata, indice]);
 
   if (!domanda) {
     return (
@@ -237,14 +280,22 @@ export function EsecuzioneQuiz({
     setMessaggio(evento.messaggio);
     setPuntiRisposta(evento.puntiGuadagnati);
     setConfermata(true);
+    AccessibilityInfo.announceForAccessibility(
+      corretta
+        ? 'Corretto.'
+        : `Risposta errata. Quella esatta è: ${domanda.opzioni[domanda.rispostaCorretta]}`
+    );
   }
 
   function continua() {
+    if (finito.current) return;
     // `cuori` è già stato decrementato in conferma() al momento dell'errore.
     if (!giusta && senzaCuori) {
+      finito.current = true;
       onFine({
         corrette: corrette.current,
-        totale: domande.length,
+        // Questa è l'ultima risposta data: le successive non sono mai arrivate.
+        totale: indice + 1,
         punti: puntiTotali.current,
         badge: badgeRaccolti.current,
         fallita: true,
@@ -257,6 +308,7 @@ export function EsecuzioneQuiz({
       setConfermata(false);
       return;
     }
+    finito.current = true;
     onFine({
       corrette: corrette.current,
       totale: domande.length,
@@ -273,7 +325,13 @@ export function EsecuzioneQuiz({
         <Pressable onPress={onEsci} hitSlop={12} accessibilityRole="button" accessibilityLabel="Chiudi">
           <Icona nome="close" size={28} color={colors.textMuted} />
         </Pressable>
-        <View style={styles.progressTrack}>
+        <View
+          style={styles.progressTrack}
+          accessible
+          accessibilityRole="progressbar"
+          accessibilityLabel={`Domanda ${indice + 1} di ${domande.length}`}
+          accessibilityValue={{ min: 0, max: domande.length, now: indice + (confermata ? 1 : 0) }}
+        >
           <Rianimato.View
             style={[styles.progressFill, { backgroundColor: tinte.start }, stileAvanzamento]}
           />
@@ -283,14 +341,25 @@ export function EsecuzioneQuiz({
             {indice + 1}/{domande.length}
           </Text>
         ) : (
-          <Animated.View style={[styles.cuoriWrap, { transform: [{ translateX: heartShake }] }]}>
+          <Animated.View
+            style={[styles.cuoriWrap, { transform: [{ translateX: heartShake }] }]}
+            accessible
+            accessibilityLabel={cuori === 1 ? 'Un cuore rimasto' : `${cuori} cuori rimasti`}
+          >
             <Icona nome="heart" size={22} color="#E4405F" />
             <Text style={styles.cuoriTesto}>{cuori}</Text>
           </Animated.View>
         )}
       </View>
 
-      <ScrollView style={styles.body} contentContainerStyle={styles.bodyContent}>
+      <ScrollView
+        style={styles.body}
+        contentContainerStyle={[
+          styles.bodyContent,
+          // Con il foglio aperto l'ultima opzione deve poter salire sopra di lui.
+          confermata && { paddingBottom: altezzaFoglio + spacing.md },
+        ]}
+      >
         <Text style={styles.kicker}>{kicker}</Text>
         <Text style={styles.domandaTesto}>{domanda.domanda}</Text>
 
@@ -344,6 +413,7 @@ export function EsecuzioneQuiz({
             giusta ? styles.sheetOk : styles.sheetKo,
             { transform: [{ translateY: sheet }] },
           ]}
+          onLayout={(e) => setAltezzaFoglio(e.nativeEvent.layout.height)}
         >
           <View style={styles.sheetHeader}>
             <Icona
@@ -351,7 +421,11 @@ export function EsecuzioneQuiz({
               size={28}
               color={giusta ? colors.success : colors.error}
             />
-            <Text style={[styles.sheetTitolo, { color: giusta ? colors.success : colors.error }]}>
+            <Text
+              ref={titoloFoglio}
+              accessibilityRole="header"
+              style={[styles.sheetTitolo, { color: giusta ? colors.success : colors.error }]}
+            >
               {giusta ? 'Corretto!' : 'Risposta errata'}
             </Text>
             <Text style={styles.sheetPunti}>+{puntiRisposta} punti</Text>

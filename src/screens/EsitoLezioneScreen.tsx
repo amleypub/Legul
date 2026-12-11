@@ -20,6 +20,7 @@ import { Bottone } from '../components/Bottone';
 import { Monolite } from '../components/Monolite';
 import { Polvere } from '../components/Polvere';
 import { playSound, suonoStella } from '../audio/sounds';
+import { esitoCompleto, indietroOppureHome } from '../navigation/linking';
 import type { RootStackScreenProps } from '../navigation/types';
 import { alpha, colors, molla, ombra, radius, spacing, tintaMateria } from '../theme';
 
@@ -61,13 +62,16 @@ function StatBlocco({
   label,
   valore,
   icona,
+  valoreLetto = valore,
 }: {
   label: string;
   valore: string;
   icona: string;
+  /** Il valore per il lettore di schermo, quando quello mostrato è ancora in animazione. */
+  valoreLetto?: string;
 }) {
   return (
-    <View style={styles.statCard}>
+    <View style={styles.statCard} accessible accessibilityLabel={`${label}: ${valoreLetto}`}>
       <Icona nome={icona} size={16} color={colors.textMuted} />
       <Text style={styles.statValore} numberOfLines={1} adjustsFontSizeToFit>
         {valore}
@@ -82,9 +86,11 @@ export default function EsitoLezioneScreen({
   navigation,
 }: RootStackScreenProps<'EsitoLezione'>) {
   const { materia, lezioneId, fallito, corrette, totale, stelle, punti, messaggio, nuoviBadge } =
-    route.params;
+    esitoCompleto(route.params);
   const tinte = tintaMateria(materia);
   const badgeSbloccati = BADGES.filter((b) => nuoviBadge.includes(b.id));
+  // `totale` sono le domande a cui si è risposto: a cuori esauriti
+  // contare anche quelle mai viste abbassava la precisione a caso.
   const precisione = totale > 0 ? Math.round((corrette / totale) * 100) : 0;
 
   const { state, impostaPromemoria, segnaPromemoriaProposto } = useGamification();
@@ -185,7 +191,7 @@ export default function EsitoLezioneScreen({
           },
         ]
       : []),
-    { label: 'Continua', onPress: () => navigation.goBack(), primaria: !fallito },
+    { label: 'Continua', onPress: () => indietroOppureHome(navigation), primaria: !fallito },
   ].sort((a, b) => Number(a.primaria) - Number(b.primaria));
 
   return (
@@ -218,11 +224,18 @@ export default function EsitoLezioneScreen({
             </View>
           )}
 
-          <Text style={styles.titolo}>{titolo}</Text>
+          <Text style={styles.titolo} accessibilityRole="header">
+            {titolo}
+          </Text>
           <Text style={styles.messaggio}>{messaggio}</Text>
 
           <View style={styles.statsRow}>
-            <StatBlocco label="Punti" valore={`+${puntiMostrati}`} icona="flash" />
+            <StatBlocco
+              label="Punti"
+              valore={`+${puntiMostrati}`}
+              valoreLetto={`+${punti}`}
+              icona="flash"
+            />
             <StatBlocco label="Precisione" valore={`${precisione}%`} icona="analytics" />
             <StatBlocco label="Risposte" valore={`${corrette}/${totale}`} icona="checkmark-done" />
           </View>

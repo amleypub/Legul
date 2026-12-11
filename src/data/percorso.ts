@@ -1,5 +1,6 @@
 import type { Difficolta, Materia, QuizQuestion } from '../types';
 import { tutteLeDomande } from './questions';
+import { MATERIE_A_SCELTA, materie as tutteLeMaterie } from './quizzes';
 
 export const DOMANDE_PER_LEZIONE = 10;
 
@@ -240,4 +241,22 @@ export function coperturaProgramma(
 /** Quante lezioni contiene in tutto il percorso delle materie passate. */
 export function totaleLezioni(materie: Materia[]): number {
   return materie.reduce((n, m) => n + lezioniInOrdine(m).length, 0);
+}
+
+/**
+ * Le materie del programma di chi usa l'app: quelle obbligatorie più la
+ * materia a scelta che porta.
+ *
+ * Il programma svolto, il livello e le lezioni al giorno si contavano su
+ * tutte e dodici le materie, ma della rosa se ne porta una sola: chi
+ * aveva finito tutto ciò che gli serviva leggeva di essere a metà
+ * strada, e si vedeva chiedere un ritmo gonfiato da cinque percorsi che
+ * non farà mai. Finché la scelta non è stata fatta non si può sapere
+ * quale sia, e allora contano tutte: meglio un conto prudente che uno
+ * che dimentica la materia giusta.
+ */
+export function materieDelProgramma(materiaScelta: string | null): Materia[] {
+  const portata = MATERIE_A_SCELTA.find((m) => m === materiaScelta);
+  if (!portata) return tutteLeMaterie;
+  return tutteLeMaterie.filter((m) => !MATERIE_A_SCELTA.includes(m) || m === portata);
 }

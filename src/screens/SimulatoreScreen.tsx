@@ -26,7 +26,8 @@ const ICONA: Record<MateriaCaso, string> = {
 export default function SimulatoreScreen({ navigation }: RootStackScreenProps<'Simulatore'>) {
   const { state } = useGamification();
   const svolti = state.casiSvolti;
-  const suggerito = casoSuggerito(casi, svolti);
+  const suggerito = casoSuggerito(casi, svolti, (id) => casoAccessibile(id, state.premium));
+  const suggeritoLibero = suggerito ? casoAccessibile(suggerito.id, state.premium) : true;
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
@@ -63,7 +64,7 @@ export default function SimulatoreScreen({ navigation }: RootStackScreenProps<'S
       >
         <Icona nome="school-outline" size={17} color={colors.accentTesto} />
         <Text style={styles.rimandoTesto}>Come funziona l’esame dopo la riforma</Text>
-        <Icona nome="chevron-forward" size={16} color="#9AA3B2" />
+        <Icona nome="chevron-forward" size={16} color={colors.titanio} />
       </Pressable>
 
       {suggerito && (
@@ -82,14 +83,19 @@ export default function SimulatoreScreen({ navigation }: RootStackScreenProps<'S
                 { borderColor: `${materiaColors[TINTA[suggerito.materia]].edge}38` },
               ]}
             >
-              <Text
-                style={[
-                  styles.suggeritoMateria,
-                  { color: materiaColors[TINTA[suggerito.materia]].edge },
-                ]}
-              >
-                {suggerito.materia}
-              </Text>
+              <View style={styles.suggeritoTestata}>
+                <Text
+                  style={[
+                    styles.suggeritoMateria,
+                    { color: materiaColors[TINTA[suggerito.materia]].edge },
+                  ]}
+                >
+                  {suggerito.materia}
+                </Text>
+                {/* Di norma non succede: il suggerimento sceglie fra i casi
+                    aperti. Se capita, il lucchetto si vede prima del tocco. */}
+                {!suggeritoLibero && <Text style={styles.cartaRiservato}>PREMIUM</Text>}
+              </View>
               <Text style={styles.suggeritoTitolo}>{suggerito.titolo}</Text>
               <Text style={styles.suggeritoNota}>
                 {svolti[suggerito.id] === undefined
@@ -97,9 +103,10 @@ export default function SimulatoreScreen({ navigation }: RootStackScreenProps<'S
                   : `Il tuo miglior risultato: ${svolti[suggerito.id]} punti su 100.`}
               </Text>
               <Bottone
-                label="Inizia la simulazione"
+                label={suggeritoLibero ? 'Inizia la simulazione' : 'Sblocca con Premium'}
+                icona={suggeritoLibero ? undefined : 'lock-closed'}
                 onPress={() => navigation.navigate('CasoPratico', { casoId: suggerito.id })}
-          variante="chiaro"
+                variante="chiaro"
                 style={styles.suggeritoBtn}
               />
             </LinearGradient>
@@ -125,6 +132,13 @@ export default function SimulatoreScreen({ navigation }: RootStackScreenProps<'S
                   <Pressable
                     onPress={() => navigation.navigate('CasoPratico', { casoId: caso.id })}
                     accessibilityRole="button"
+                    accessibilityLabel={`${caso.titolo}, ${
+                      !libero
+                        ? 'riservato a Premium'
+                        : migliore === undefined
+                          ? 'da fare'
+                          : `miglior risultato ${migliore} su 100`
+                    }`}
                     style={({ pressed }) => [styles.carta, pressed && styles.cartaPremuta]}
                   >
                     <View style={[styles.cartaIcona, { backgroundColor: tinte.soft }]}>
@@ -148,7 +162,7 @@ export default function SimulatoreScreen({ navigation }: RootStackScreenProps<'S
                     {!libero ? (
                       <Text style={styles.cartaRiservato}>PREMIUM</Text>
                     ) : migliore === undefined ? (
-                      <Icona nome="chevron-forward" size={17} color="#B6BECC" />
+                      <Icona nome="chevron-forward" size={17} color={colors.titanio} />
                     ) : (
                       <Text
                         style={[
@@ -225,6 +239,7 @@ const styles = StyleSheet.create({
 
   suggeritoWrap: { },
   suggerito: { borderRadius: radius.xl, borderWidth: 1, padding: spacing.md, gap: 3 },
+  suggeritoTestata: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   suggeritoMateria: {
     fontSize: 11,
     fontWeight: '600',

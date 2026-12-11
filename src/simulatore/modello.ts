@@ -122,15 +122,24 @@ export function esitoSimulazione(caso: CasoPratico, presi: string[]): Esito {
  * Prima quelli mai affrontati, poi quelli andati peggio: riproporre per
  * primo un caso già preso al novanta per cento sarebbe tempo speso a
  * confermare quello che si sa già.
+ *
+ * Solo fra quelli che si possono aprire. Chi non ha Premium, finiti i
+ * casi dell'assaggio, si vedeva proporre «Riprendi da qui» un caso
+ * riservato: toccava «Inizia la simulazione» e trovava il muro. Fra i
+ * casi aperti ce n'è sempre almeno uno; se un giorno non fosse così si
+ * ripiega sull'elenco intero, e la schermata mostra il lucchetto.
  */
 export function casoSuggerito(
   elenco: CasoPratico[],
-  svolti: Record<string, number>
+  svolti: Record<string, number>,
+  accessibile: (casoId: string) => boolean = () => true
 ): CasoPratico | undefined {
-  if (elenco.length === 0) return undefined;
-  const mai = elenco.find((c) => svolti[c.id] === undefined);
+  const aperti = elenco.filter((c) => accessibile(c.id));
+  const candidati = aperti.length > 0 ? aperti : elenco;
+  if (candidati.length === 0) return undefined;
+  const mai = candidati.find((c) => svolti[c.id] === undefined);
   if (mai) return mai;
-  return [...elenco].sort((a, b) => (svolti[a.id] ?? 0) - (svolti[b.id] ?? 0))[0];
+  return [...candidati].sort((a, b) => (svolti[a.id] ?? 0) - (svolti[b.id] ?? 0))[0];
 }
 
 /** Somma dei pesi di un caso: deve fare cento. */

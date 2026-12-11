@@ -25,6 +25,16 @@ const ICONA_MATERIALE: Record<MaterialeEsame['categoria'], string> = {
   'Cancelleria e utilità': 'briefcase',
 };
 
+/**
+ * La dichiarazione richiesta dal programma di affiliazione.
+ *
+ * Stava solo in fondo all'elenco, dopo tredici prodotti: chi tocca un
+ * link lo fa molto prima di arrivarci. Ora apre la schermata e resta
+ * anche in coda, e ogni bottone dice di essere un link affiliato.
+ */
+const DICHIARAZIONE_AFFILIATI =
+  'In qualità di Affiliati Amazon, riceviamo un guadagno dagli acquisti idonei effettuati tramite i link presenti in questa sezione, senza alcun costo aggiuntivo per te.';
+
 async function apriSuAmazon(m: MaterialeEsame) {
   try {
     await Linking.openURL(buildAffiliateUrl(m));
@@ -53,16 +63,23 @@ export default function MaterialeScreen() {
         <View style={styles.headerCard}>
           <Monolite state="studying" size={72} />
           <Text style={styles.headerText}>
-            Tutto ciò che ti serve per la prova: i codici ammessi in sede d’esame, i manuali per
-            esercitarti e qualche accessorio salva-tempo.
+            I codici, i manuali per esercitarti e qualche accessorio salva-tempo. Agli scritti
+            sono ammessi solo i codici annotati con la giurisprudenza, e le regole di dettaglio le
+            pubblica ciascuna Corte d’appello: controlla quelle della tua prima di comprare.
           </Text>
+        </View>
+        <View style={styles.avvisoAffiliati}>
+          <Icona nome="information-circle" size={15} color={colors.textMuted} />
+          <Text style={styles.avvisoAffiliatiTesto}>{DICHIARAZIONE_AFFILIATI}</Text>
         </View>
         </>
       }
       renderSectionHeader={({ section }) => (
         <View style={styles.categoriaRow}>
           <Icona nome={ICONA_CATEGORIA[section.title]} size={20} color={colors.accentTesto} />
-          <Text style={styles.categoria}>{section.title}</Text>
+          <Text style={styles.categoria} accessibilityRole="header">
+            {section.title}
+          </Text>
         </View>
       )}
       renderItem={({ item }) => (
@@ -71,6 +88,8 @@ export default function MaterialeScreen() {
           style={styles.cardOuter}
           contentStyle={styles.card}
           onPress={() => apriSuAmazon(item)}
+          accessibilityRole="link"
+          accessibilityLabel={`${item.titolo}. ${item.descrizione} Vedi su Amazon, link affiliato`}
         >
           <View style={styles.iconTile}>
             <Icona nome={ICONA_MATERIALE[item.categoria]} size={22} color={colors.accentEdge} />
@@ -82,16 +101,13 @@ export default function MaterialeScreen() {
             </Text>
             <View style={styles.chip}>
               <Icona nome="cart" size={13} color={colors.primary} />
-              <Text style={styles.chipTesto}>Vedi su Amazon</Text>
+              <Text style={styles.chipTesto}>Vedi su Amazon · link affiliato</Text>
             </View>
           </View>
         </Superficie>
       )}
       ListFooterComponent={
-        <Text style={styles.disclosure}>
-          In qualità di Affiliati Amazon, riceviamo un guadagno dagli acquisti idonei effettuati
-          tramite i link presenti in questa sezione, senza alcun costo aggiuntivo per te.
-        </Text>
+        <Text style={styles.disclosure}>{DICHIARAZIONE_AFFILIATI}</Text>
       }
     />
     </Sfondo>
@@ -113,6 +129,14 @@ const styles = StyleSheet.create({
     borderColor: alpha.bordo,
   },
   headerText: { flex: 1, fontSize: 13, color: colors.textMuted, lineHeight: 19 },
+  avvisoAffiliati: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    gap: 6,
+    paddingHorizontal: spacing.xs,
+    marginTop: spacing.xs,
+  },
+  avvisoAffiliatiTesto: { flex: 1, fontSize: 11.5, color: colors.textMuted, lineHeight: 16 },
   categoriaRow: {
     flexDirection: 'row',
     alignItems: 'center',

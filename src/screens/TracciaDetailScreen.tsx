@@ -249,7 +249,7 @@ export default function TracciaDetailScreen({
           {conteggio !== null && conteggio > 0 ? (
             <Text style={styles.confrontoConteggio}>{conteggio}</Text>
           ) : (
-            <Icona nome="chevron-forward" size={17} color="#B6BECC" />
+            <Icona nome="chevron-forward" size={17} color={colors.titanio} />
           )}
         </Pressable>
 
@@ -273,7 +273,7 @@ export default function TracciaDetailScreen({
               Come l’hai impostata tu, con le norme su cui ti sei basato
             </Text>
           </View>
-          <Icona nome="chevron-forward" size={17} color="#B6BECC" />
+          <Icona nome="chevron-forward" size={17} color={colors.titanio} />
         </Pressable>
       </View>
 

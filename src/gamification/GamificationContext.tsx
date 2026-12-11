@@ -12,11 +12,10 @@ import { setAudioEnabled } from '../audio/sounds';
 import { useAuth } from '../auth/AuthContext';
 import { streakEffettiva } from './settimana';
 import { conRisposta, daElencoPiatto, oggiISO, type CartaRipasso } from './ripasso';
-import { coperturaProgramma } from '../data/percorso';
-import { OBIETTIVO_PREDEFINITO, puntiObiettivo, type Andatura } from './obiettivo';
+import { coperturaProgramma, materieDelProgramma } from '../data/percorso';
+import { OBIETTIVO_PREDEFINITO, puntiDiOggi, puntiObiettivo, type Andatura } from './obiettivo';
 import { PROFILO_VUOTO, type ProfiloEsame } from '../data/scelte';
-import { materie } from '../data/quizzes';
-import type { QuizQuestion } from '../types';
+import type { Materia, QuizQuestion } from '../types';
 import {
   annullaPromemoria,
   chiediPermesso,
@@ -26,6 +25,7 @@ import {
 import {
   caricaProgressi,
   scaricaProgressi,
+  sincronizzaProgressi,
   unisciProgressi,
   type ProgressiRemoti,
 } from './sync';
@@ -165,7 +165,7 @@ export interface GamificationState {
    *
    * Come l'accesso proposto qui sotto, è un fatto del telefono e non
    * dell'account: non va sul cloud. Chi installa l'app su un tablet la
-   * rivede una volta, ed è giusto così — dura meno di dieci secondi.
+   * rivede una volta, ed è giusto così — dura pochi secondi.
    */
   introVista: boolean;
   /**
@@ -225,6 +225,19 @@ export interface GamificationState {
    * ha lo stesso significato di un risultato misurato dall'app.
    */
   casiSvolti: Record<string, number>;
+  /**
+   * L'account a cui appartengono questi progressi; `null` se sono di un
+   * ospite.
+   *
+   * Uscendo dall'account i progressi restano sul telefono, e prima il
+   * primo accesso successivo li fondeva in qualunque account, anche di
+   * un'altra persona: su un telefono condiviso le lezioni, i badge,
+   * Premium e le scelte d'esame di uno finivano per sempre nell'account
+   * dell'altro. Ora all'accesso si fondono soltanto i progressi di un
+   * ospite o dello stesso account. Resta sul dispositivo: non va sul
+   * cloud.
+   */
+  proprietarioId: string | null;
 }
 
 const initialState: GamificationState = {
@@ -251,6 +264,7 @@ const initialState: GamificationState = {
   perMateria: {},
   mazzoRipasso: [],
   casiSvolti: {},
+  proprietarioId: null,
 };
 
 export interface EventoGamification {
@@ -270,6 +284,18 @@ interface GamificationContextValue {
    */
   streak: number;
   /**
+   * Punti guadagnati oggi. Da usare al posto di `state.puntiOggi`, che
+   * sono i punti dell'ultimo giorno di attività: fino alla prima risposta
+   * di oggi l'obiettivo mostrava ancora quelli di ieri.
+   */
+  puntiOggi: number;
+  /**
+   * Le materie del programma: le obbligatorie più quella a scelta che si
+   * porta, oppure tutte finché non la si è scelta. Vedi
+   * `materieDelProgramma`.
+   */
+  materieProgramma: Materia[];
+  /**
    * Falso finché i progressi non sono stati letti dal dispositivo: senza
    * questa distinzione «nessun dato» e «dati non ancora arrivati» sono
    * indistinguibili, e le schermate mostrano un vuoto che non è vero.
@@ -281,7 +307,8 @@ interface GamificationContextValue {
   progressoLivello: number;
   /**
    * Quota di programma svolto (0–1): lezioni superate con almeno una
-   * stella sul totale. È la misura da cui dipende il livello.
+   * stella sul totale delle materie del programma. È la misura da cui
+   * dipende il livello.
    */
   copertura: number;
   /**
@@ -347,11 +374,18 @@ interface GamificationContextValue {
    */
   impostaPromemoria(attivo: boolean, ora?: number): Promise<boolean>;
   /**
-   * Riporta i progressi a zero su questo dispositivo, conservando le
-   * preferenze locali (audio). Usato quando si elimina l'account: i dati
-   * non devono restare sul telefono dopo la cancellazione.
+   * «Azzera i progressi» del Profilo: riporta i progressi a zero, qui e
+   * sull'account se si è dentro, conservando le preferenze locali e
+   * Premium. La voce promette di ripartire «mantenendo account e
+   * contenuti», e Premium è un contenuto pagato.
    */
   azzeraProgressi(): void;
+  /**
+   * Dopo l'eliminazione dell'account: come l'azzeramento, ma revoca
+   * anche Premium e lascia i dati come quelli di un ospite. I dati
+   * dell'account non devono restare sul telefono dopo la cancellazione.
+   */
+  dimenticaAccount(): void;
 }
 
 export function stellePerRisultato(corrette: number, totale: number): number {
@@ -397,6 +431,10 @@ export function conBadgeAggiornati(s: GamificationState): {
     'cinquanta-corrette': s.risposteCorrette >= 50,
     'streak-3': s.streak >= 3,
     'streak-7': s.streak >= 7,
+    // Tre stelle vogliono dire nessun errore: è il quiz senza errori.
+    // Prima questo badge veniva aggiunto a mano dentro la lezione, e
+    // così non risultava mai nuovo: la schermata d'esito non lo mostrava.
+    'quiz-perfetto': Object.values(s.lezioni).some((stelle) => stelle >= 3),
     'prima-traccia': s.tracceLette.length >= 1,
     'cinque-tracce': s.tracceLette.length >= 5,
     'mille-punti': s.punti >= 1000,
@@ -413,6 +451,11 @@ export function conBadgeAggiornati(s: GamificationState): {
  * riguardano il dispositivo e non i dati dell'utente: azzerare anche
  * l'audio sarebbe una sorpresa sgradita, e non è ciò che si chiede
  * eliminando un account.
+ *
+ * Revoca Premium e lascia i dati senza proprietario: è ciò che serve
+ * quando l'account non c'è più, o quando i progressi sul telefono sono di
+ * un'altra persona. Per l'azzeramento chiesto dal Profilo c'è
+ * `progressiRicominciati`.
  */
 export function progressiAzzerati(s: GamificationState): GamificationState {
   return {
@@ -436,6 +479,43 @@ export function progressiAzzerati(s: GamificationState): GamificationState {
   };
 }
 
+/**
+ * «Azzera i progressi» dal Profilo: si riparte da zero restando chi si
+ * è.
+ *
+ * Prima usava la stessa funzione dell'eliminazione dell'account, e chi
+ * aveva pagato Premium lo perdeva azzerando le lezioni, mentre la voce
+ * prometteva di ripartire «mantenendo account e contenuti». Premium e
+ * l'account a cui appartengono i dati restano.
+ */
+export function progressiRicominciati(s: GamificationState): GamificationState {
+  return { ...progressiAzzerati(s), premium: s.premium, proprietarioId: s.proprietarioId };
+}
+
+/**
+ * Lo stato locale dopo l'accesso di `utenteId`, fuso con quello che
+ * l'account ha sul cloud (`null` se non ha nulla o non si è potuto
+ * leggere).
+ *
+ * I progressi di un ospite, o già di questo account, si fondono. Quelli
+ * di un altro account no: prima vengono azzerati, conservando le
+ * preferenze del telefono, e con loro le scelte d'esame — sono
+ * dell'altra persona, e nella fusione la scelta locale vince su quella
+ * remota. Premium non passa da un account all'altro.
+ */
+export function statoAllAccesso(
+  s: GamificationState,
+  utenteId: string,
+  remoto: ProgressiRemoti | null
+): GamificationState {
+  const base =
+    s.proprietarioId !== null && s.proprietarioId !== utenteId
+      ? { ...progressiAzzerati(s), esame: PROFILO_VUOTO, aperturaFatta: false }
+      : s;
+  const fuso = remoto ? { ...base, ...unisciProgressi(soloSincronizzabili(base), remoto) } : base;
+  return { ...fuso, proprietarioId: utenteId };
+}
+
 export function livelloPerCopertura(copertura: number): Livello {
   let corrente = LIVELLI[0];
   for (const l of LIVELLI) {
@@ -457,8 +537,11 @@ function soloSincronizzabili(s: GamificationState): ProgressiRemoti {
     badges: s.badges,
     streak: s.streak,
     ultimoGiornoAttivita: s.ultimoGiornoAttivita,
+    puntiOggi: s.puntiOggi,
     esame: s.esame,
     aperturaFatta: s.aperturaFatta,
+    mazzoRipasso: s.mazzoRipasso,
+    perMateria: s.perMateria,
   };
 }
 
@@ -516,12 +599,14 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
   const loaded = useRef(false);
 
   useEffect(() => {
+    let letto = false;
     AsyncStorage.getItem(STORAGE_KEY)
       .then((raw) => {
+        letto = true;
         if (!raw) return;
-        let letto: unknown;
+        let salvato: unknown;
         try {
-          letto = JSON.parse(raw);
+          salvato = JSON.parse(raw);
         } catch {
           /*
             Il deposito è illeggibile. Prima l'errore veniva ingoiato e
@@ -539,12 +624,20 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
         // Un JSON valido può comunque non essere un oggetto: `"[]"`,
         // `"null"` e `'"testo"'` si spargono in modi diversi e nessuno
         // buono.
-        if (!letto || typeof letto !== 'object' || Array.isArray(letto)) return;
-        setState(migrato({ ...initialState, ...(letto as GamificationState) }));
+        if (!salvato || typeof salvato !== 'object' || Array.isArray(salvato)) return;
+        setState(migrato({ ...initialState, ...(salvato as GamificationState) }));
       })
       .catch(() => {})
       .finally(() => {
-        loaded.current = true;
+        /*
+          Se è fallita la lettura stessa, nel deposito può esserci ancora
+          tutto: non lo sappiamo. Prima il salvataggio partiva comunque, e
+          la prima risposta data riscriveva lo stato iniziale sopra i
+          progressi di mesi. Così l'app si usa lo stesso, ma per questa
+          sessione non tocca il deposito: al prossimo avvio la lettura
+          può riuscire.
+        */
+        loaded.current = letto;
         setCaricato(true);
       });
   }, []);
@@ -552,6 +645,21 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
   useEffect(() => {
     if (!loaded.current) return;
     AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(state)).catch(() => {});
+  }, [state]);
+
+  /*
+    L'ultimo stato noto, letto da `applica` fuori dall'aggiornamento.
+
+    Gli aggiornamenti di `setState` non partono subito: React li esegue
+    più tardi, al render. Leggere che cosa ha prodotto un aggiornamento
+    subito dopo averlo chiesto — come si faceva con i badge nuovi —
+    restituiva sempre il valore di partenza, cioè nessun badge. `applica`
+    calcola qui il risultato e lo tiene allineato a mano; il render
+    successivo lo riallinea in ogni caso.
+  */
+  const statoRef = useRef(state);
+  useEffect(() => {
+    statoRef.current = state;
   }, [state]);
 
   // ——— Sincronizzazione con il cloud ———
@@ -572,37 +680,65 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
     automatico».
   */
   const [fusioneFatta, setFusioneFatta] = useState(false);
+  /*
+    L'account per cui il prossimo salvataggio deve sovrascrivere il cloud
+    invece di fondersi con esso: dopo «Azzera i progressi», che
+    altrimenti la fusione annullerebbe riportando giù tutto.
+  */
+  const sovrascriviPer = useRef<string | null>(null);
+  /*
+    I salvataggi vanno in fila: due letture-fusioni-scritture
+    sovrapposte, con la rete lenta, potevano finire nell'ordine sbagliato
+    e lasciare sul cloud la penultima.
+  */
+  const codaCloud = useRef<Promise<void>>(Promise.resolve());
 
+  /*
+    Si aspetta `caricato`: se il cloud rispondeva prima della lettura dal
+    dispositivo, la fusione finiva sullo stato iniziale e subito dopo la
+    lettura locale ci passava sopra, perdendo quello che era arrivato.
+  */
   useEffect(() => {
     setFusioneFatta(false);
-    if (!utenteId) return;
+    if (sovrascriviPer.current !== utenteId) sovrascriviPer.current = null;
+    if (!utenteId || !caricato) return;
     let vivo = true;
 
     (async () => {
+      let remoto: ProgressiRemoti | null = null;
       try {
-        const remoto = await scaricaProgressi(utenteId);
-        if (!vivo) return;
-        if (remoto) {
-          setState((prev) => ({ ...prev, ...unisciProgressi(soloSincronizzabili(prev), remoto) }));
-        }
+        remoto = await scaricaProgressi(utenteId);
       } catch {
         // Rete assente o tabella non ancora creata: si continua in locale.
-      } finally {
-        if (vivo) setFusioneFatta(true);
+        // Il proprietario va segnato lo stesso, e i salvataggi successivi
+        // fondono con il cloud invece di sovrascriverlo.
       }
+      if (!vivo) return;
+      setState((prev) => statoAllAccesso(prev, utenteId, remoto));
+      setFusioneFatta(true);
     })();
 
     return () => {
       vivo = false;
     };
-  }, [utenteId]);
+  }, [utenteId, caricato]);
 
   // Salva sul cloud a ogni cambiamento, ma non più di una volta al secondo:
   // durante una lezione lo stato cambia a ogni risposta.
   useEffect(() => {
     if (!utenteId || !fusioneFatta) return;
     const t = setTimeout(() => {
-      caricaProgressi(utenteId, soloSincronizzabili(state)).catch(() => {});
+      const progressi = soloSincronizzabili(state);
+      codaCloud.current = codaCloud.current
+        .then(async () => {
+          if (sovrascriviPer.current === utenteId) {
+            await caricaProgressi(utenteId, progressi);
+            sovrascriviPer.current = null;
+          } else {
+            await sincronizzaProgressi(utenteId, progressi);
+          }
+        })
+        .catch(() => {});
     }, 1000);
     return () => clearTimeout(t);
   }, [state, utenteId, fusioneFatta]);
@@ -613,17 +749,24 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
       messaggio: string,
       puntiGuadagnati: number
     ): EventoGamification => {
-      let nuoviBadge: BadgeDef[] = [];
-      setState((prev) => {
+      const passo = (s: GamificationState) => {
         // L'ordine conta: conStreakAggiornata azzera puntiOggi al cambio
         // di giorno, quindi i punti appena guadagnati vanno sommati dopo.
-        const aggiornato = conStreakAggiornata(trasforma(prev));
-        const conOggi = { ...aggiornato, puntiOggi: aggiornato.puntiOggi + puntiGuadagnati };
-        const { state: finale, nuovi } = conBadgeAggiornati(conOggi);
-        nuoviBadge = nuovi;
-        return finale;
-      });
-      return { puntiGuadagnati, messaggio, nuoviBadge };
+        const aggiornato = conStreakAggiornata(trasforma(s));
+        return conBadgeAggiornati({
+          ...aggiornato,
+          puntiOggi: aggiornato.puntiOggi + puntiGuadagnati,
+        });
+      };
+      // I badge nuovi si calcolano qui, fuori dall'aggiornamento: dentro,
+      // il risultato arrivava quando l'evento era già stato restituito.
+      const prima = statoRef.current;
+      const { state: finale, nuovi } = passo(prima);
+      statoRef.current = finale;
+      // Se nel frattempo lo stato è cambiato per altre vie (la fusione
+      // con il cloud) si riapplica il passo su quello vero.
+      setState((prev) => (prev === prima ? finale : passo(prev).state));
+      return { puntiGuadagnati, messaggio, nuoviBadge: nuovi };
     },
     []
   );
@@ -659,25 +802,18 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
       const messaggio = perfetto
         ? 'Perfetto! Tutte corrette: sei in formissima.'
         : pick(INCORAGGIAMENTI_QUIZ_FINE, seed);
+      // Il badge del quiz senza errori segue dalle tre stelle: lo
+      // assegna `conBadgeAggiornati`, che così lo riporta come nuovo.
       const evento = applica(
-        (s) => {
-          const base = {
-            ...s,
-            punti: s.punti + punti,
-            quizCompletati: s.quizCompletati + 1,
-            lezioni: {
-              ...s.lezioni,
-              [lezioneId]: Math.max(s.lezioni[lezioneId] ?? 0, stelle),
-            },
-          };
-          if (!perfetto) return base;
-          return {
-            ...base,
-            badges: base.badges.includes('quiz-perfetto')
-              ? base.badges
-              : [...base.badges, 'quiz-perfetto'],
-          };
-        },
+        (s) => ({
+          ...s,
+          punti: s.punti + punti,
+          quizCompletati: s.quizCompletati + 1,
+          lezioni: {
+            ...s.lezioni,
+            [lezioneId]: Math.max(s.lezioni[lezioneId] ?? 0, stelle),
+          },
+        }),
         messaggio,
         punti
       );
@@ -723,6 +859,14 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
   }, []);
 
   const azzeraProgressi = useCallback(() => {
+    // Sul cloud l'azzeramento deve sostituire i dati, non fondersi con
+    // essi: la fusione tiene sempre il valore più alto.
+    sovrascriviPer.current = utenteId;
+    setState(progressiRicominciati);
+  }, [utenteId]);
+
+  const dimenticaAccount = useCallback(() => {
+    sovrascriviPer.current = null;
     setState(progressiAzzerati);
   }, []);
 
@@ -803,11 +947,19 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
     [applica]
   );
 
+  const materieProgramma = useMemo(
+    () => materieDelProgramma(state.esame.materiaScelta),
+    [state.esame.materiaScelta]
+  );
+
   /**
-   * Attraversa i percorsi di tutte le materie: si ricalcola solo quando
-   * cambiano le stelle, non a ogni risposta.
+   * Attraversa i percorsi delle materie del programma: si ricalcola solo
+   * quando cambiano le stelle o la materia a scelta, non a ogni risposta.
    */
-  const copertura = useMemo(() => coperturaProgramma(materie, state.lezioni), [state.lezioni]);
+  const copertura = useMemo(
+    () => coperturaProgramma(materieProgramma, state.lezioni),
+    [materieProgramma, state.lezioni]
+  );
 
   const value = useMemo<GamificationContextValue>(() => {
     const livello = livelloPerCopertura(copertura);
@@ -817,9 +969,12 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
       ? (copertura - livello.sogliaCopertura) /
         (prossimoLivello.sogliaCopertura - livello.sogliaCopertura)
       : 1;
+    const oggi = oggiISO();
     return {
       state,
-      streak: streakEffettiva(state.streak, state.ultimoGiornoAttivita, oggiISO()),
+      streak: streakEffettiva(state.streak, state.ultimoGiornoAttivita, oggi),
+      puntiOggi: puntiDiOggi(state.puntiOggi, state.ultimoGiornoAttivita, oggi),
+      materieProgramma,
       caricato,
       livello,
       prossimoLivello,
@@ -841,10 +996,12 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
       obiettivoOggi: puntiObiettivo(state.andatura),
       impostaPromemoria,
       azzeraProgressi,
+      dimenticaAccount,
     };
   }, [
     state,
     caricato,
+    materieProgramma,
     copertura,
     registraRisposta,
     registraLezioneCompletata,
@@ -861,6 +1018,7 @@ export function GamificationProvider({ children }: { children: React.ReactNode }
     segnaPromemoriaProposto,
     impostaPromemoria,
     azzeraProgressi,
+    dimenticaAccount,
   ]);
 
   return <GamificationContext.Provider value={value}>{children}</GamificationContext.Provider>;

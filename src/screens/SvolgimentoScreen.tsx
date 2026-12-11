@@ -103,7 +103,7 @@ function Sezione({ titolo, sintesi, icona, tinta, aperta, onToggle, children }: 
           <Icona
             nome={aperta ? 'chevron-up' : 'chevron-down'}
             size={18}
-            color="#9AA3B2"
+            color={colors.titanio}
             style={styles.sezioneFreccia}
           />
         </Pressable>
@@ -361,7 +361,7 @@ export default function SvolgimentoScreen({
               <Icona
                 nome={presa ? 'checkbox' : 'square-outline'}
                 size={22}
-                color={presa ? colors.successEdge : '#B6BECC'}
+                color={presa ? colors.successEdge : colors.titanio}
               />
               <View style={styles.grigliaTesti}>
                 <Text style={[styles.grigliaVoce, presa && styles.grigliaVocePresa]}>{v.voce}</Text>

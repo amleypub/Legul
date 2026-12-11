@@ -18,11 +18,13 @@ type Finto = {
 function carica() {
   const eventi: string[] = [];
   const creati: Finto[] = [];
+  const modi: unknown[] = [];
   let seekRisolto: (() => void) | null = null;
   jest.resetModules();
   jest.doMock('expo-audio', () => ({
-    setAudioModeAsync: jest.fn(async () => {
+    setAudioModeAsync: jest.fn(async (modo: unknown) => {
       eventi.push('sessione');
+      modi.push(modo);
     }),
     createAudioPlayer: jest.fn((sorgente: unknown) => {
       eventi.push('player');
@@ -44,7 +46,7 @@ function carica() {
   }));
   // eslint-disable-next-line @typescript-eslint/no-require-imports
   const modulo = require('../sounds') as typeof import('../sounds');
-  return { modulo, eventi, creati, risolviSeek: () => seekRisolto?.() };
+  return { modulo, eventi, creati, modi, risolviSeek: () => seekRisolto?.() };
 }
 
 const ASSET = path.join(__dirname, '..', '..', '..', 'assets', 'sounds');
@@ -63,6 +65,16 @@ describe('suoni', () => {
     expect(eventi[0]).toBe('sessione');
     // otto suoni, due gemelli ciascuno: nessuno nasce al primo uso
     expect(creati.length).toBe(16);
+  });
+
+  /*
+    Suonava anche con l'interruttore silenzioso abbassato: in biblioteca,
+    a ogni risposta esatta. E non deve fermare la musica di chi studia.
+  */
+  it('rispetta l’interruttore silenzioso e non interrompe le altre app', async () => {
+    const { modulo, modi } = carica();
+    await modulo.preparaAudio();
+    expect(modi).toEqual([{ playsInSilentMode: false, interruptionMode: 'mixWithOthers' }]);
   });
 
   it('non ricarica nulla se la preparazione viene chiesta di nuovo', async () => {

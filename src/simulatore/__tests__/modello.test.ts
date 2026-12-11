@@ -1,4 +1,5 @@
 import { casi, casiPerMateria, casoDaId, MATERIE_CASO } from '../../data/casi';
+import { CASI_IN_PROVA, casoAccessibile } from '../../data/accesso';
 import {
   casoSuggerito,
   coperturaPerVersante,
@@ -158,6 +159,33 @@ describe('scelta del caso', () => {
 
   it('non esplode su un elenco vuoto', () => {
     expect(casoSuggerito([], {})).toBeUndefined();
+  });
+
+  /*
+    Senza Premium «Riprendi da qui» proponeva un caso riservato appena
+    finiti quelli dell'assaggio: il primo tocco portava al muro.
+  */
+  it('senza Premium propone solo casi che si possono aprire', () => {
+    const aperto = (id: string) => casoAccessibile(id, false);
+    const tuttiIGratuitiFatti = Object.fromEntries(CASI_IN_PROVA.map((id, i) => [id, 40 + i]));
+    const s = casoSuggerito(casi, tuttiIGratuitiFatti, aperto);
+    expect(s && aperto(s.id)).toBe(true);
+    // Fra i gratuiti, quello andato peggio.
+    expect(s?.id).toBe(CASI_IN_PROVA[0]);
+    for (const svolti of [{}, { [CASI_IN_PROVA[0]]: 90 }]) {
+      const primo = casoSuggerito(casi, svolti, aperto);
+      expect(primo && aperto(primo.id)).toBe(true);
+    }
+  });
+
+  it('con Premium propone anche i casi riservati', () => {
+    const tuttiIGratuitiFatti = Object.fromEntries(CASI_IN_PROVA.map((id) => [id, 90]));
+    const s = casoSuggerito(casi, tuttiIGratuitiFatti, (id) => casoAccessibile(id, true));
+    expect(s && CASI_IN_PROVA.includes(s.id)).toBe(false);
+  });
+
+  it('se nessun caso è aperto ripiega sull’elenco intero', () => {
+    expect(casoSuggerito(casi, {}, () => false)).toBe(casi[0]);
   });
 });
 

@@ -10,9 +10,11 @@
  *
  * Ogni domanda sbagliata diventa una carta con una data di scadenza.
  * Rispondendo bene la data si allontana secondo intervalli crescenti;
- * sbagliando torna a oggi. Dopo l'ultimo intervallo la carta esce
- * dall'elenco: a quel punto la regola è stata richiamata correttamente a
- * distanza di più di un mese, ed è ragionevole considerarla acquisita.
+ * sbagliando torna a oggi. Le risposte giuste date prima della scadenza
+ * non contano: dimostrano solo che la spiegazione è ancora fresca. Dopo
+ * l'ultimo intervallo la carta esce dall'elenco: a quel punto la regola
+ * è stata richiamata correttamente a distanza di più di un mese, ed è
+ * ragionevole considerarla acquisita.
  *
  * Gli intervalli non sono un algoritmo adattivo alla SM-2: sono una
  * scaletta fissa. Un algoritmo che stima la difficoltà percepita ha
@@ -83,15 +85,54 @@ export function conRisposta(
 
   if (!esistente) return mazzo;
 
+  /*
+    Una risposta giusta conta solo se la carta è dovuta.
+
+    La stessa domanda torna anche nelle lezioni, e lì può capitare il
+    giorno stesso dell'errore, quando la spiegazione è ancora fresca.
+    Contarla voleva dire che un errore e cinque risposte giuste nello
+    stesso pomeriggio toglievano la carta dal mazzo: il contrario esatto
+    della ripetizione dilazionata, che misura il ricordo a distanza.
+  */
+  if (esistente.dovutaIl > oggi) return mazzo;
+
   const successi = esistente.successi + 1;
-  // Superato l'ultimo intervallo la carta è acquisita ed esce dal mazzo.
-  if (successi >= INTERVALLI.length) return mazzo.filter((c) => c.id !== domandaId);
+  // Superato anche l'ultimo intervallo la carta è acquisita ed esce dal
+  // mazzo: la risposta che la toglie è quella data dopo i trentacinque
+  // giorni, non quella che li fa cominciare.
+  if (successi > INTERVALLI.length) return mazzo.filter((c) => c.id !== domandaId);
 
   return mazzo.map((c) =>
     c.id === domandaId
       ? { id: c.id, successi, dovutaIl: piuGiorni(oggi, INTERVALLI[successi - 1]) }
       : c
   );
+}
+
+/**
+ * Fonde due mazzi, per la sincronizzazione fra dispositivi.
+ *
+ * Per ogni domanda presente da entrambe le parti resta la carta più
+ * avanti — più risposte giuste di fila e, a parità, la scadenza più
+ * lontana — secondo la regola «non si perde mai niente» del resto della
+ * sincronizzazione. Senza la data dell'ultima risposta non si può sapere
+ * quale delle due sia la più recente: si sceglie di non buttare via il
+ * lavoro fatto. Le carte presenti da una parte sola si tengono tutte, e
+ * il tetto vale anche qui.
+ */
+export function unisciMazzi(locale: CartaRipasso[], remoto: CartaRipasso[]): CartaRipasso[] {
+  const perId = new Map<string, CartaRipasso>();
+  for (const carta of [...locale, ...remoto]) {
+    const gia = perId.get(carta.id);
+    if (
+      !gia ||
+      carta.successi > gia.successi ||
+      (carta.successi === gia.successi && carta.dovutaIl > gia.dovutaIl)
+    ) {
+      perId.set(carta.id, carta);
+    }
+  }
+  return limita(Array.from(perId.values()));
 }
 
 /**

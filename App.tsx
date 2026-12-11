@@ -17,7 +17,7 @@ import { GamificationProvider, useGamification } from './src/gamification/Gamifi
 applyGlobalFont();
 configuraNotifiche();
 import type { RootStackParamList } from './src/navigation/types';
-import { linking } from './src/navigation/linking';
+import { documentoValido, linking } from './src/navigation/linking';
 import { fasePrimoAvvio, type FasePrimoAvvio } from './src/navigation/primoAvvio';
 import AccessoScreen from './src/screens/AccessoScreen';
 import AperturaScreen from './src/screens/AperturaScreen';
@@ -339,7 +339,8 @@ function Navigazione() {
             name="DocumentoLegale"
             component={DocumentoLegaleScreen}
             options={({ route }) => ({
-              title: DOCUMENTI[route.params.documento].titolo,
+              // Il nome arriva anche da un link, che può contenere di tutto.
+              title: DOCUMENTI[documentoValido(route.params?.documento)].titolo,
             })}
           />
         </Stack.Navigator>

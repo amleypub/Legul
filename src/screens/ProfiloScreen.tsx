@@ -284,6 +284,7 @@ export default function ProfiloScreen() {
     aggiornaEsame,
     impostaPromemoria,
     azzeraProgressi,
+    dimenticaAccount,
     rivediIntro,
   } = useGamification();
   const { utente, esci, eliminaAccount } = useAuth();
@@ -352,7 +353,9 @@ export default function ProfiloScreen() {
       'Ricominciare da capo?',
       `Punti, streak, stelle, badge e tracce lette torneranno a zero${
         utente ? ', su questo dispositivo e sul tuo account' : ' su questo dispositivo'
-      }. Le domande e le tracce restano tutte disponibili.`,
+      }. Le domande e le tracce restano tutte disponibili${
+        state.premium ? ', e Premium resta attivo' : ''
+      }.`,
       [
         { text: 'Annulla', style: 'cancel' },
         { text: 'Azzera i progressi', style: 'destructive', onPress: azzeraProgressi },
@@ -372,8 +375,9 @@ export default function ProfiloScreen() {
     try {
       await eliminaAccount();
       // Solo dopo che il server ha confermato: se la chiamata fallisce,
-      // i progressi locali devono restare dove sono.
-      azzeraProgressi();
+      // i progressi locali devono restare dove sono. Qui, a differenza
+      // dell'azzeramento, se ne va anche Premium: l'account non c'è più.
+      dimenticaAccount();
       Alert.alert('Account eliminato', 'Puoi continuare a usare Legul come ospite.');
     } catch (e) {
       const testo = e instanceof Error ? e.message : String(e);
@@ -641,7 +645,7 @@ export default function ProfiloScreen() {
           icona="play"
           tinta={colors.accentTesto}
           etichetta="Rivedi l’introduzione"
-          sottotitolo="Il benvenuto e il metodo, in meno di dieci secondi"
+          sottotitolo="Il benvenuto e il metodo, in pochi secondi"
           onPress={rivediIntro}
         />
       </Gruppo>

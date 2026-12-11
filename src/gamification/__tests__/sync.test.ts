@@ -1,4 +1,35 @@
-import { unisciProgressi, type ProgressiRemoti } from '../sync';
+import {
+  daCaricare,
+  sincronizzaProgressi,
+  unisciProgressi,
+  type ProgressiRemoti,
+} from '../sync';
+
+/*
+  Un client Supabase finto, con le sole chiamate che usa `sync.ts`: la
+  riga remota sta in `rigaRemota`, e ogni scrittura la sostituisce.
+*/
+let rigaRemota: ProgressiRemoti | null = null;
+const scritture: ProgressiRemoti[] = [];
+jest.mock('../../auth/supabase', () => ({
+  supabase: {
+    from: () => ({
+      select: () => ({
+        eq: () => ({
+          maybeSingle: async () => ({
+            data: rigaRemota ? { dati: rigaRemota } : null,
+            error: null,
+          }),
+        }),
+      }),
+      upsert: async (riga: { dati: ProgressiRemoti }) => {
+        scritture.push(riga.dati);
+        rigaRemota = riga.dati;
+        return { error: null };
+      },
+    }),
+  },
+}));
 
 const vuoto: ProgressiRemoti = {
   punti: 0,

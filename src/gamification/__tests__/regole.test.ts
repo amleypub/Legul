@@ -6,9 +6,12 @@ import {
   livelloPerCopertura,
   migrato,
   progressiAzzerati,
+  progressiRicominciati,
+  statoAllAccesso,
   stellePerRisultato,
   type GamificationState,
 } from '../GamificationContext';
+import type { ProgressiRemoti } from '../sync';
 import { PROFILO_VUOTO } from '../../data/scelte';
 
 const base: GamificationState = {
@@ -35,6 +38,7 @@ const base: GamificationState = {
   perMateria: {},
   mazzoRipasso: [],
   casiSvolti: {},
+  proprietarioId: null,
 };
 
 const con = (p: Partial<GamificationState>): GamificationState => ({ ...base, ...p });
@@ -152,6 +156,34 @@ describe('conBadgeAggiornati', () => {
     ).toEqual(['cinque-tracce', 'prima-traccia']);
   });
 
+  /**
+   * Prima il badge veniva aggiunto a mano dentro la lezione, e così non
+   * risultava mai «nuovo»: la schermata d'esito non lo mostrava. Ora
+   * segue dalle tre stelle, come gli altri seguono dai contatori.
+   */
+  it('assegna il quiz senza errori a chi ha una lezione con tre stelle', () => {
+    expect(conBadgeAggiornati(con({ lezioni: { a: 2 } })).nuovi.map((b) => b.id)).not.toContain(
+      'quiz-perfetto'
+    );
+    expect(conBadgeAggiornati(con({ lezioni: { a: 2, b: 3 } })).nuovi.map((b) => b.id)).toContain(
+      'quiz-perfetto'
+    );
+  });
+
+  it('ha un criterio per ogni badge', () => {
+    // Un badge senza criterio non può mai risultare nuovo.
+    const tutto = con({
+      quizCompletati: 1,
+      risposteCorrette: 50,
+      streak: 7,
+      tracceLette: ['a', 'b', 'c', 'd', 'e'],
+      punti: 1000,
+      casiSvolti: { x: 100 },
+      lezioni: { a: 3 },
+    });
+    expect(conBadgeAggiornati(tutto).nuovi).toHaveLength(BADGES.length);
+  });
+
   it('usa identificatori di badge unici', () => {
     const ids = BADGES.map((b) => b.id);
     expect(new Set(ids).size).toBe(ids.length);
@@ -217,8 +249,10 @@ describe('progressiAzzerati', () => {
     expect(vuoto.mazzoRipasso).toEqual([]);
   });
 
-  it('revoca anche Premium', () => {
+  // È la funzione dell'eliminazione dell'account: lì Premium se ne va.
+  it('revoca anche Premium e lascia i dati senza proprietario', () => {
     expect(progressiAzzerati(pieno).premium).toBe(false);
+    expect(progressiAzzerati(con({ proprietarioId: 'u1' })).proprietarioId).toBeNull();
   });
 
   /**
@@ -243,6 +277,145 @@ describe('progressiAzzerati', () => {
     progressiAzzerati(pieno);
     expect(pieno.punti).toBe(940);
     expect(pieno.badges).toEqual(['primo-quiz', 'streak-3']);
+  });
+});
+
+describe('progressiRicominciati', () => {
+  const pieno = con({
+    punti: 940,
+    lezioni: { 'Diritto civile|1|0': 3 },
+    premium: true,
+    badges: ['primo-quiz'],
+    streak: 4,
+    ultimoGiornoAttivita: '2026-08-22',
+    puntiOggi: 30,
+    perMateria: { 'Diritto civile': { corrette: 8, errate: 2 } },
+    mazzoRipasso: [{ id: 'civile-1-3', successi: 0, dovutaIl: '2026-08-22' }],
+    audioAttivo: false,
+    proprietarioId: 'u1',
+  });
+
+  it('cancella i progressi come l’azzeramento', () => {
+    const dopo = progressiRicominciati(pieno);
+    expect(dopo.punti).toBe(0);
+    expect(dopo.lezioni).toEqual({});
+    expect(dopo.badges).toEqual([]);
+    expect(dopo.streak).toBe(0);
+    expect(dopo.puntiOggi).toBe(0);
+    expect(dopo.perMateria).toEqual({});
+    expect(dopo.mazzoRipasso).toEqual([]);
+    expect(dopo.audioAttivo).toBe(false);
+  });
+
+  /**
+   * «Riparti da zero mantenendo account e contenuti»: chi ha pagato
+   * Premium non deve perderlo azzerando le lezioni, e i dati restano
+   * dell'account in cui si è.
+   */
+  it('conserva Premium e il proprietario', () => {
+    const dopo = progressiRicominciati(pieno);
+    expect(dopo.premium).toBe(true);
+    expect(dopo.proprietarioId).toBe('u1');
+  });
+});
+
+describe('statoAllAccesso', () => {
+  const remoto: ProgressiRemoti = {
+    punti: 300,
+    risposteCorrette: 20,
+    risposteErrate: 4,
+    quizCompletati: 3,
+    lezioni: { 'Diritto penale|1|0': 2 },
+    premium: false,
+    tracceLette: [],
+    badges: ['primo-quiz'],
+    streak: 2,
+    ultimoGiornoAttivita: '2026-08-21',
+    esame: {
+      dataEsame: '2027-05-10',
+      scritti: 'Diritto penale',
+      procedura: 'Procedura penale',
+      materiaScelta: null,
+    },
+    aperturaFatta: true,
+  };
+
+  const diA = con({
+    punti: 940,
+    lezioni: { 'Diritto civile|1|0': 3 },
+    premium: true,
+    badges: ['quiz-perfetto'],
+    esame: {
+      dataEsame: null,
+      scritti: 'Diritto civile',
+      procedura: 'Procedura civile',
+      materiaScelta: 'Diritto commerciale',
+    },
+    aperturaFatta: true,
+    audioAttivo: false,
+    introVista: true,
+    proprietarioId: 'A',
+  });
+
+  it('fonde i progressi di un ospite nell’account e li assegna', () => {
+    const dopo = statoAllAccesso({ ...diA, proprietarioId: null }, 'B', remoto);
+    expect(dopo.proprietarioId).toBe('B');
+    expect(dopo.punti).toBe(940);
+    expect(dopo.lezioni).toEqual({ 'Diritto civile|1|0': 3, 'Diritto penale|1|0': 2 });
+  });
+
+  it('fonde i progressi dello stesso account', () => {
+    const dopo = statoAllAccesso(diA, 'A', remoto);
+    expect(dopo.proprietarioId).toBe('A');
+    expect(dopo.premium).toBe(true);
+    expect(dopo.badges.sort()).toEqual(['primo-quiz', 'quiz-perfetto']);
+  });
+
+  /**
+   * Il difetto di partenza: su un telefono condiviso, uscito A ed entrato
+   * B, le lezioni, i badge, Premium e le scelte d'esame di A finivano per
+   * sempre nell'account di B.
+   */
+  it('non fonde nell’account i progressi di un altro account', () => {
+    const dopo = statoAllAccesso(diA, 'B', remoto);
+    expect(dopo.proprietarioId).toBe('B');
+    expect(dopo.punti).toBe(300);
+    expect(dopo.lezioni).toEqual({ 'Diritto penale|1|0': 2 });
+    expect(dopo.badges).toEqual(['primo-quiz']);
+    expect(dopo.premium).toBe(false);
+    expect(dopo.esame).toEqual(remoto.esame);
+  });
+
+  it('conserva le preferenze del telefono anche cambiando account', () => {
+    const dopo = statoAllAccesso(diA, 'B', remoto);
+    expect(dopo.audioAttivo).toBe(false);
+    expect(dopo.introVista).toBe(true);
+  });
+
+  it('azzera i progressi di un altro account anche se il cloud non risponde', () => {
+    const dopo = statoAllAccesso(diA, 'B', null);
+    expect(dopo.proprietarioId).toBe('B');
+    expect(dopo.punti).toBe(0);
+    expect(dopo.premium).toBe(false);
+    expect(dopo.esame).toEqual(PROFILO_VUOTO);
+    // Le domande d'apertura erano di A: a B si fanno di nuovo.
+    expect(dopo.aperturaFatta).toBe(false);
+  });
+
+  it('non tocca i progressi propri quando il cloud non risponde', () => {
+    const dopo = statoAllAccesso(diA, 'A', null);
+    expect(dopo).toEqual(diA);
+  });
+
+  it('azzera i punti di oggi se il cloud porta un giorno più recente', () => {
+    const dopo = statoAllAccesso(
+      con({ puntiOggi: 80, streak: 1, ultimoGiornoAttivita: '2026-08-20', proprietarioId: 'A' }),
+      'A',
+      remoto
+    );
+    expect(dopo.ultimoGiornoAttivita).toBe('2026-08-21');
+    expect(dopo.streak).toBe(2);
+    expect(dopo.puntiOggi).toBe(0);
   });
 });
 

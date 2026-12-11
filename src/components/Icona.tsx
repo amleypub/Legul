@@ -23,6 +23,7 @@ import {
   CheckCheck,
   CheckCircle2,
   ChevronDown,
+  ChevronLeft,
   ChevronRight,
   ChevronUp,
   Circle,
@@ -79,6 +80,7 @@ import {
   ShoppingCart,
   SlidersHorizontal,
   Sparkles,
+  Square,
   Star,
   Timer,
   Trash2,
@@ -220,6 +222,7 @@ const MAPPA: Record<string, Glifo> = {
   'checkmark-done': CheckCheck,
   'checkmark-done-circle': BadgeCheck,
   'chevron-forward': ChevronRight,
+  'chevron-back': ChevronLeft,
   'chevron-up': ChevronUp,
   'chevron-down': ChevronDown,
   close: X,
@@ -288,7 +291,11 @@ const MAPPA: Record<string, Glifo> = {
   calculator: Calculator,
   divide: Divide,
   checkbox: CheckCircle2,
-  'square-outline': MinusCircle,
+  /*
+    La casella vuota accanto a una voce da spuntare. Era un cerchio con
+    il segno meno, che si legge come «togli» e non come «ancora da fare».
+  */
+  'square-outline': Square,
 };
 
 export type NomeIcona = string;

@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { MinusCircle, Square } from 'lucide-react-native';
 import { glifoDi } from '../Icona';
 
 /**
@@ -82,5 +83,11 @@ describe('mappa delle icone', () => {
 
   it('restituisce null per un nome inventato, senza esplodere', () => {
     expect(glifoDi('icona-che-non-esiste')).toBeNull();
+  });
+
+  // Era un cerchio col meno: si leggeva «togli», non «ancora da spuntare».
+  it('disegna la casella vuota come un quadrato vuoto', () => {
+    expect(glifoDi('square-outline')).toBe(Square);
+    expect(glifoDi('square-outline')).not.toBe(MinusCircle);
   });
 });

@@ -1,6 +1,16 @@
-import React, { useMemo, useRef, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import {
+  AccessibilityInfo,
+  Alert,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
+import { useKeepAwake } from 'expo-keep-awake';
+import * as Haptics from 'expo-haptics';
 import { Icona } from '../components/Icona';
 import {
   casoDaId,
@@ -25,6 +35,8 @@ import { MuroPremium } from '../components/MuroPremium';
 import { Bottone } from '../components/Bottone';
 import { Monolite } from '../components/Monolite';
 import { ProgressBar } from '../components/ProgressBar';
+import { playSound } from '../audio/sounds';
+import { indietroOppureHome } from '../navigation/linking';
 import type { RootStackScreenProps } from '../navigation/types';
 import { alpha, colors, materiaColors, radius, spacing } from '../theme';
 
@@ -33,6 +45,22 @@ const TINTA: Record<MateriaCaso, keyof typeof materiaColors> = {
   'Diritto penale': 'Diritto penale',
   'Diritto amministrativo': 'Diritto amministrativo',
 };
+
+/** Le fasi in cui uscire costa qualcosa: il tempo speso o i punti segnati. */
+const FASI_IN_CORSO: FaseSimulazione[] = ['preparazione', 'esposizione', 'autovalutazione'];
+
+/**
+ * Tiene acceso lo schermo finché è montato.
+ *
+ * Sta in un componente a parte perché un hook non si può chiamare a
+ * condizione: così lo schermo resta acceso solo mentre scorre il tempo.
+ * Chi prepara il caso scrive su carta e non tocca il telefono, e lo
+ * schermo si spegneva a metà preparazione, cronometro compreso.
+ */
+function SchermoAcceso() {
+  useKeepAwake('simulazione-caso-pratico');
+  return null;
+}
 
 export default function CasoPraticoScreen({
   route,
@@ -52,6 +80,55 @@ export default function CasoPraticoScreen({
   const prep = useCronometro(minutiPrep * 60, fase === 'preparazione');
   const esp = useCronometro(minutiEsp * 60, fase === 'esposizione');
 
+  /*
+    Uscire da una simulazione in corso chiede conferma.
+
+    «Interrompi», il gesto da bordo schermo e il tasto indietro portavano
+    via in silenzio venti minuti di preparazione: basta sfiorare il bordo
+    dello schermo mentre si scrive sul foglio accanto.
+  */
+  const inCorso = FASI_IN_CORSO.includes(fase);
+  const uscitaConsentita = useRef(false);
+  useEffect(
+    () =>
+      navigation.addListener('beforeRemove', (e) => {
+        if (!inCorso || uscitaConsentita.current) return;
+        e.preventDefault();
+        Alert.alert(
+          'Vuoi interrompere la simulazione?',
+          'Il tempo trascorso e i punti segnati finora andranno persi.',
+          [
+            { text: 'Continua la simulazione', style: 'cancel' },
+            {
+              text: 'Interrompi',
+              style: 'destructive',
+              onPress: () => {
+                uscitaConsentita.current = true;
+                navigation.dispatch(e.data.action);
+              },
+            },
+          ]
+        );
+      }),
+    [navigation, inCorso]
+  );
+
+  /*
+    Il tempo scaduto si sente, non solo si vede.
+
+    Il cronometro diventava rosso e basta, ma chi espone ad alta voce
+    guarda la parete, non il telefono. Un rintocco solo e una vibrazione
+    d'avviso: dicono «tempo», non «sbagliato».
+  */
+  const scaduto =
+    (fase === 'preparazione' && prep.scaduto) || (fase === 'esposizione' && esp.scaduto);
+  useEffect(() => {
+    if (!scaduto) return;
+    Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning).catch(() => {});
+    playSound('star1');
+    AccessibilityInfo.announceForAccessibility('Tempo scaduto');
+  }, [scaduto]);
+
   const totale = useMemo(
     () => (caso ? calcolaPunteggio(caso.scaletta, presi) : 0),
     [caso, presi]
@@ -68,7 +145,7 @@ export default function CasoPraticoScreen({
         <Text style={styles.vuotoTitolo}>Caso non trovato</Text>
         <Bottone
           label="Torna ai casi"
-          onPress={() => navigation.goBack()}
+          onPress={() => indietroOppureHome(navigation)}
           variante="scuro"
           style={styles.vuotoBtn}
         />
@@ -88,7 +165,7 @@ export default function CasoPraticoScreen({
           motivo="Il caso, il tempo per prepararlo e la scaletta punto per punto con cui confrontare quello che hai detto, separata fra sostanziale e processuale."
           quantiAltri={casiRiservati()}
           onSblocca={() => navigation.navigate('Paywall')}
-          onIndietro={() => navigation.goBack()}
+          onIndietro={() => indietroOppureHome(navigation)}
           etichettaIndietro="Torna ai casi"
         />
       </ScrollView>
@@ -234,6 +311,7 @@ export default function CasoPraticoScreen({
     const crono = inPreparazione ? prep : esp;
     return (
       <ScrollView style={styles.container} contentContainerStyle={styles.content}>
+        <SchermoAcceso />
         <View style={[styles.cronoWrap, crono.scaduto && styles.cronoScadutoWrap]}>
           <View style={styles.cronoTesta}>
             <Icona
@@ -245,7 +323,14 @@ export default function CasoPraticoScreen({
               {inPreparazione ? 'Preparazione' : 'Esposizione'}
             </Text>
           </View>
-          <Text style={[styles.cronoTempo, crono.scaduto && styles.cronoTempoScaduto]}>
+          <Text
+            style={[styles.cronoTempo, crono.scaduto && styles.cronoTempoScaduto]}
+            accessibilityLabel={
+              crono.scaduto
+                ? 'Tempo scaduto'
+                : `Restano ${Math.ceil(crono.residuo / 60)} minuti`
+            }
+          >
             {formattaTempo(crono.residuo)}
           </Text>
           {/* Il binario va indicato: quello predefinito è bianco
@@ -284,7 +369,11 @@ export default function CasoPraticoScreen({
           variante="accento"
           style={styles.azione}
         />
-        <Pressable onPress={() => navigation.goBack()} style={styles.abbandona}>
+        <Pressable
+          onPress={() => indietroOppureHome(navigation)}
+          style={styles.abbandona}
+          accessibilityRole="button"
+        >
           <Text style={styles.abbandonaTesto}>Interrompi la simulazione</Text>
         </Pressable>
       </ScrollView>
@@ -314,6 +403,7 @@ export default function CasoPraticoScreen({
               }
               accessibilityRole="checkbox"
               accessibilityState={{ checked: preso }}
+              accessibilityLabel={`${p.titolo}, ${p.versante}, ${p.peso} punti`}
               style={({ pressed }) => [
                 styles.puntoWrap,
                 pressed && styles.puntoPremuto,
@@ -323,7 +413,7 @@ export default function CasoPraticoScreen({
               <Icona
                 nome={preso ? 'checkbox' : 'square-outline'}
                 size={22}
-                color={preso ? colors.successEdge : '#B6BECC'}
+                color={preso ? colors.successEdge : colors.titanio}
                 style={styles.puntoSpunta}
               />
               <View style={styles.puntoTesti}>
@@ -390,7 +480,8 @@ export default function CasoPraticoScreen({
     esito.tono === 'insufficiente'
       ? { sfondo: colors.errorSoft, testo: colors.errorEdge }
       : esito.tono === 'sufficiente'
-        ? { sfondo: colors.accentSoft, testo: colors.accentChiaro }
+        ? // Il testo in oro scuro: lo champagne chiaro sul suo velo si leggeva a 1,5.
+          { sfondo: colors.accentSoft, testo: colors.accentTesto }
         : { sfondo: colors.successSoft, testo: colors.successEdge };
 
   return (
@@ -466,8 +557,8 @@ export default function CasoPraticoScreen({
 
       <Bottone
         label="Torna ai casi"
-        onPress={() => navigation.goBack()}
-          variante="scuro"
+        onPress={() => indietroOppureHome(navigation)}
+        variante="scuro"
         style={styles.azione}
       />
     </ScrollView>
@@ -641,14 +732,17 @@ const styles = StyleSheet.create({
   // Era una pastiglia verde acqua chiarissima, pensata per il tema
   // chiaro: sul fondo scuro diventava un francobollo luminoso.
   versanteProc: { backgroundColor: 'rgba(62,158,146,0.16)' },
+  /* Le due etichette nelle tinte scure di civile e procedura civile: i
+     celeste e verde acqua di prima venivano dal tema scuro, e su carta
+     scendevano sotto 2,4 di contrasto a dieci punti e mezzo. */
   versanteTesto: {
     fontSize: 10.5,
     fontWeight: '600',
     letterSpacing: 0.5,
     textTransform: 'uppercase',
-    color: '#8FA6E8',
+    color: materiaColors['Diritto civile'].end,
   },
-  versanteTestoProc: { color: '#5FC4B4' },
+  versanteTestoProc: { color: materiaColors['Procedura civile'].end },
   puntoPeso: {
     fontSize: 11,
     fontWeight: '600',
