@@ -43,15 +43,32 @@ Deno.serve(async (req: Request) => {
   const { data, error } = await admin.auth.getUser(token);
   if (error || !data.user) return risposta({ errore: 'Sessione non valida.' }, 401);
 
-  // La riga dei progressi ha una foreign key con ON DELETE CASCADE su
-  // auth.users, quindi sparisce insieme all'utente. La cancelliamo lo
-  // stesso, prima: se la cancellazione dell'utente fallisse a metà, è
-  // meglio restare senza progressi che con progressi orfani.
-  await admin.from('progressi').delete().eq('utente_id', data.user.id);
-
+  // Una sola operazione, e nessuna prima. Progressi, pseudonimo, voti e
+  // blocchi hanno una foreign key con ON DELETE CASCADE su auth.users; i
+  // messaggi della discussione li sistema il trigger `congeda_autore()`
+  // (supabase/sql/discussione.sql). Tutto avviene nella stessa
+  // transazione della cancellazione dell'utente: o va a buon fine per
+  // intero, o non cambia nulla. È questo che rende vero il messaggio
+  // «il tuo account non è stato toccato» che l'app mostra quando qui
+  // qualcosa fallisce. Cancellare i progressi a parte, prima, lo
+  // smentiva: se poi falliva `deleteUser`, l'account restava ma i
+  // progressi sul cloud erano già spariti.
+  //
+  // TODO(Apple): per la linea guida 5.1.1(v) chi offre Sign in with Apple,
+  // alla cancellazione dell'account, deve anche revocare il token di Apple
+  // (endpoint https://appleid.apple.com/auth/revoke). Per farlo serve il
+  // refresh token o l'authorization code rilasciati da Apple, e con
+  // l'accesso web OAuth di Supabase che usiamo oggi non arrivano mai né
+  // all'app né al server. Si potrà fare solo passando all'accesso nativo
+  // (expo-apple-authentication + signInWithIdToken): l'app manderà qui
+  // l'authorization code, la funzione lo scambierà con un refresh token
+  // usando la chiave .p8 e lo revocherà prima di `deleteUser`.
   const { error: erroreCancellazione } = await admin.auth.admin.deleteUser(data.user.id);
   if (erroreCancellazione) {
-    return risposta({ errore: erroreCancellazione.message }, 500);
+    // Il dettaglio resta nei log della funzione: è in inglese e nel gergo
+    // del database, e all'utente non direbbe niente.
+    console.error('deleteUser non riuscito', erroreCancellazione);
+    return risposta({ errore: 'Non è stato possibile eliminare l’account. Riprova più tardi.' }, 500);
   }
 
   return risposta({ eliminato: true }, 200);

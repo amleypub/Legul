@@ -2,8 +2,10 @@
 -- Discussione: commenti degli utenti e soluzioni proposte
 -- ============================================================================
 --
--- Da incollare una volta sola nell'SQL Editor di Supabase.
--- Lo script è idempotente: rilanciarlo non rompe nulla.
+-- Da incollare nell'SQL Editor di Supabase.
+-- Lo script è idempotente: rilanciarlo non rompe nulla e non cancella i
+-- messaggi. È anche il modo di aggiornare un progetto già avviato: si
+-- rilancia per intero la versione nuova (vedi docs/supabase.md).
 --
 -- Impianto:
 --   profili_pubblici  pseudonimo con cui si compare nella discussione
@@ -174,16 +176,39 @@ create table if not exists public.commenti (
   -- la discussione si attacca a qualunque contenuto senza toccare lo schema.
   argomento    text not null check (char_length(argomento) between 1 and 120),
   genere       text not null check (genere in ('commento', 'soluzione')),
-  padre_id     uuid references public.commenti on delete cascade,
-  autore_id    uuid not null references auth.users on delete cascade,
+  -- Mai `on delete cascade`, né qui né sull'autore: cancellare un
+  -- messaggio, o un account, porterebbe via le risposte di altre persone.
+  padre_id     uuid references public.commenti on delete set null,
+  -- Vuoto solo nelle lapidi lasciate da un account eliminato (sezione 9).
+  autore_id    uuid references auth.users on delete set null,
   testo        text not null check (char_length(btrim(testo)) between 2 and 4000),
   creato_il    timestamptz not null default now(),
   eliminato    boolean not null default false,
   voti_su      int not null default 0,
   voti_giu     int not null default 0,
   segnalazioni int not null default 0,
-  nascosto     boolean not null default false
+  nascosto     boolean not null default false,
+  constraint commenti_senza_autore_eliminati check (autore_id is not null or eliminato)
 );
+
+-- Aggiornamento dei database creati con la prima versione dello script,
+-- dove autore e messaggio di partenza erano `on delete cascade`. Su un
+-- database nuovo queste righe rifanno quello che c'è già.
+--
+-- Il vincolo `commenti_senza_autore_eliminati` è la rete di sicurezza: se
+-- un account sparisse senza passare da `congeda_autore()`, il database
+-- rifiuterebbe di lasciare in giro un testo senza più nessuno che possa
+-- eliminarlo, invece di tenerlo in silenzio.
+alter table public.commenti alter column autore_id drop not null;
+alter table public.commenti drop constraint if exists commenti_autore_id_fkey;
+alter table public.commenti add constraint commenti_autore_id_fkey
+  foreign key (autore_id) references auth.users on delete set null;
+alter table public.commenti drop constraint if exists commenti_padre_id_fkey;
+alter table public.commenti add constraint commenti_padre_id_fkey
+  foreign key (padre_id) references public.commenti on delete set null;
+alter table public.commenti drop constraint if exists commenti_senza_autore_eliminati;
+alter table public.commenti add constraint commenti_senza_autore_eliminati
+  check (autore_id is not null or eliminato);
 
 create index if not exists commenti_argomento_idx on public.commenti (argomento, creato_il);
 create index if not exists commenti_padre_idx     on public.commenti (padre_id);
@@ -193,7 +218,7 @@ alter table public.commenti enable row level security;
 
 -- In lettura passano solo i commenti non nascosti. Quelli eliminati restano
 -- visibili come lapide (il testo lo azzera la funzione di lettura) perché
--- cancellarli davvero porterebbe via anche le risposte altrui.
+-- cancellarli davvero lascerebbe le risposte altrui senza il loro filo.
 drop policy if exists "chiunque legge i commenti visibili" on public.commenti;
 create policy "chiunque legge i commenti visibili"
   on public.commenti for select using (not nascosto);
@@ -213,23 +238,19 @@ create table if not exists public.voti (
 
 alter table public.voti enable row level security;
 
--- Ognuno vede e cambia solo il proprio voto: il totale sta sul commento,
--- chi ha votato che cosa non è affare di nessun altro.
+-- Ognuno vede solo il proprio voto: il totale sta sul commento, chi ha
+-- votato che cosa non è affare di nessun altro.
 drop policy if exists "legge i propri voti" on public.voti;
 create policy "legge i propri voti" on public.voti for select
   using (auth.uid() = utente_id);
 
+-- Nessuna policy di scrittura: si vota solo da `vota_commento()`. Con le
+-- policy di una volta bastava spostare il proprio voto da un commento
+-- all'altro con un UPDATE, poi ritirarlo e ridarlo, per gonfiare i
+-- contatori quanto si voleva.
 drop policy if exists "esprime i propri voti" on public.voti;
-create policy "esprime i propri voti" on public.voti for insert
-  with check (auth.uid() = utente_id);
-
 drop policy if exists "cambia i propri voti" on public.voti;
-create policy "cambia i propri voti" on public.voti for update
-  using (auth.uid() = utente_id) with check (auth.uid() = utente_id);
-
 drop policy if exists "ritira i propri voti" on public.voti;
-create policy "ritira i propri voti" on public.voti for delete
-  using (auth.uid() = utente_id);
 
 /**
  * Tiene aggiornati i due contatori sul commento.
@@ -245,21 +266,20 @@ security definer
 set search_path = public
 as $$
 begin
-  if tg_op = 'INSERT' then
-    update commenti
-       set voti_su  = voti_su  + (new.valore = 1)::int,
-           voti_giu = voti_giu + (new.valore = -1)::int
-     where id = new.commento_id;
-  elsif tg_op = 'UPDATE' then
-    update commenti
-       set voti_su  = voti_su  + (new.valore = 1)::int  - (old.valore = 1)::int,
-           voti_giu = voti_giu + (new.valore = -1)::int - (old.valore = -1)::int
-     where id = new.commento_id;
-  else
+  -- Il voto vecchio si toglie dal commento vecchio e il nuovo si aggiunge
+  -- al nuovo. Oggi un UPDATE cambia solo il valore, ma se un giorno
+  -- spostasse un voto, nessuno dei due contatori resterebbe sbagliato.
+  if tg_op in ('UPDATE', 'DELETE') then
     update commenti
        set voti_su  = voti_su  - (old.valore = 1)::int,
            voti_giu = voti_giu - (old.valore = -1)::int
      where id = old.commento_id;
+  end if;
+  if tg_op in ('INSERT', 'UPDATE') then
+    update commenti
+       set voti_su  = voti_su  + (new.valore = 1)::int,
+           voti_giu = voti_giu + (new.valore = -1)::int
+     where id = new.commento_id;
   end if;
   return null;
 end;
@@ -269,6 +289,21 @@ drop trigger if exists voti_conteggio on public.voti;
 create trigger voti_conteggio
   after insert or update or delete on public.voti
   for each row execute function public.aggiorna_conteggio_voti();
+
+-- Riallinea i contatori ai voti che esistono davvero. Serve sui database
+-- dove qualcuno avesse sfruttato le vecchie policy; altrove non trova
+-- nessuna riga da toccare.
+update public.commenti c
+   set voti_su  = conto.su,
+       voti_giu = conto.giu
+  from (select k.id,
+               count(v.valore) filter (where v.valore = 1)::int  as su,
+               count(v.valore) filter (where v.valore = -1)::int as giu
+          from public.commenti k
+          left join public.voti v on v.commento_id = k.id
+         group by k.id) conto
+ where conto.id = c.id
+   and (c.voti_su, c.voti_giu) is distinct from (conto.su, conto.giu);
 
 -- ---------------------------------------------------------------------------
 -- 5. Segnalazioni
@@ -389,7 +424,9 @@ as $$
          c.voti_su - c.voti_giu,
          v.valore,
          c.eliminato,
-         c.autore_id = auth.uid()
+         -- Per chi legge senza accesso, e per le lapidi senza autore, il
+         -- confronto darebbe NULL: l'app vuole un sì o un no.
+         coalesce(c.autore_id = auth.uid(), false)
     from public.commenti c
     left join public.profili_pubblici p on p.utente_id = c.autore_id
     left join public.voti v on v.commento_id = c.id and v.utente_id = auth.uid()
@@ -519,15 +556,23 @@ declare
   uid       uuid := auth.uid();
   proprieta uuid;
 begin
+  -- Senza questo controllo, con la sola chiave anonima `uid` è NULL, il
+  -- confronto più sotto vale NULL anziché vero, l'`if` non scatta e si
+  -- cancella il messaggio di chiunque.
+  if uid is null then
+    raise exception 'Serve l''accesso per eliminare un messaggio.' using errcode = '28000';
+  end if;
+
   select autore_id into proprieta from commenti where id = p_commento_id;
-  if proprieta is null then return; end if;
-  if proprieta <> uid then
+  if not found then return; end if;
+  -- `is distinct from` e non `<>`: regge anche le lapidi senza autore.
+  if proprieta is distinct from uid then
     raise exception 'Puoi eliminare solo i tuoi messaggi.' using errcode = '42501';
   end if;
 
   if exists (select 1 from commenti where padre_id = p_commento_id) then
-    -- Ha risposte: cancellarlo davvero porterebbe via anche quelle, che
-    -- sono di altre persone. Resta la lapide, senza testo.
+    -- Ha risposte: cancellarlo davvero le staccherebbe dal filo, e sono
+    -- di altre persone. Resta la lapide, senza testo.
     -- Il testo non può restare vuoto (lo vieta il vincolo sulla colonna) e
     -- non viene comunque mai letto: `discussione()` lo azzera in uscita.
     update commenti set eliminato = true, testo = '[eliminato]' where id = p_commento_id;
@@ -610,9 +655,102 @@ as $$
 $$;
 
 -- ---------------------------------------------------------------------------
--- 9. Permessi
+-- 9. Account eliminati
 -- ---------------------------------------------------------------------------
 
+/**
+ * Sistema i messaggi di un account che sta per essere cancellato.
+ *
+ * L'informativa (§ 11) promette due cose: i messaggi di chi elimina
+ * l'account spariscono, ma quelli a cui altri hanno risposto lasciano una
+ * traccia priva di testo e di nome, perché con loro non se ne vadano le
+ * risposte altrui. Il vecchio `on delete cascade` sull'autore faceva il
+ * contrario: cancellava tutto, risposte degli altri comprese.
+ *
+ * Gira prima della cancellazione e nella stessa transazione: se qualcosa
+ * va storto, l'account resta com'era e non rimane nulla a metà.
+ */
+create or replace function public.congeda_autore()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  padri uuid[];
+begin
+  -- Prima le sue risposte, poi i messaggi di partenza rimasti senza
+  -- risposte. L'ordine conta: in un colpo solo resterebbe la lapide di un
+  -- filo in cui gli unici a rispondere erano lui stesso.
+  with via as (
+    delete from commenti c
+     where c.autore_id = old.id
+       and c.padre_id is not null
+       and not exists (select 1 from commenti r where r.padre_id = c.id)
+    returning c.padre_id
+  )
+  select array_agg(distinct padre_id) into padri from via;
+
+  delete from commenti c
+   where c.autore_id = old.id
+     and not exists (select 1 from commenti r where r.padre_id = c.id);
+
+  -- Le lapidi altrui che stavano lì solo per le sue risposte non hanno
+  -- più niente da tenere al loro posto.
+  delete from commenti l
+   where l.id = any (padri)
+     and l.eliminato
+     and not exists (select 1 from commenti r where r.padre_id = l.id);
+
+  -- Quel che resta ha risposte di altri: diventa lapide, senza autore. Il
+  -- testo non può restare vuoto (vedi `elimina_commento()`), ma non viene
+  -- mai letto.
+  update commenti
+     set autore_id = null, eliminato = true, testo = '[eliminato]'
+   where autore_id = old.id;
+
+  return old;
+end;
+$$;
+
+drop trigger if exists congeda_autore on auth.users;
+create trigger congeda_autore
+  before delete on auth.users
+  for each row execute function public.congeda_autore();
+
+-- ---------------------------------------------------------------------------
+-- 10. Permessi
+-- ---------------------------------------------------------------------------
+--
+-- Postgres concede EXECUTE a PUBLIC su ogni nuova funzione, e Supabase in
+-- più lo concede per nome ad `anon` e `authenticated` (sono i privilegi di
+-- default dello schema public). Revocare da PUBLIC non basta, quindi: si
+-- toglie tutto a tutti e si ridà solo quello che l'app chiama davvero, al
+-- ruolo giusto. Le funzioni interne restano usabili dalle funzioni
+-- `security definer`, che girano coi permessi di chi le ha create.
+
+revoke execute on function
+  public.abbrevia_nome(text),
+  public.assicura_profilo_pubblico(),
+  public.linguaggio_vietato(text),
+  public.aggiorna_conteggio_voti(),
+  public.soglia_segnalazioni(),
+  public.applica_segnalazione(),
+  public.tetto_orario(),
+  public.congeda_autore(),
+  public.discussione(text),
+  public.conteggio_discussione(text),
+  public.mio_pseudonimo(),
+  public.utenti_bloccati(),
+  public.pubblica_commento(text, text, text, uuid),
+  public.vota_commento(uuid, int),
+  public.elimina_commento(uuid),
+  public.segnala_commento(uuid, text),
+  public.imposta_pseudonimo(text)
+  from public, anon, authenticated;
+
+-- Leggere il filo e contarne i messaggi è concesso anche a chi non ha
+-- fatto l'accesso; tutto il resto richiede un account.
 grant execute on function public.discussione(text)            to anon, authenticated;
 grant execute on function public.conteggio_discussione(text)  to anon, authenticated;
 grant execute on function public.mio_pseudonimo()             to authenticated;
@@ -622,11 +760,3 @@ grant execute on function public.vota_commento(uuid, int)     to authenticated;
 grant execute on function public.elimina_commento(uuid)       to authenticated;
 grant execute on function public.segnala_commento(uuid, text) to authenticated;
 grant execute on function public.imposta_pseudonimo(text)     to authenticated;
-
--- Le funzioni interne non vanno chiamate dall'app. Il revoke deve colpire
--- `public`: Postgres concede EXECUTE a PUBLIC su ogni nuova funzione, e
--- togliere il permesso ai soli ruoli anon/authenticated non basta, perché
--- lo erediterebbero comunque da lì.
-revoke execute on function public.linguaggio_vietato(text)    from public;
-revoke execute on function public.assicura_profilo_pubblico() from public;
-revoke execute on function public.abbrevia_nome(text)         from public;

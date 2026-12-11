@@ -105,7 +105,9 @@ export function CartaMessaggio({
   const corpo = (
     <View style={risposta ? styles.cartaRisposta : styles.carta}>
       <View style={styles.intestazione}>
-        <Avatar pseudonimo={messaggio.pseudonimo} autoreId={messaggio.autoreId} />
+        {/* Senza autore ci sono solo lapidi, che escono sopra: l'id del
+            messaggio è solo un ripiego per il tipo. */}
+        <Avatar pseudonimo={messaggio.pseudonimo} autoreId={messaggio.autoreId ?? messaggio.id} />
         <View style={styles.intestazioneTesti}>
           <View style={styles.rigaNome}>
             <Text style={styles.nome} numberOfLines={1}>

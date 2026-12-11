@@ -47,6 +47,17 @@ export function useDiscussione(argomento: string): Stato {
   const [segnalati, setSegnalati] = useState<Set<string>>(new Set());
   const vivo = useRef(true);
 
+  // Copia sempre aggiornata dei messaggi, da cui il voto ricava che cosa
+  // mandare al server. Lo stato di React non basta: il valore nuovo arriva
+  // solo al render successivo, e l'updater passato a `setMessaggi` non gira
+  // subito — dopo il primo render React lo rimanda — quindi tutto quello
+  // che vi si calcola dentro non è ancora pronto quando serve.
+  const ultimi = useRef<Messaggio[]>([]);
+  const aggiornaMessaggi = useCallback((cambia: (attuali: Messaggio[]) => Messaggio[]) => {
+    ultimi.current = cambia(ultimi.current);
+    setMessaggi(ultimi.current);
+  }, []);
+
   useEffect(() => {
     vivo.current = true;
     return () => {
@@ -63,7 +74,7 @@ export function useDiscussione(argomento: string): Stato {
     try {
       const righe = await api.leggiDiscussione(argomento);
       if (!vivo.current) return;
-      setMessaggi(righe);
+      aggiornaMessaggi(() => righe);
       setErrore(null);
     } catch (e) {
       if (!vivo.current) return;
@@ -71,7 +82,7 @@ export function useDiscussione(argomento: string): Stato {
     } finally {
       if (vivo.current) setCaricamento(false);
     }
-  }, [argomento]);
+  }, [argomento, aggiornaMessaggi]);
 
   useEffect(() => {
     void carica();
@@ -94,31 +105,34 @@ export function useDiscussione(argomento: string): Stato {
     [argomento, carica]
   );
 
-  const vota = useCallback<Stato['vota']>((id, direzione) => {
-    let precedente: Messaggio | undefined;
-    let nuovo: 1 | -1 | 0 = 0;
+  const vota = useCallback<Stato['vota']>(
+    (id, direzione) => {
+      const precedente = ultimi.current.find((m) => m.id === id);
+      if (!precedente) return;
+      const prima = precedente.mioVoto;
+      const nuovo = prossimoVoto(prima, direzione);
+      const cambiaVoto = (m: Messaggio, da: 1 | -1 | 0, a: 1 | -1 | 0): Messaggio => ({
+        ...m,
+        mioVoto: a,
+        punteggio: punteggioDopoVoto(m.punteggio, da, a),
+      });
 
-    setMessaggi((attuali) =>
-      attuali.map((m) => {
-        if (m.id !== id) return m;
-        precedente = m;
-        nuovo = prossimoVoto(m.mioVoto, direzione);
-        return {
-          ...m,
-          mioVoto: nuovo,
-          punteggio: punteggioDopoVoto(m.punteggio, m.mioVoto, nuovo),
-        };
-      })
-    );
+      aggiornaMessaggi((attuali) =>
+        attuali.map((m) => (m.id === id ? cambiaVoto(m, m.mioVoto, nuovo) : m))
+      );
 
-    if (!precedente) return;
-    const daRipristinare = precedente;
-    api.vota(id, nuovo).catch((e) => {
-      if (!vivo.current) return;
-      setMessaggi((attuali) => attuali.map((m) => (m.id === id ? daRipristinare : m)));
-      setErrore(api.messaggioErrore(e));
-    });
-  }, []);
+      api.vota(id, nuovo).catch((e) => {
+        if (!vivo.current) return;
+        // Si torna indietro solo se sullo schermo c'è ancora questo voto:
+        // se nel frattempo ne è partito un altro, fa fede quello.
+        aggiornaMessaggi((attuali) =>
+          attuali.map((m) => (m.id === id && m.mioVoto === nuovo ? cambiaVoto(m, nuovo, prima) : m))
+        );
+        setErrore(api.messaggioErrore(e));
+      });
+    },
+    [aggiornaMessaggi]
+  );
 
   const elimina = useCallback(
     async (id: string) => {
@@ -143,14 +157,17 @@ export function useDiscussione(argomento: string): Stato {
     }
   }, []);
 
-  const blocca = useCallback(async (autoreId: string) => {
-    try {
-      await api.blocca(autoreId);
-      if (vivo.current) setMessaggi((attuali) => attuali.filter((m) => m.autoreId !== autoreId));
-    } catch (e) {
-      if (vivo.current) setErrore(api.messaggioErrore(e));
-    }
-  }, []);
+  const blocca = useCallback(
+    async (autoreId: string) => {
+      try {
+        await api.blocca(autoreId);
+        if (vivo.current) aggiornaMessaggi((attuali) => attuali.filter((m) => m.autoreId !== autoreId));
+      } catch (e) {
+        if (vivo.current) setErrore(api.messaggioErrore(e));
+      }
+    },
+    [aggiornaMessaggi]
+  );
 
   const filo = useMemo(
     () => (messaggi.length ? costruisciFilo(messaggi) : FILO_VUOTO),

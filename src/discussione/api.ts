@@ -101,9 +101,16 @@ export async function blocca(utenteId: string): Promise<void> {
   const sb = client();
   const { data } = await sb.auth.getUser();
   if (!data.user) throw new Error('Serve l’accesso per bloccare qualcuno.');
+  // Bloccare due volte la stessa persona non è un errore. Un upsert
+  // normale trasformerebbe il secondo blocco in un UPDATE della riga che
+  // c'è già, e su `blocchi` nessuna policy permette di aggiornare: con
+  // `ignoreDuplicates` il doppione viene semplicemente lasciato stare.
   const { error } = await sb
     .from('blocchi')
-    .upsert({ utente_id: data.user.id, bloccato_id: utenteId });
+    .upsert(
+      { utente_id: data.user.id, bloccato_id: utenteId },
+      { onConflict: 'utente_id,bloccato_id', ignoreDuplicates: true }
+    );
   if (error) throw error;
 }
 

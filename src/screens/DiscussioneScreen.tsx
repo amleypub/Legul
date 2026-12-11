@@ -51,6 +51,7 @@ export default function DiscussioneScreen({
 
   const azioniMenu = useMemo<AzioneFoglio[]>(() => {
     if (!menuSu) return [];
+    const autoreId = menuSu.autoreId;
     if (menuSu.mio) {
       return [
         {
@@ -64,7 +65,7 @@ export default function DiscussioneScreen({
         },
       ];
     }
-    return [
+    const azioni: AzioneFoglio[] = [
       {
         chiave: 'segnala',
         etichetta: 'Segnala il messaggio',
@@ -73,16 +74,21 @@ export default function DiscussioneScreen({
         tinta: '#F5842B',
         onPress: () => void filoDati.segnala(menuSu.id),
       },
-      {
+    ];
+    // Un messaggio rimasto senza autore (account eliminato) non ha nessuno
+    // da bloccare.
+    if (autoreId) {
+      azioni.push({
         chiave: 'blocca',
         etichetta: `Blocca ${menuSu.pseudonimo}`,
         descrizione: 'Non vedrai più i suoi messaggi, qui e altrove',
         icona: 'person-remove',
         tinta: colors.error,
         distruttiva: true,
-        onPress: () => void filoDati.blocca(menuSu.autoreId),
-      },
-    ];
+        onPress: () => void filoDati.blocca(autoreId),
+      });
+    }
+    return azioni;
   }, [menuSu, filoDati]);
 
   function iniziaRisposta(nodo: Messaggio) {

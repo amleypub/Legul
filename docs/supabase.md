@@ -84,6 +84,34 @@ incolla l'intero contenuto di
 Lo script è idempotente: rilanciarlo dopo un aggiornamento non rompe nulla
 e non cancella i messaggi già scritti.
 
+### Aggiornare un progetto già avviato
+
+Non ci sono file di migrazione separati: **si rilancia per intero la
+versione nuova** di `discussione.sql` nell'SQL Editor, come la prima volta.
+Ogni istruzione è scritta per poter girare su un database che ha già le
+tabelle (`create … if not exists`, `create or replace function`,
+`drop policy if exists`, `drop constraint if exists` seguito da `add
+constraint`). Se una riga fallisce, l'editor si ferma con l'errore: si
+corregge e si rilancia il file intero.
+
+Sui progetti creati con la prima versione dello script, il rilancio:
+
+- rende facoltativo l'autore di un messaggio e porta a `on delete set null`
+  le chiavi esterne `autore_id` e `padre_id`, che prima erano `on delete
+  cascade` (cancellare un account portava via anche le risposte altrui);
+- aggiunge il vincolo `commenti_senza_autore_eliminati`: un messaggio senza
+  autore può essere solo una lapide;
+- crea il trigger `congeda_autore` su `auth.users` (vedi sotto, «Account
+  eliminati»);
+- toglie le policy di scrittura diretta su `voti` e riallinea i contatori
+  `voti_su`/`voti_giu` ai voti che esistono davvero, nel caso qualcuno
+  avesse sfruttato le policy vecchie per gonfiarli;
+- rifà i permessi sulle funzioni (vedi sotto, «Permessi»).
+
+Il rilancio riscrive le chiavi esterne di `commenti` e le rivalida: su
+tabelle di queste dimensioni è questione di un attimo, ma conviene farlo
+in un momento di traffico basso.
+
 Che cosa crea:
 
 | Tabella | A che serve |
@@ -95,14 +123,16 @@ Che cosa crea:
 | `blocchi` | chi hai bloccato |
 | `parole_vietate` | filtro minimo sul linguaggio |
 
-Tre cose da sapere:
+Le cose da sapere:
 
-- **Nessuno scrive direttamente sulle tabelle.** I limiti di lunghezza, il
-  filtro sul linguaggio, il tetto di quindici messaggi l'ora e la
-  profondità massima del filo stanno dentro funzioni `security definer`.
-  La chiave anonima è dentro l'app e quindi in mano a chiunque: se il
-  client potesse fare `insert`, basterebbe una chiamata HTTP scritta a
-  mano per aggirare ogni regola.
+- **Nessuno scrive direttamente sui messaggi e sui voti.** I limiti di
+  lunghezza, il filtro sul linguaggio, il tetto di quindici messaggi l'ora,
+  la profondità massima del filo e il voto unico per persona stanno dentro
+  funzioni `security definer`. La chiave anonima è dentro l'app e quindi in
+  mano a chiunque: se il client potesse fare `insert` o `update`, basterebbe
+  una chiamata HTTP scritta a mano per aggirare ogni regola. Le sole
+  scritture dirette ammesse, ciascuno sulle proprie righe, sono i blocchi
+  e le segnalazioni.
 - **Il filtro sul linguaggio è una tabella, non codice.** Puoi allungare
   `parole_vietate` dal pannello di Supabase senza ripubblicare l'app. Le
   voci sono espressioni regolari, quindi `stronz[oiae]` copre tutte le
@@ -112,6 +142,16 @@ Tre cose da sapere:
   misura cautelare, non una cancellazione: il testo resta nel database e
   si rimette in chiaro con `update commenti set nascosto = false where
   id = '…'`. La soglia si cambia riscrivendo `soglia_segnalazioni()`.
+
+- **Account eliminati.** Prima che un utente sparisca da `auth.users`, il
+  trigger `congeda_autore` cancella i suoi messaggi senza risposte e
+  trasforma in lapide (niente testo, niente autore) quelli a cui altri
+  hanno risposto, come promette l'informativa privacy (§ 11). Succede
+  nella stessa transazione della cancellazione dell'utente: se fallisce,
+  l'account resta intero. Il trigger sta su una tabella dello schema
+  `auth`, che Supabase gestisce da sé ma su cui permette i trigger; se un
+  giorno non ci fosse, il vincolo `commenti_senza_autore_eliminati` fa
+  fallire la cancellazione invece di lasciare testi senza autore.
 
 Per vedere che cosa è in attesa di controllo:
 
@@ -123,6 +163,38 @@ select c.id, c.creato_il, c.segnalazioni, c.testo,
  where c.nascosto
  order by c.segnalazioni desc, c.creato_il desc;
 ```
+
+### Permessi
+
+Postgres concede `EXECUTE` a `PUBLIC` su ogni funzione nuova, e Supabase
+in più lo concede per nome ai ruoli `anon` e `authenticated` (sono i
+privilegi di default dello schema `public`). Per questo un `revoke … from
+public` non basta: l'ultima sezione dello script toglie il permesso a
+`public`, `anon` e `authenticated` su **tutte** le funzioni della
+discussione e poi lo ridà solo a quelle che l'app chiama:
+
+| Funzione | `anon` | `authenticated` |
+| --- | --- | --- |
+| `discussione`, `conteggio_discussione` | sì | sì |
+| `pubblica_commento`, `vota_commento`, `elimina_commento`, `segnala_commento` | — | sì |
+| `imposta_pseudonimo`, `mio_pseudonimo`, `utenti_bloccati` | — | sì |
+| `abbrevia_nome`, `assicura_profilo_pubblico`, `linguaggio_vietato`, `soglia_segnalazioni`, `tetto_orario`, funzioni dei trigger | — | — |
+
+Le funzioni interne restano usabili da quelle `security definer`, che
+girano con i permessi di chi le ha create; `service_role` non è toccato.
+Se aggiungi una funzione allo script, aggiungila anche al `revoke` e, se
+l'app la chiama, al `grant` giusto. Per controllare a chi è concessa
+ciascuna:
+
+```sql
+select p.proname, array_to_string(p.proacl, ', ') as permessi
+  from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+ where n.nspname = 'public'
+ order by 1;
+```
+
+Nelle funzioni interne non devono comparire `anon=X` né `authenticated=X`
+né una voce che inizia con `=X` (è `PUBLIC`).
 
 > **App Store, linea guida 1.2.** Un'app che ospita contenuti scritti
 > dagli utenti deve avere quattro cose: un filtro sui contenuti
@@ -207,6 +279,23 @@ Il codice sta in `supabase/functions/elimina-account/index.ts`. Accetta
 solo il token di chi chiama e cancella esclusivamente sé stesso: non
 riceve mai un id dall'esterno, quindi non è possibile passarle
 l'identificativo di un altro utente.
+
+La funzione fa una cosa sola, `deleteUser`: progressi, pseudonimo, voti e
+blocchi spariscono per le chiavi esterne `on delete cascade`, i messaggi
+li sistema il trigger della discussione (sezione 2-bis). Tutto sta in
+un'unica transazione, quindi se la cancellazione fallisce l'account resta
+com'era, ed è vero quello che l'app dice all'utente. Se usi la
+discussione, rilancia `discussione.sql` aggiornato **prima** di pubblicare
+l'app con questa funzione: con lo script vecchio la cancellazione di un
+account si porta via anche le risposte che altri gli avevano dato.
+
+> **Sign in with Apple e revoca del token.** Apple chiede che, quando un
+> utente che ha usato Sign in with Apple elimina l'account, l'app revochi
+> anche il token rilasciato da Apple. Con l'accesso web OAuth di Supabase
+> usato oggi quel token non arriva né all'app né al server, quindi la
+> revoca non è ancora fatta: richiede il passaggio all'accesso nativo
+> (`expo-apple-authentication`). Il punto è segnato con un `TODO(Apple)`
+> nel codice della funzione.
 
 Per provarla senza pubblicarla: `supabase functions serve elimina-account`.
 

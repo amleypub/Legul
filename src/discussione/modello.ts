@@ -15,7 +15,7 @@ export interface MessaggioGrezzo {
   genere: GenereMessaggio;
   testo: string | null;
   pseudonimo: string;
-  autore_id: string;
+  autore_id: string | null;
   creato_il: string;
   punteggio: number;
   mio_voto: number | null;
@@ -30,7 +30,11 @@ export interface Messaggio {
   /** `null` quando il messaggio è stato eliminato dal suo autore. */
   testo: string | null;
   pseudonimo: string;
-  autoreId: string;
+  /**
+   * `null` solo nelle lapidi lasciate da chi ha eliminato l'account: il
+   * messaggio resta per non far sparire le risposte altrui, l'autore no.
+   */
+  autoreId: string | null;
   creatoIl: string;
   punteggio: number;
   /** 1, -1 oppure 0 se chi legge non ha ancora votato. */
