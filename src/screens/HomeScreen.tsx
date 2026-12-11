@@ -16,8 +16,7 @@ import { dovuteOggi, oggiISO } from '../gamification/ripasso';
 import { giorniAllEsame, ritmoNecessario, testoConto } from '../data/scelte';
 import { diagnosi, materiaPiuDebole } from '../data/diagnosi';
 import { materiaDiDomanda } from '../data/questions';
-import { lezioneDoveRiprendere, totaleLezioni } from '../data/percorso';
-import { materie } from '../data/quizzes';
+import { NOMI_UNITA, lezioneDoveRiprendere, totaleLezioni } from '../data/percorso';
 import { useNavigation } from '@react-navigation/native';
 import { ProgressBar } from '../components/ProgressBar';
 import { AnelloProgresso, EtichettaAnello } from '../components/AnelloProgresso';
@@ -177,7 +176,7 @@ export default function HomeScreen() {
   const etichettaRipresa = !ripresa
     ? 'Rivedi il percorso'
     : state.quizCompletati > 0
-      ? `Riprendi dalla lezione ${ripresa.lezione.indice + 1}`
+      ? `Riprendi da ${NOMI_UNITA[ripresa.lezione.difficolta]}, lezione ${ripresa.lezione.indice + 1}`
       : 'Inizia la prima lezione';
 
   /**
@@ -233,12 +232,14 @@ export default function HomeScreen() {
    * La materia su cui conviene lavorare adesso, se i dati bastano per
    * dirlo. È `null` finché non c'è abbastanza: meglio non dire nulla che
    * mandare qualcuno a rifare una materia che magari sa benissimo.
+   * Solo le materie del programma: una materia della rosa che non si
+   * porta non è un posto da cui cominciare.
    */
   const debole = useMemo(
     () =>
       materiaPiuDebole(
         diagnosi(
-          materie,
+          materieProgramma,
           state.lezioni,
           state.perMateria,
           state.mazzoRipasso,
@@ -246,7 +247,7 @@ export default function HomeScreen() {
           state.esame
         )
       ),
-    [state.lezioni, state.perMateria, state.mazzoRipasso, state.esame]
+    [materieProgramma, state.lezioni, state.perMateria, state.mazzoRipasso, state.esame]
   );
 
   // I punti di oggi, non quelli dell'ultimo giorno di attività: vedi

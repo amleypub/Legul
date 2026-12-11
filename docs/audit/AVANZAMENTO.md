@@ -59,12 +59,12 @@ dalle 13:51 alle 19:51 (ora italiana). Ordine di lavoro: si parte dal
 primo punto non spuntato. Ogni punto finito si committa e si pusha solo
 con `npx tsc --noEmit` e `npx jest` verdi.
 
-- [ ] S1. Tracce, passo 1: le 12 tracce di `src/data/tracce.ts` diventano
+- [x] S1. Tracce, passo 1: le 12 tracce di `src/data/tracce.ts` diventano
       esercizi dichiarati (`esercizio: true`, «Esercizio» nella sessione,
       mai «prova scritta 2022»). Correggere il commento in testa al file e
       il sottotitolo di `TracceScreen.tsx`. Gli svolgimenti restano
       collegati agli stessi id.
-- [ ] S2. Tracce, passo 2: aggiungere le 9 tracce reali 2023-2025 dai
+- [x] S2. Tracce, passo 2: aggiungere le 9 tracce reali 2023-2025 dai
       riassunti di `docs/audit/fonti/tracce-ufficiali.md`, sezione C,
       senza `testoUfficiale`. Se la rete lo consente, copiare i testi
       integrali da giustizia.it o Altalex.
@@ -77,8 +77,21 @@ con `npx tsc --noEmit` e `npx jest` verdi.
 - [ ] S5. Diritto ecclesiastico: banca domande nuova.
 - [ ] S6. Dossier novità dell'area civile (ricerca interrotta), poi
       correzione delle domande che ne escono.
-- [ ] S7. Piccole cose: Home «Riprendi dalla lezione N» senza l'unità;
+- [x] S7. Piccole cose: Home «Riprendi dalla lezione N» senza l'unità;
       il riquadro «Comincia da…» guarda ancora tutte le 12 materie.
+
+### Registro della seconda sessione
+
+- **13:51** — Ripresa. Avviati tre revisori: civile-l1, penale-l1,
+  proc-civile-l1.
+- **~14:30** — S1 e S2 fatti: le 12 vecchie tracce sono esercizi, in una
+  sezione a parte; entrano 25 prove reali riassunte (2017-2019 e
+  2023-2025). Restano fuori, perché le fonti non concordano, gli atti
+  civile e amministrativo 2018, civile e penale 2019, penale 2017. I testi
+  integrali non ci sono: la rete dell'ambiente non apre i siti delle fonti.
+  Rigenerate le pagine legali pubbliche.
+- **~14:40** — S7 fatto: la Home dice l'unità da cui riprendere, e Home e
+  Diagnosi guardano solo le materie del programma.
 
 ## Per chi riprende
 

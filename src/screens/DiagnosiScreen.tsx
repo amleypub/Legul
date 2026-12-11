@@ -7,7 +7,6 @@ import { Sfondo } from '../components/Sfondo';
 import { Superficie } from '../components/Superficie';
 import { useGamification } from '../gamification/GamificationContext';
 import { materiaDiDomanda } from '../data/questions';
-import { materie } from '../data/quizzes';
 import {
   diagnosi,
   materiaPiuDebole,
@@ -128,13 +127,15 @@ function Riga({ voce }: { voce: DiagnosiMateria }) {
 }
 
 export default function DiagnosiScreen({ navigation }: RootStackScreenProps<'Diagnosi'>) {
-  const { state } = useGamification();
+  const { state, materieProgramma } = useGamification();
 
+  // Le stesse materie della Home: una materia della rosa che non si porta
+  // non va diagnosticata, e la Home rimanda qui con «Comincia da…».
   const voci = useMemo(
     () =>
       perUrgenza(
         diagnosi(
-          materie,
+          materieProgramma,
           state.lezioni,
           state.perMateria,
           state.mazzoRipasso,
@@ -142,7 +143,7 @@ export default function DiagnosiScreen({ navigation }: RootStackScreenProps<'Dia
           state.esame
         )
       ),
-    [state.lezioni, state.perMateria, state.mazzoRipasso, state.esame]
+    [materieProgramma, state.lezioni, state.perMateria, state.mazzoRipasso, state.esame]
   );
 
   const debole = materiaPiuDebole(voci);
