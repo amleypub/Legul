@@ -22,7 +22,9 @@ Ogni revisore ha i propri file e non tocca quelli degli altri.
    articolo vicino, un istituto confinante) — oppure asciugando la
    risposta esatta. Mai accorciare la risposta esatta togliendole
    precisione giuridica. Obiettivo per file: risposta esatta più lunga
-   delle altre in **non più del 35%** delle domande.
+   delle altre in **non più del 35%** delle domande, e più corta delle
+   altre in **non più del 30%**: correggendo troppo si crea l'indizio
+   rovesciato. Il caso puro è il 25% per entrambe.
 
 ## Regole per le modifiche
 

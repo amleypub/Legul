@@ -27,6 +27,12 @@ if (!file.length) {
 let errori = 0;
 /** Oltre questa quota la lunghezza della risposta esatta diventa un indizio. */
 const SOGLIA_LUNGA = 35;
+/**
+ * Lo stesso indizio rovesciato: riscrivendo i distrattori si finisce
+ * facilmente per rendere la risposta esatta quasi sempre la più corta. Il
+ * caso puro, con quattro opzioni, è il 25%.
+ */
+const SOGLIA_CORTA = 30;
 // `--lunghezza` rende bloccante anche la quota della risposta più lunga:
 // lo usano i revisori, che riscrivono i distrattori.
 const lunghezzaBloccante = process.argv.includes('--lunghezza');
@@ -96,6 +102,12 @@ for (const percorso of file) {
     return d.opzioni.every((o, i) => i === d.rispostaCorretta || o.length < giusta);
   }).length;
   const quotaLunga = Math.round((piuLunga / domande.length) * 100);
+  const piuCorta = domande.filter((d) => {
+    if (!Array.isArray(d.opzioni) || d.opzioni.length !== 4) return false;
+    const giusta = d.opzioni[d.rispostaCorretta]?.length ?? 0;
+    return d.opzioni.every((o, i) => i === d.rispostaCorretta || o.length > giusta);
+  }).length;
+  const quotaCorta = Math.round((piuCorta / domande.length) * 100);
   const quote = posizioni.map((c) => `${Math.round((c / domande.length) * 100)}%`).join(' ');
   const squilibrio = posizioni.some((c) => c / domande.length < 0.12 || c / domande.length > 0.4);
   for (const p of problemi) console.log(`${percorso}: ${p}`);
@@ -105,9 +117,11 @@ for (const percorso of file) {
       (squilibrio ? '  ← SQUILIBRATA (serve fra 12% e 40% per posizione)' : '') +
       `; esatta più lunga delle altre ${quotaLunga}%` +
       (quotaLunga > SOGLIA_LUNGA ? `  ← TROPPO ALTA (massimo ${SOGLIA_LUNGA}%)` : '') +
+      `; più corta ${quotaCorta}%` +
+      (quotaCorta > SOGLIA_CORTA ? `  ← TROPPO ALTA (massimo ${SOGLIA_CORTA}%)` : '') +
       (problemi.length ? `, ${problemi.length} problemi` : ', nessun problema')
   );
   if (squilibrio) errori++;
-  if (lunghezzaBloccante && quotaLunga > SOGLIA_LUNGA) errori++;
+  if (lunghezzaBloccante && (quotaLunga > SOGLIA_LUNGA || quotaCorta > SOGLIA_CORTA)) errori++;
 }
 process.exit(errori ? 1 : 0);
