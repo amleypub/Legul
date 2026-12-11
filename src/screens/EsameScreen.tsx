@@ -4,6 +4,9 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Icona } from '../components/Icona';
 import {
   AGGIORNATO_IL,
+  AVVISO_DOPO_GLI_SCRITTI,
+  AVVISO_PRIMA_DEGLI_SCRITTI,
+  DATA_ULTIMO_SCRITTO,
   CONFRONTO,
   CONSIGLI,
   PROVE,
@@ -11,6 +14,7 @@ import {
   SEZIONI,
   type Prova,
 } from '../data/esame';
+import { oggiISO } from '../gamification/ripasso';
 import type { RootStackScreenProps } from '../navigation/types';
 import { alpha, colors, radius, spacing } from '../theme';
 
@@ -20,8 +24,11 @@ import { alpha, colors, radius, spacing } from '../theme';
   litigava con lo champagne delle azioni. Qui il colore vive solo nei
   tratti sottili e nei testi piccoli, mai come riempimento.
 */
-const TINTA_SCRITTO = { chiaro: alpha.velo, scuro: '#9DB0D4', bordo: 'rgba(157,176,212,0.30)' };
-const TINTA_ORALE = { chiaro: alpha.velo, scuro: '#C9AC86', bordo: 'rgba(201,172,134,0.30)' };
+/* Le tinte scure sono quelle che si leggono: con il ritorno alla carta
+   i valori del tema scuro (#9DB0D4, #C9AC86) erano rimasti, e sul fondo
+   chiaro i numeri delle prove e «Scegli fra…» stavano a contrasto 2:1. */
+const TINTA_SCRITTO = { chiaro: alpha.velo, scuro: '#4A6496', bordo: 'rgba(74,100,150,0.30)' };
+const TINTA_ORALE = { chiaro: alpha.velo, scuro: '#80602F', bordo: 'rgba(128,96,47,0.30)' };
 
 function BloccoProva({ prova, onEsercitati }: { prova: Prova; onEsercitati?: () => void }) {
   const tinta = prova.tipo === 'scritto' ? TINTA_SCRITTO : TINTA_ORALE;
@@ -108,20 +115,23 @@ export default function EsameScreen({ navigation }: RootStackScreenProps<'Esame'
         </LinearGradient>
       </View>
 
-      {/* Il dato più importante da sapere subito: manca ancora il bando */}
+      {/* Il dato più importante da sapere subito, che cambia con la data:
+          prima degli scritti le date e le regole dell'aula, dopo i tempi
+          della correzione. */}
       <View style={styles.avvisoWrap}>
         <View style={styles.avviso}>
           <Icona nome="time-outline" size={17} color={colors.accentTesto} />
           <Text style={styles.avvisoTesto}>
-            Il decreto ministeriale di indizione non è ancora uscito: date, sedi e modalità
-            operative della sessione non sono ancora note.
+            {oggiISO() <= DATA_ULTIMO_SCRITTO
+              ? AVVISO_PRIMA_DEGLI_SCRITTI
+              : AVVISO_DOPO_GLI_SCRITTI}
           </Text>
         </View>
       </View>
 
       <Text style={styles.sezioneTitolo}>Le prove scritte</Text>
       <Text style={styles.sezioneNota}>
-        Due prove, entrambe nella materia che scegli tu. In presenza.
+        Due prove in presenza. Per ciascuna scegli la materia fra le tracce dettate in aula.
       </Text>
       {scritti.map((p) => (
         <BloccoProva key={p.id} prova={p} />
@@ -204,9 +214,10 @@ export default function EsameScreen({ navigation }: RootStackScreenProps<'Esame'
       <View style={styles.fonte}>
         <Icona nome="document-attach-outline" size={15} color={colors.textMuted} />
         <Text style={styles.fonteTesto}>
-          Fonte: {RIFORMA.decreto}, convertito con {RIFORMA.conversione} ({RIFORMA.gazzetta}), che
-          ha abrogato gli {RIFORMA.abrogati}. Contenuti aggiornati al {AGGIORNATO_IL}: verifica
-          sempre il bando della sessione, che prevale su ogni sintesi.
+          Fonti: {RIFORMA.decreto}, convertito con {RIFORMA.conversione} ({RIFORMA.gazzetta}), che
+          ha abrogato gli {RIFORMA.abrogati}; {RIFORMA.modifica}; bando: {RIFORMA.bando}.
+          Contenuti aggiornati al {AGGIORNATO_IL}: verifica sempre il bando e le comunicazioni
+          della tua Corte d’appello, che prevalgono su ogni sintesi.
         </Text>
       </View>
     </ScrollView>

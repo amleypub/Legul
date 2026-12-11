@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Alert, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { LinearGradient } from 'expo-linear-gradient';
 import { StatusBar } from 'expo-status-bar';
@@ -28,11 +28,19 @@ import { alone, alpha, colors, molla, radius, spacing, SCALA_PRESSIONE, type } f
 function vantaggi(): string[] {
   const svolgimenti = svolgimentiRiservati();
   const casi = casiRiservati();
+  /*
+    Ogni voce deve reggere al confronto con l'app. Prima la griglia era
+    «quella con cui la commissione assegna il voto», mentre la schermata
+    dello svolgimento dice, giustamente, che nessuna commissione la usa;
+    i casi erano «cronometrati come davanti alla commissione», mentre il
+    decreto non fissa alcun tempo. Promesse così, su un acquisto, sono
+    pratiche ingannevoli, e chi studia diritto le riconosce al volo.
+  */
   return [
-    `${svolgimenti} svolgimenti completi delle tracce d'esame degli anni passati`,
-    'Ogni svolgimento con i contrasti giurisprudenziali, le trappole e la griglia con cui la commissione assegna il voto',
-    `${casi} casi pratici in più nel simulatore dell'orale, cronometrati come davanti alla commissione`,
-    "Nuove tracce e nuovi casi a ogni sessione d'esame, senza pagare di nuovo",
+    `${svolgimenti} svolgimenti completi, scritti come li scriverebbe un candidato preparato`,
+    'Ogni svolgimento con i contrasti giurisprudenziali, le trappole da evitare e una griglia per autovalutarti',
+    `${casi} casi pratici in più nel simulatore dell'orale, con il cronometro per allenare i tempi`,
+    "Nuovi svolgimenti e nuovi casi a ogni sessione d'esame, finché l'abbonamento è attivo",
   ];
 }
 
@@ -63,6 +71,11 @@ function confronto(): { voce: string; gratis: string; premium: string }[] {
 }
 
 type Piano = 'mensile' | 'annuale';
+
+const DOVE_DISDIRE =
+  Platform.OS === 'ios'
+    ? 'Puoi disdire quando vuoi dalle impostazioni del tuo ID Apple, alla voce Abbonamenti.'
+    : 'Puoi disdire quando vuoi dalla sezione Abbonamenti di Google Play.';
 
 const PREZZO_MENSILE = 7.99;
 const PREZZO_ANNUALE = 49.99;
@@ -166,8 +179,8 @@ export default function PaywallScreen({ navigation }: RootStackScreenProps<'Payw
           </LinearGradient>
           <Text style={styles.titolo}>Legul Premium</Text>
           <Text style={styles.sottotitolo}>
-            I quiz restano gratuiti per sempre. Premium apre la parte che si scrive: gli
-            svolgimenti delle tracce e il simulatore dell'orale.
+            Il percorso quiz è gratuito. Premium apre la parte che si scrive: gli svolgimenti
+            delle tracce e il simulatore dell'orale.
           </Text>
 
           <View style={styles.vantaggi}>
@@ -242,14 +255,17 @@ export default function PaywallScreen({ navigation }: RootStackScreenProps<'Payw
             delle prove gratuite: dirlo prima costa qualche conversione e
             ne salva molte di più al momento del rimborso.
           */}
+          {/* Le condizioni che Apple e Google chiedono accanto al pulsante:
+              prezzo, durata, rinnovo automatico, e come disdire. Lo store si
+              nomina per quello che è: su iPhone non si parla di Google Play. */}
           <Text style={styles.condizioni}>
             {conProva
               ? `Nessun addebito per ${GIORNI_PROVA} giorni. Al termine parte l'abbonamento annuale a ${euro(
                   PREZZO_ANNUALE
-                )}, se non disdici prima. Puoi disdire in qualsiasi momento dalle impostazioni del tuo account App Store o Google Play.`
+                )} all'anno, con rinnovo automatico, se non disdici almeno 24 ore prima della fine della prova. ${DOVE_DISDIRE}`
               : `${euro(
                   PREZZO_MENSILE
-                )} al mese, rinnovo automatico. Puoi disdire in qualsiasi momento dalle impostazioni del tuo account App Store o Google Play.`}
+                )} al mese, con rinnovo automatico se non disdici almeno 24 ore prima della scadenza. ${DOVE_DISDIRE}`}
           </Text>
 
           <View style={styles.piedino}>

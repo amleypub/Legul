@@ -2,13 +2,13 @@
  * Materie del percorso.
  *
  * Le prime sei coprono gli scritti e il nucleo fisso dell'orale. Il d.l.
- * 100/2026 (conv. l. 145/2026) ha però ristretto la scelta libera
- * dell'orale a una sola materia fra sei — costituzionale, commerciale,
- * lavoro, internazionale, dell'Unione europea, tributario — e ha tolto
- * di mezzo l'ecclesiastico. Non sono materie nuove per l'esame (c'erano
- * già nella rosa di dodici del vecchio ordinamento), ma lo sono per
- * l'app, e ora pesano di più: la prova è una su cinque e non c'è
- * compensazione fra i punteggi.
+ * 100/2026 (conv. l. 145/2026) ha ristretto la scelta libera dell'orale
+ * a una sola materia; dopo il d.l. 144/2026 (conv. l. 174/2026) la rosa
+ * è di sette: costituzionale, commerciale, lavoro, ecclesiastico,
+ * internazionale privato e processuale, dell'Unione europea, tributario.
+ * Qui ce ne sono sei: l'ecclesiastico non ha ancora un percorso (vedi
+ * `data/scelte.ts`, dove compare come materia non coperta). La materia
+ * «Diritto internazionale» è, per l'esame, quella privata e processuale.
  */
 export type Materia =
   | 'Diritto civile'

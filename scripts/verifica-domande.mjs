@@ -16,13 +16,20 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const ts = require('typescript');
 // `index.ts` raccoglie gli altri file e non contiene domande proprie.
-const file = process.argv.slice(2).filter((f) => !f.endsWith('/index.ts'));
+const file = process.argv
+  .slice(2)
+  .filter((f) => !f.startsWith('--') && !f.endsWith('/index.ts'));
 if (!file.length) {
   console.error('Uso: node scripts/verifica-domande.mjs <file.ts> [altri file…]');
   process.exit(2);
 }
 
 let errori = 0;
+/** Oltre questa quota la lunghezza della risposta esatta diventa un indizio. */
+const SOGLIA_LUNGA = 35;
+// `--lunghezza` rende bloccante anche la quota della risposta più lunga:
+// lo usano i revisori, che riscrivono i distrattori.
+const lunghezzaBloccante = process.argv.includes('--lunghezza');
 for (const percorso of file) {
   const sorgente = readFileSync(percorso, 'utf8');
   const { outputText, diagnostics } = ts.transpileModule(sorgente, {
@@ -80,6 +87,15 @@ for (const percorso of file) {
     }
     if (![1, 2, 3, 4].includes(d.difficolta)) problemi.push(`${id}: difficoltà non prevista`);
   }
+  // La risposta esatta non deve tradirsi con la lunghezza: se è quasi
+  // sempre l'unica opzione più lunga, chi sceglie la più lunga indovina
+  // senza sapere nulla.
+  const piuLunga = domande.filter((d) => {
+    if (!Array.isArray(d.opzioni) || d.opzioni.length !== 4) return false;
+    const giusta = d.opzioni[d.rispostaCorretta]?.length ?? 0;
+    return d.opzioni.every((o, i) => i === d.rispostaCorretta || o.length < giusta);
+  }).length;
+  const quotaLunga = Math.round((piuLunga / domande.length) * 100);
   const quote = posizioni.map((c) => `${Math.round((c / domande.length) * 100)}%`).join(' ');
   const squilibrio = posizioni.some((c) => c / domande.length < 0.12 || c / domande.length > 0.4);
   for (const p of problemi) console.log(`${percorso}: ${p}`);
@@ -87,8 +103,11 @@ for (const percorso of file) {
   console.log(
     `${percorso}: ${domande.length} domande, risposte esatte per posizione A-D ${quote}` +
       (squilibrio ? '  ← SQUILIBRATA (serve fra 12% e 40% per posizione)' : '') +
+      `; esatta più lunga delle altre ${quotaLunga}%` +
+      (quotaLunga > SOGLIA_LUNGA ? `  ← TROPPO ALTA (massimo ${SOGLIA_LUNGA}%)` : '') +
       (problemi.length ? `, ${problemi.length} problemi` : ', nessun problema')
   );
   if (squilibrio) errori++;
+  if (lunghezzaBloccante && quotaLunga > SOGLIA_LUNGA) errori++;
 }
 process.exit(errori ? 1 : 0);

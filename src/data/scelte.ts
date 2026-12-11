@@ -6,7 +6,9 @@ import type { Materia } from '../types';
  *
  * La riforma del 2026 ha spostato quasi tutto sulla scelta: la materia
  * degli scritti, quella del caso pratico, la procedura all'orale e la
- * materia della rosa. Un candidato che porta penale non ha alcun motivo
+ * materia della rosa. Per gli scritti la scelta vera si fa in aula,
+ * prova per prova, fra le tracce dettate: qui è la materia su cui il
+ * candidato vuole concentrarsi. Un candidato che porta penale non ha alcun motivo
  * di vedere le stesse schermate di uno che porta amministrativo, e
  * soprattutto non ha motivo di vedere sessantaquattro lezioni di
  * procedura civile presentate con lo stesso peso di quelle che gli
@@ -26,11 +28,20 @@ export type MateriaScritti = 'Diritto civile' | 'Diritto penale' | 'Diritto ammi
 /** Procedura portata all'orale: una delle due va comunque sostenuta. */
 export type ProceduraOrale = 'Procedura civile' | 'Procedura penale';
 
-/** La materia della rosa di sei, di cui se ne porta una sola. */
+/**
+ * La materia della rosa di sette, di cui se ne porta una sola.
+ *
+ * Erano sei: il d.l. 100/2026 aveva tolto l'ecclesiastico, e due mesi
+ * dopo il d.l. 144/2026 (conv. l. 174/2026) l'ha rimesso. Lo stesso
+ * decreto ha precisato che il diritto internazionale d'esame è quello
+ * privato e processuale; il nome interno della materia resta «Diritto
+ * internazionale» perché è la chiave dei progressi già salvati.
+ */
 export type MateriaScelta =
   | 'Diritto costituzionale'
   | 'Diritto commerciale'
   | 'Diritto del lavoro'
+  | 'Diritto ecclesiastico'
   | 'Diritto internazionale'
   | 'Diritto dell’Unione europea'
   | 'Diritto tributario';
@@ -38,7 +49,7 @@ export type MateriaScelta =
 export const SCELTE_SCRITTI: { valore: MateriaScritti; nota: string }[] = [
   {
     valore: 'Diritto civile',
-    nota: 'La scelta più frequente. Programma vastissimo, ma tracce prevedibili.',
+    nota: 'Il bando dice «diritto privato». La scelta più frequente: programma vastissimo, ma tracce prevedibili.',
   },
   {
     valore: 'Diritto penale',
@@ -62,20 +73,27 @@ export const SCELTE_PROCEDURA: { valore: ProceduraOrale; nota: string }[] = [
 ];
 
 /**
- * La rosa completa dei sei, non solo quelle che Legul copre.
+ * La rosa completa dei sette, non solo quelle che Legul copre.
  *
- * Tre hanno un percorso di quiz, tre no. La tentazione sarebbe mostrare
- * solo le prime: sembrerebbe un'app completa. Ma chi porta tributario
- * esiste comunque, e scoprire a metà preparazione che la propria materia
- * non c'è è molto peggio che saperlo il primo giorno. `coperta` dice la
- * verità nell'elenco, e chi sceglie una materia scoperta se lo sente dire
- * subito invece di cercarla per settimane.
+ * L'ecclesiastico, appena rientrato, non ha ancora un percorso di quiz.
+ * La tentazione sarebbe non mostrarlo: sembrerebbe un'app completa. Ma
+ * chi lo porta esiste comunque, e scoprire a metà preparazione che la
+ * propria materia non c'è è molto peggio che saperlo il primo giorno.
+ * `coperta` dice la verità nell'elenco, e chi sceglie una materia
+ * scoperta se lo sente dire subito invece di cercarla per settimane.
  */
 const ROSA: { valore: MateriaScelta; nota: string }[] = [
   { valore: 'Diritto costituzionale', nota: 'Trasversale: torna utile anche nelle altre prove.' },
   { valore: 'Diritto commerciale', nota: 'Programma corposo, ma vicino alla pratica dello studio.' },
   { valore: 'Diritto del lavoro', nota: 'Molto codificato: si prepara in fretta se già lo conosci.' },
-  { valore: 'Diritto internazionale', nota: 'Programma contenuto, poche domande ricorrenti.' },
+  {
+    valore: 'Diritto ecclesiastico',
+    nota: 'Rientrato con il d.l. 144/2026: rapporti fra Stato e confessioni, Concordato, intese.',
+  },
+  {
+    valore: 'Diritto internazionale',
+    nota: 'All’esame è il diritto internazionale privato e processuale: legge 218/1995 e regolamenti UE.',
+  },
   {
     valore: 'Diritto dell’Unione europea',
     nota: 'Il più breve della rosa, ma richiede precisione sulle fonti.',
@@ -110,7 +128,7 @@ export const PROFILO_VUOTO: ProfiloEsame = {
 /**
  * Divide la rosa fra la materia portata e le altre.
  *
- * All'orale se ne porta una sola: mostrarne sei con lo stesso peso
+ * All'orale se ne porta una sola: mostrarle tutte con lo stesso peso
  * significa presentare a ciascuno cinque percorsi che non farà mai. Le
  * altre non spariscono — si cambia idea — ma stanno sotto.
  */

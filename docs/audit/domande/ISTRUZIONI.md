@@ -12,7 +12,17 @@ Ogni revisore ha i propri file e non tocca quelli degli altri.
 3. **L'attualità all'11 dicembre 2026.** Nessuna norma abrogata o
    modificata trattata come vigente; nessuna riforma ignorata.
 4. **La chiarezza.** Domanda univoca, italiano corretto, nessun indizio
-   che regali la risposta (per esempio l'unica opzione lunga e precisa).
+   che regali la risposta.
+5. **La lunghezza delle opzioni.** Oggi nel 92% delle domande la
+   risposta esatta è l'unica opzione più lunga: chi sceglie sempre la più
+   lunga indovina senza sapere nulla. Va corretto domanda per domanda,
+   riscrivendo i distrattori perché siano lunghi e precisi quanto la
+   risposta esatta — plausibili, con lo stesso registro tecnico, ognuno
+   sbagliato per una ragione giuridica precisa (un termine diverso, un
+   articolo vicino, un istituto confinante) — oppure asciugando la
+   risposta esatta. Mai accorciare la risposta esatta togliendole
+   precisione giuridica. Obiettivo per file: risposta esatta più lunga
+   delle altre in **non più del 35%** delle domande.
 
 ## Regole per le modifiche
 
@@ -32,9 +42,10 @@ Ogni revisore ha i propri file e non tocca quelli degli altri.
 
 ## Verifica
 
-    node scripts/verifica-domande.mjs <i tuoi file>
+    node scripts/verifica-domande.mjs --lunghezza <i tuoi file>
 
-deve terminare senza problemi. Non serve `npm test`: altri revisori
+deve terminare senza problemi (con `--lunghezza` controlla anche la
+quota della risposta più lunga). Non serve `npm test`: altri revisori
 stanno modificando altri file nello stesso momento.
 
 ## Registro
