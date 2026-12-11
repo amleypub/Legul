@@ -52,6 +52,34 @@ spuntato. Ogni blocco completato si committa e si pusha sul ramo
   Fermi in attesa: l'agente che verifica le tracce ufficiali (aspetta un
   permesso dell'utente) e il dossier sulle novità dell'area civile.
 
+## Seconda sessione (11 dicembre 2026, dalle 13:51 ora italiana)
+
+Chiesta dal titolare: «prosegui tutto». Risvegli programmati ogni ora
+dalle 13:51 alle 19:51 (ora italiana). Ordine di lavoro: si parte dal
+primo punto non spuntato. Ogni punto finito si committa e si pusha solo
+con `npx tsc --noEmit` e `npx jest` verdi.
+
+- [ ] S1. Tracce, passo 1: le 12 tracce di `src/data/tracce.ts` diventano
+      esercizi dichiarati (`esercizio: true`, «Esercizio» nella sessione,
+      mai «prova scritta 2022»). Correggere il commento in testa al file e
+      il sottotitolo di `TracceScreen.tsx`. Gli svolgimenti restano
+      collegati agli stessi id.
+- [ ] S2. Tracce, passo 2: aggiungere le 9 tracce reali 2023-2025 dai
+      riassunti di `docs/audit/fonti/tracce-ufficiali.md`, sezione C,
+      senza `testoUfficiale`. Se la rete lo consente, copiare i testi
+      integrali da giustizia.it o Altalex.
+- [ ] S3. Revisione delle domande secondo `docs/audit/domande/ISTRUZIONI.md`:
+      correttezza, aggiornamento e distrattori lunghi quanto la risposta
+      esatta. Prima le materie obbligatorie, livello 1, poi gli altri
+      livelli.
+- [ ] S4. Diritto internazionale: riscrivere i livelli 1, 2 e 4 sul
+      diritto internazionale privato e processuale.
+- [ ] S5. Diritto ecclesiastico: banca domande nuova.
+- [ ] S6. Dossier novità dell'area civile (ricerca interrotta), poi
+      correzione delle domande che ne escono.
+- [ ] S7. Piccole cose: Home «Riprendi dalla lezione N» senza l'unità;
+      il riquadro «Comincia da…» guarda ancora tutte le 12 materie.
+
 ## Per chi riprende
 
 Parti dal punto 2. Leggi `docs/audit/domande/ISTRUZIONI.md`, poi un file
