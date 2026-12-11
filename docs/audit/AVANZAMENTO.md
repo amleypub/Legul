@@ -93,6 +93,14 @@ con `npx tsc --noEmit` e `npx jest` verdi.
 - **~13:58** — S7 fatto: la Home dice l'unità da cui riprendere, e Home e
   Diagnosi guardano solo le materie del programma.
 
+- **~14:15** — Civile L1 (3 errori, lunga 22%) e penale L1 (12
+  spiegazioni, lunga 25%) completati. Avviati procedura penale L1 e
+  amministrativo L1. Lo strumento di verifica controlla anche la quota
+  della risposta esatta più corta (massimo 30%).
+- **~14:20-18:50** — Limite di utilizzo: tutti gli agenti fermi.
+- **18:51** — Ripresi i quattro agenti (procedura civile, procedura
+  penale e amministrativo L1, dossier dell'area civile).
+
 ## Per chi riprende
 
 Parti dal punto 2. Leggi `docs/audit/domande/ISTRUZIONI.md`, poi un file
