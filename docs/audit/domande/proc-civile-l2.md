@@ -4,7 +4,7 @@ Revisione del 12 dicembre 2026 secondo `ISTRUZIONI.md`: 162 domande di
 procedura civile, livello 2, riviste a blocchi di circa 20. Non sono
 cambiati `id`, `materia`, `difficolta`.
 
-Revisione in corso: blocchi completati 001-040.
+Revisione in corso: blocchi completati 001-100.
 
 ## Domande con errori di contenuto corretti
 
@@ -18,6 +18,9 @@ Revisione in corso: blocchi completati 001-040.
 | prc-l2-019 | La spiegazione attribuiva all’art. 281-terdecies una sentenza «di regola» resa ex art. 281-sexies | Il giudice, quando ritiene la causa matura per la decisione, procede a norma dell’art. 281-sexies; sentenza appellabile | art. 281-terdecies c.p.c. (Brocardi; miolegale.it) |
 | prc-l2-044 | Spiegazione senza la notizia che l’ampliamento della competenza del giudice di pace non è in vigore (un distrattore riguarda le delibere condominiali) | Aggiunto il rinvio al 31 ottobre 2027 dell’ampliamento previsto dal d.lgs. 116/2017; la risposta resta giusta | art. 7 c.p.c.; dossier `novita-area-civile.md` (metodo) e registro `proc-civile-l1.md` (prc-l1-009/010) |
 | prc-l2-048 | La spiegazione presentava l’art. 66-bis cod. cons. come fonte generale del foro del consumatore: vale solo per i contratti a distanza e negoziati fuori dei locali commerciali | Spiegazione rifatta: foro esclusivo ricavato dall’art. 33, secondo comma, lett. u), cod. cons. (Cass., Sez. Un., n. 14669/2003), derogabile solo con trattativa individuale (artt. 34 e 36); inderogabile per espressa previsione nell’ambito dell’art. 66-bis | artt. 33, 34, 36 e 66-bis d.lgs. 206/2005 (stessa correzione di prc-l1-073) |
+| prc-l2-075 | Spiegazione senza la recente pronuncia delle Sezioni Unite sugli effetti della rinnovazione (dossier, PC7) | Aggiunta SU n. 6474/2026: la notificazione nulla poi rinnovata interrompe la prescrizione ex tunc, salvo prova della colpa del notificante | art. 291 c.p.c.; Cass., Sez. Un., 18.3.2026, n. 6474 (dossier `novita-area-civile.md`, PC7) |
+| prc-l2-083 | La spiegazione riduceva «proporzionalmente» solo i termini di costituzione e delle verifiche preliminari | In caso di abbreviazione sono dimezzati anche i termini delle memorie integrative | art. 163-bis c.p.c.; manuale Consolo aggiornato al correttivo (estratto Giappichelli) |
+| prc-l2-093 | Domanda non univoca: l’ordinanza ex art. 186-quater acquista efficacia di sentenza anche se il processo si estingue, e un distrattore («solo dopo la dichiarazione di estinzione») era quindi in parte vero | La domanda esclude il caso dell’estinzione; distrattore sostituito; la spiegazione tratta entrambe le ipotesi | art. 186-quater, terzo e quarto comma, c.p.c. |
 | prc-l2-036 | Dava per vigente il testo dell’art. 37 anteriore alla riforma Cartabia: difetto di giurisdizione «nei confronti della pubblica amministrazione o dei giudici speciali» rilevabile d’ufficio in ogni stato e grado | Domanda limitata al difetto nei confronti della pubblica amministrazione (rilevabile anche d’ufficio in ogni stato e grado, salvo giudicato); il regime del difetto verso giudice amministrativo e giudici speciali (d’ufficio solo in primo grado, poi solo su specifico motivo) è diventato un distrattore e la spiegazione distingue le due ipotesi | art. 37 c.p.c. come riscritto dal d.lgs. 149/2022 (stessa correzione di prc-l1-002 nel registro `proc-civile-l1.md`) |
 
 ## Domande dubbie lasciate com’erano

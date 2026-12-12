@@ -20,6 +20,9 @@ in corso: esaminate le domande 001-020.
 | pen-l2-112 | La spiegazione presentava come discrezionale il rigetto quando permangono conseguenze dannose eliminabili, che invece è causa di inammissibilità, e chiudeva con una frase senza senso | Distinte le cause di inammissibilità (recidiva reiterata, abitualità, professionalità, conseguenze eliminabili) dal rigetto discrezionale per la gravità del fatto | art. 162-bis, commi 3 e 4, c.p. |
 | pen-l2-113 | La risposta esatta subordinava l’effetto estintivo all’«accettazione» del querelato | La remissione estingue il reato salvo che il querelato la ricusi | art. 155 c.p. |
 | pen-l2-120 | La spiegazione taceva la soglia più alta per gli ergastolani «ostativi» non collaboranti | Aggiunta la soglia di trent’anni | d.l. 162/2022, conv. l. 199/2022 |
+| pen-l2-130 | Domanda sgrammaticata («Quale reato risponde Tizio?») | «Di quale reato risponde Tizio?» | — |
+| pen-l2-136 | Mancava la sentenza successiva sui «trattamenti di sostegno vitale» (segnalata dal dossier, voce C) | Aggiunta Corte cost. 135/2024: requisiti confermati, nozione estesa alle procedure eseguibili anche da familiari o caregiver | Corte cost. 135/2024; dossier novità, sez. 2.6 |
+| pen-l2-138 | La spiegazione diceva che la condanna «comporta anche prestazioni di pubblica utilità per la sospensione condizionale» | La sospensione condizionale è subordinata all’eliminazione delle conseguenze dannose o, se il condannato non si oppone, ad attività non retribuita a favore della collettività | art. 635, ultimo comma, c.p. |
 
 ## Dubbie, lasciate com’erano
 
