@@ -239,7 +239,7 @@ export const SEZIONI: SezioneEsame[] = [
     paragrafi: [
       'Il tempo per preparare il caso pratico non è indicato nel decreto né nel bando. Nella sessione 2025 la Commissione centrale lo aveva fissato in 30 minuti, con un colloquio di circa un’ora; per il 2026 i criteri dell’orale li stabilirà la nuova Commissione, e non sono ancora usciti.',
       'Non risulta alcun limite al numero di tentativi, né che superare gli scritti valga per una sessione successiva: chi non supera una prova si iscrive di nuovo.',
-      'La legge 28 luglio 2026, n. 137 ha delegato il Governo a riformare l’ordinamento forense, accesso compreso, entro il 16 febbraio 2027. Non riguarda la sessione 2026: potrebbe cambiare le regole dalle sessioni successive.',
+      'Il d.lgs. 25 novembre 2026, n. 216, in vigore dal 26 novembre 2026, ha riformato l’ordinamento forense in attuazione della delega della legge 28 luglio 2026, n. 137, e prende il posto della legge 247/2012. Secondo le prime analisi le sue regole sull’esame valgono dalla sessione 2027: la sessione 2026 resta quella del d.l. 100/2026 e del bando del 3 settembre. Per l’orale, che si terrà nel 2027, conviene studiare l’ordinamento forense nella versione nuova.',
     ],
   },
 ];

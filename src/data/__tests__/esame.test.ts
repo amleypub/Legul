@@ -82,6 +82,8 @@ describe('come funziona l’esame', () => {
       '5 ottobre 2026', // l. 174/2026
       '28 luglio 2026', // l. 137/2026, delega
       '16 febbraio 2027', // termine della delega
+      '25 novembre 2026', // d.lgs. 216/2026, riforma dell'ordinamento forense (GU n. 275)
+      '26 novembre 2026', // sua entrata in vigore (art. 95)
       '3 settembre 2026', // bando
       '11 settembre 2026', // GU del bando
       '1° ottobre', // apertura delle domande
