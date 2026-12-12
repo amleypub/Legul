@@ -20,10 +20,20 @@ volte; i risvegli programmati non possono ripartire prima che si azzeri.
   - procedura civile L1: 14 correzioni;
   - procedura penale L1: 5 errori corretti e 11 precisazioni.
 
-  In ciascuno di questi file la risposta giusta ora è la più lunga in
-  meno del 26% delle domande. In corso: amministrativo L1, deontologia
-  L1, civile L2, penale L2. Su tutta la banca la quota è scesa dal 92%
-  all'82%: restano da rivedere circa 4.300 domande.
+  Il 12 dicembre si sono aggiunti amministrativo L1 (2 errori),
+  deontologia L1 (2 errori, 22 precisazioni), civile L2 (2 errori, 10
+  precisazioni), penale L2 (17 correzioni), procedura civile L2 (20
+  correzioni) e amministrativo e procedura penale L2 (in chiusura).
+  In tutti questi file la risposta giusta è la più lunga in meno di una
+  domanda su quattro. Su tutta la banca la quota è scesa dal 92% al 69%:
+  restano da rivedere circa 3.400 domande (livelli 3 e 4, e le materie a
+  scelta).
+- **Riforma dell'ordinamento forense**: il d.lgs. 25 novembre 2026, n.
+  216, in vigore dal 26 novembre, sostituisce la l. 247/2012. La
+  schermata dell'esame lo dice; per l'esame vale dalla sessione 2027.
+  Le domande di deontologia L2-L4 citano ancora la legge vecchia e vanno
+  riallineate sul testo del decreto, che da questo ambiente non si
+  legge.
 - **Leggi nuove dell'area civile**: il dossier è completo
   (`docs/audit/fonti/novita-area-civile.md`). Corrette le cinque domande
   che erano diventate sbagliate:

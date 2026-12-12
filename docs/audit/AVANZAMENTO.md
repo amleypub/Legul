@@ -124,6 +124,16 @@ con `npx tsc --noEmit` e `npx jest` verdi.
   normattiva.it nella rete dell'ambiente). Avviati procedura civile L2 e
   procedura penale L2.
 
+- **12 dicembre, 10:30-12:30** — Completati civile L2 (2 errori, 10
+  precisazioni), penale L2 (17 domande corrette) e procedura civile L2
+  (20 domande corrette). Avviati amministrativo L2, procedura penale L2,
+  civile L3, penale L3.
+- **~12:30-14:50 e ~16:30-19:50** — Limite di utilizzo, due volte.
+- **19:52** — Ripresi i quattro revisori. File rivisti e nei limiti
+  (lunga ≤35%, corta ≤30%): civile, penale, procedura civile, procedura
+  penale e amministrativo L1 e L2, deontologia L1 (1.638 domande). Su
+  tutta la banca la risposta esatta più lunga è scesa al 69%.
+
 ## Per chi riprende
 
 Parti dal punto 2. Leggi `docs/audit/domande/ISTRUZIONI.md`, poi un file
