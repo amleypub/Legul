@@ -1,0 +1,26 @@
+# src/data/questions/penale-l2.ts — revisione
+
+162 domande di diritto penale, livello 2. Revisione del dicembre 2026,
+in corso: esaminate le domande 001-020.
+
+## Modificate nel contenuto
+
+| id | problema | correzione | fonte |
+|---|---|---|---|
+| pen-l2-011 | La spiegazione diceva che il d.lgs. 36/2018 aveva «generalizzato» la procedibilità a querela dell’appropriazione indebita, tacendo i casi di procedibilità d’ufficio | «di regola» a querela, con il rinvio all’art. 649-bis c.p. | artt. 646 e 649-bis c.p.; d.lgs. 36/2018 |
+| pen-l2-016 | Domanda sgrammaticata («Quale reato risponde Tizio?») | «Di quale reato risponde Tizio?» | — |
+| pen-l2-017 | La spiegazione riduceva il nuovo traffico di influenze alla sola mediazione verso un atto contrario ai doveri costituente reato, omettendo l’ipotesi della remunerazione del pubblico agente per l’esercizio delle funzioni; mancava la pena | Riportate entrambe le forme del comma 1 e la definizione di «altra mediazione illecita» del comma 2; pena da un anno e sei mesi a quattro anni e sei mesi | art. 346-bis c.p. nel testo della l. 114/2024 |
+| pen-l2-018 | Mancava la pronuncia della Consulta sull’abrogazione dell’abuso d’ufficio | Aggiunta Corte cost. 95/2025 (questioni non fondate); un distrattore la dà, sbagliando, per sentenza di illegittimità | dossier novità, voce P3 |
+| pen-l2-023 | La spiegazione limitava ricettazione e riciclaggio alle cose provenienti da delitto | Aggiunta l’estensione a talune contravvenzioni (e, per il riciclaggio, ai delitti colposi); nella risposta «provenienza illecita» | artt. 648 e 648-bis c.p.; d.lgs. 195/2021 |
+| pen-l2-024 | Il distrattore «reato presupposto contravvenzione punita con l’arresto» era difendibile: dopo il d.lgs. 195/2021 l’autoriciclaggio copre solo le contravvenzioni punite con l’arresto superiore nel massimo a un anno o nel minimo a sei mesi | Il distrattore indica ora proprio quelle contravvenzioni, che rientrano nel reato | art. 648-ter.1, comma 2, c.p. |
+| pen-l2-048 | La spiegazione citava l’«imprenditore dichiarato fallito», figura superata dal codice della crisi | «imprenditore in liquidazione giudiziale» | d.lgs. 14/2019, in vigore dal 15.7.2022 |
+
+## Dubbie, lasciate com’erano
+
+| id | dubbio |
+|---|---|
+
+## Lunghezza delle opzioni
+
+Prima della revisione la risposta esatta era l’unica opzione più lunga
+in 158 domande su 162 (98%).
