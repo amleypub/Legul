@@ -1,10 +1,41 @@
 # Audit di Legul — resoconto
 
-11 dicembre 2026, dalle 00:58 alle 08:20 UTC. Il limite di utilizzo ha
-fermato tutto due volte, da circa le 01:05 alle 02:59 e da circa le 03:20
-alle 08:00: delle sette ore, il lavoro effettivo è stato di circa un'ora
-e mezza. I risvegli programmati non possono ripartire prima che il
-limite si azzeri.
+Prima sessione: 11 dicembre 2026, dalle 01:58 alle 09:20 ora italiana.
+Seconda sessione: dalle 13:51 dell'11 dicembre, con ripresa il 12
+dicembre alle 09:54. Il limite di utilizzo ha fermato il lavoro più
+volte; i risvegli programmati non possono ripartire prima che si azzeri.
+
+## Aggiornamento della seconda sessione
+
+- **Tracce d'esame, risolto.** Le 12 vecchie tracce ora sono «esercizi»,
+  in una sezione a parte, con le loro soluzioni svolte. Entrano 25 prove
+  reali, riassunte, del 2017-2019 e del 2023-2025. Un test impedisce di
+  attribuire prove scritte al 2020-2022. Mancano cinque prove su cui le
+  fonti non concordano, e i testi integrali (serve aprire i siti delle
+  fonti nella rete dell'ambiente).
+- **Domande riviste una per una**, con le risposte sbagliate riscritte
+  perché la lunghezza non tradisca più quella giusta:
+  - civile L1: 3 errori corretti;
+  - penale L1: 12 spiegazioni corrette;
+  - procedura civile L1: 14 correzioni;
+  - procedura penale L1: 5 errori corretti e 11 precisazioni.
+
+  In ciascuno di questi file la risposta giusta ora è la più lunga in
+  meno del 26% delle domande. In corso: amministrativo L1, deontologia
+  L1, civile L2, penale L2. Su tutta la banca la quota è scesa dal 92%
+  all'82%: restano da rivedere circa 4.300 domande.
+- **Leggi nuove dell'area civile**: il dossier è completo
+  (`docs/audit/fonti/novita-area-civile.md`). Corrette le cinque domande
+  che erano diventate sbagliate:
+  - mediazione a sei mesi;
+  - donazioni e terzi acquirenti dopo la l. 182/2025;
+  - piccole imprese dopo Corte cost. 118/2025;
+  - contratto a termine dopo il d.l. 131/2024;
+  - società cancellata dopo Cass. SU 19750/2025.
+- **Home**: dice da quale unità riprendere; «Comincia da…» e la
+  diagnosi guardano solo le materie che si portano.
+- Lo strumento di verifica controlla anche che la risposta giusta non sia
+  quasi sempre la più corta (massimo 30%).
 
 ## In breve
 
@@ -51,17 +82,11 @@ Tutti i 382 test passano.
    email di contatto. Poi `npm run legale` per rigenerare le pagine
    pubbliche, che oggi sono anche vecchie (manca la parte sulla
    discussione fra utenti).
-3. **Le tracce d'esame.** La schermata dice «le prove scritte degli
-   anni passati», ma nessuna delle 12 lo è. In un'app a pagamento è
-   una pubblicità ingannevole, quindi va corretta prima della
-   pubblicazione. Gli svolgimenti a pagamento (13) sono scritti su
-   queste tracce. Due strade, combinabili:
-   - dichiararle subito «esercizi sul modello della prova» (poco lavoro,
-     gli svolgimenti restano validi);
-   - aggiungere le tracce vere 2023-2025, i cui riassunti sono già
-     pronti. Per i testi integrali vanno autorizzati in rete
-     `www.giustizia.it`, `www.altalex.com`, `www.diritto.it` e
-     `www.giuristaefficace.com`, e gli svolgimenti vanno scritti da capo.
+3. **Le tracce d'esame** (risolto nella seconda sessione: vedi sopra).
+   Resta da decidere se aprire nella rete dell'ambiente
+   `www.giustizia.it`, `www.altalex.com`, `www.diritto.it` e
+   `www.giuristaefficace.com` per copiare i testi integrali, e se far
+   scrivere le soluzioni svolte anche per le prove reali.
 4. **Accedi con Apple nativo** (`expo-apple-authentication`): Apple
    chiede di revocare il suo token quando si elimina l'account, e con
    l'accesso via web di Supabase non si può.
@@ -80,9 +105,9 @@ Tutti i 382 test passano.
   internazionale privato e processuale (l. 218/1995, regolamenti UE).
 - **Diritto ecclesiastico**: un percorso nuovo (oggi la materia compare
   come «non ancora coperta»).
-- Le altre segnalazioni minori dei dossier (voci B e C in
-  `docs/audit/fonti/novita-area-penale-pubblica.md`) e il dossier
-  dell'area civile, rimasto incompleto.
+- Le altre segnalazioni minori dei dossier: voci B e C in
+  `docs/audit/fonti/novita-area-penale-pubblica.md` e in
+  `docs/audit/fonti/novita-area-civile.md`.
 - Limiti noti della sincronizzazione: due telefoni che salvano nello
   stesso istante possono ancora sovrascriversi; serve una fusione lato
   database.
@@ -91,6 +116,10 @@ Tutti i 382 test passano.
 
 - `docs/audit/fonti/esame-2026.md` — modalità dell'esame, con il grado di
   affidabilità di ogni dato.
+- `docs/audit/fonti/tracce-ufficiali.md` — sessioni realmente svolte e
+  riassunti delle prove assegnate, con le fonti.
+- `docs/audit/fonti/novita-area-civile.md` — novità 2024-2026 di civile,
+  procedura civile, commerciale, lavoro, previdenza e deontologia.
 - `docs/audit/fonti/novita-area-penale-pubblica.md` — novità 2024-2026 di
   penale, procedura penale, amministrativo, costituzionale, UE,
   internazionale, tributario, con le domande da rivedere.

@@ -75,7 +75,7 @@ con `npx tsc --noEmit` e `npx jest` verdi.
 - [ ] S4. Diritto internazionale: riscrivere i livelli 1, 2 e 4 sul
       diritto internazionale privato e processuale.
 - [ ] S5. Diritto ecclesiastico: banca domande nuova.
-- [ ] S6. Dossier novità dell'area civile (ricerca interrotta), poi
+- [x] S6. Dossier novità dell'area civile (ricerca interrotta), poi
       correzione delle domande che ne escono.
 - [x] S7. Piccole cose: Home «Riprendi dalla lezione N» senza l'unità;
       il riquadro «Comincia da…» guarda ancora tutte le 12 materie.
@@ -100,6 +100,19 @@ con `npx tsc --noEmit` e `npx jest` verdi.
 - **~14:20-18:50** — Limite di utilizzo: tutti gli agenti fermi.
 - **18:51** — Ripresi i quattro agenti (procedura civile, procedura
   penale e amministrativo L1, dossier dell'area civile).
+- **~19:00-20:30** — Procedura civile L1 completata (14 correzioni,
+  lunga 26%, corta 17%) e procedura penale L1 (5 errori, 11
+  precisazioni, lunga 19%, corta 19%). Dossier dell'area civile completo
+  (`docs/audit/fonti/novita-area-civile.md`); corrette le sue quattro
+  priorità A ancora aperte: civ-l4-147, lav-l4-043, lav-l2-010,
+  comm-l4-050. Avviati deontologia L1, civile L2 e penale L2.
+- **~20:30** — Di nuovo il limite (azzerato alle 23:50). Dopo le 19:51
+  non c'erano risvegli programmati, quindi il lavoro è rimasto fermo fino
+  al mattino.
+- **12 dicembre, 09:54** — Ripresi i quattro revisori: amministrativo
+  L1 (quasi finito: lunga 25%, corta 20%), deontologia L1, civile L2,
+  penale L2. Su tutta la banca la risposta esatta è ora la più lunga
+  nell'82% delle domande (era il 92%).
 
 ## Per chi riprende
 
