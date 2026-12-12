@@ -1,0 +1,34 @@
+# Registro di revisione — `proc-civile-l2.ts`
+
+Revisione del 12 dicembre 2026 secondo `ISTRUZIONI.md`: 162 domande di
+procedura civile, livello 2, riviste a blocchi di circa 20. Non sono
+cambiati `id`, `materia`, `difficolta`.
+
+Revisione in corso: blocchi completati 001-040.
+
+## Domande con errori di contenuto corretti
+
+| id | problema | correzione | fonte |
+|---|---|---|---|
+| prc-l2-005 | La chiave riduceva la terza memoria integrativa alle «sole indicazioni di prova contraria»: il n. 3 dell’art. 171-ter consente anche di replicare alle eccezioni nuove | Chiave riscritta (replica alle eccezioni nuove e prova contraria, almeno dieci giorni prima dell’udienza); distrattori presi dalle altre due memorie e dalla fase decisoria; spiegazione rifatta | art. 171-ter, n. 3, c.p.c. (testo riportato da Brocardi, Studio Cataldi, avvocatoandreani.it) |
+| prc-l2-004 | Spiegazione: «la terza memoria è riservata alle sole indicazioni di prova contraria» | Corretta come sopra; la chiave (seconda memoria) resta giusta | art. 171-ter c.p.c. |
+| prc-l2-001, prc-l2-002, prc-l2-006 | Spiegazioni ferme al d.lgs. 149/2022 (dossier `novita-area-civile.md`, priorità B) | Aggiunti il correttivo sull’art. 171-bis (nuova udienza, se necessaria, quando il giudice pronuncia provvedimenti di sanatoria; da quell’udienza decorrono i termini dell’art. 171-ter) e, in prc-l2-001, Corte cost. n. 96/2024; tolto in prc-l2-002 il riferimento al «terzo comma», non riscontrato sul testo corretto; le risposte restano giuste | d.lgs. 164/2024; Corte cost. 96/2024 (dossier, PC1 e PC2) |
+| prc-l2-014 | La spiegazione parafrasava l’art. 281-decies con «fatti non tutti controversi» | Riportato il testo («i fatti di causa non sono controversi») e aggiunto il richiamo al secondo comma e all’art. 447-bis, usato da un distrattore | art. 281-decies c.p.c. |
+| prc-l2-018 | La spiegazione riduceva il secondo termine dell’art. 281-duodecies, quarto comma, alla «sola prova contraria» e ignorava il correttivo | Secondo termine «per replicare e dedurre prova contraria»; segnalato che il comma è stato modificato dal d.lgs. 164/2024 | art. 281-duodecies c.p.c.; d.lgs. 164/2024, art. 3, co. 2, lett. hh) (Brocardi) |
+| prc-l2-019 | La spiegazione attribuiva all’art. 281-terdecies una sentenza «di regola» resa ex art. 281-sexies | Il giudice, quando ritiene la causa matura per la decisione, procede a norma dell’art. 281-sexies; sentenza appellabile | art. 281-terdecies c.p.c. (Brocardi; miolegale.it) |
+| prc-l2-044 | Spiegazione senza la notizia che l’ampliamento della competenza del giudice di pace non è in vigore (un distrattore riguarda le delibere condominiali) | Aggiunto il rinvio al 31 ottobre 2027 dell’ampliamento previsto dal d.lgs. 116/2017; la risposta resta giusta | art. 7 c.p.c.; dossier `novita-area-civile.md` (metodo) e registro `proc-civile-l1.md` (prc-l1-009/010) |
+| prc-l2-048 | La spiegazione presentava l’art. 66-bis cod. cons. come fonte generale del foro del consumatore: vale solo per i contratti a distanza e negoziati fuori dei locali commerciali | Spiegazione rifatta: foro esclusivo ricavato dall’art. 33, secondo comma, lett. u), cod. cons. (Cass., Sez. Un., n. 14669/2003), derogabile solo con trattativa individuale (artt. 34 e 36); inderogabile per espressa previsione nell’ambito dell’art. 66-bis | artt. 33, 34, 36 e 66-bis d.lgs. 206/2005 (stessa correzione di prc-l1-073) |
+| prc-l2-036 | Dava per vigente il testo dell’art. 37 anteriore alla riforma Cartabia: difetto di giurisdizione «nei confronti della pubblica amministrazione o dei giudici speciali» rilevabile d’ufficio in ogni stato e grado | Domanda limitata al difetto nei confronti della pubblica amministrazione (rilevabile anche d’ufficio in ogni stato e grado, salvo giudicato); il regime del difetto verso giudice amministrativo e giudici speciali (d’ufficio solo in primo grado, poi solo su specifico motivo) è diventato un distrattore e la spiegazione distingue le due ipotesi | art. 37 c.p.c. come riscritto dal d.lgs. 149/2022 (stessa correzione di prc-l1-002 nel registro `proc-civile-l1.md`) |
+
+## Domande dubbie lasciate com’erano
+
+| id | dubbio |
+|---|---|
+| prc-l2-018 | Le fonti secondarie non concordano sui presupposti dei termini dell’art. 281-duodecies, quarto comma, dopo il correttivo («giustificato motivo» o esigenza sorta dalle difese della controparte): la spiegazione dice solo che il comma è stato ritoccato; la domanda non dipende dal punto |
+| prc-l2-006 | Alcuni tribunali (Trib. Bologna, 20.3.2024) fanno decorrere i termini dell’art. 171-ter dall’udienza indicata in citazione anche senza decreto; la chiave segue il testo dell’art. 171-bis |
+| prc-l2-048 | Il numero della sentenza delle Sezioni Unite sul foro esclusivo del consumatore (n. 14669/2003) è citato a memoria, come in prc-l1-073 |
+
+## Quote «esatta più lunga» e «esatta più corta»
+
+All’inizio la risposta esatta era l’unica opzione più lunga nel 90% delle
+domande (più corta nel 4%).

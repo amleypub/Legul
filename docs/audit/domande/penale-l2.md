@@ -14,6 +14,12 @@ in corso: esaminate le domande 001-020.
 | pen-l2-023 | La spiegazione limitava ricettazione e riciclaggio alle cose provenienti da delitto | Aggiunta l’estensione a talune contravvenzioni (e, per il riciclaggio, ai delitti colposi); nella risposta «provenienza illecita» | artt. 648 e 648-bis c.p.; d.lgs. 195/2021 |
 | pen-l2-024 | Il distrattore «reato presupposto contravvenzione punita con l’arresto» era difendibile: dopo il d.lgs. 195/2021 l’autoriciclaggio copre solo le contravvenzioni punite con l’arresto superiore nel massimo a un anno o nel minimo a sei mesi | Il distrattore indica ora proprio quelle contravvenzioni, che rientrano nel reato | art. 648-ter.1, comma 2, c.p. |
 | pen-l2-048 | La spiegazione citava l’«imprenditore dichiarato fallito», figura superata dal codice della crisi | «imprenditore in liquidazione giudiziale» | d.lgs. 14/2019, in vigore dal 15.7.2022 |
+| pen-l2-065 | La spiegazione travisava l’art. 55, comma 2: presentava la minorata difesa e la salvaguardia dell’incolumità come alternative, mentre la salvaguardia dell’incolumità è sempre richiesta e le alternative sono minorata difesa e grave turbamento | Riscritta sul testo della norma; la risposta esatta ora richiama la difesa dell’incolumità e le due condizioni alternative | art. 55, comma 2, c.p. (l. 36/2019) |
+| pen-l2-069 | La risposta esatta parlava di ordine «criminoso» non vincolante | «manifestamente criminoso», come nella spiegazione e nell’interpretazione consolidata | art. 51 c.p. |
+| pen-l2-110 | La risposta esatta diceva che l’amnistia fa cessare, dopo la condanna, l’esecuzione e «gli effetti penali»: l’art. 151 parla di esecuzione e pene accessorie | «l’esecuzione e le pene accessorie» | art. 151 c.p. |
+| pen-l2-112 | La spiegazione presentava come discrezionale il rigetto quando permangono conseguenze dannose eliminabili, che invece è causa di inammissibilità, e chiudeva con una frase senza senso | Distinte le cause di inammissibilità (recidiva reiterata, abitualità, professionalità, conseguenze eliminabili) dal rigetto discrezionale per la gravità del fatto | art. 162-bis, commi 3 e 4, c.p. |
+| pen-l2-113 | La risposta esatta subordinava l’effetto estintivo all’«accettazione» del querelato | La remissione estingue il reato salvo che il querelato la ricusi | art. 155 c.p. |
+| pen-l2-120 | La spiegazione taceva la soglia più alta per gli ergastolani «ostativi» non collaboranti | Aggiunta la soglia di trent’anni | d.l. 162/2022, conv. l. 199/2022 |
 
 ## Dubbie, lasciate com’erano
 
