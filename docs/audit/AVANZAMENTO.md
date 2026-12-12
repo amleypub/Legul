@@ -114,6 +114,16 @@ con `npx tsc --noEmit` e `npx jest` verdi.
   penale L2. Su tutta la banca la risposta esatta è ora la più lunga
   nell'82% delle domande (era il 92%).
 
+- **12 dicembre, ~10:30** — Amministrativo L1 completato (2 errori,
+  lunga 25%, corta 20%) e deontologia L1 (2 errori, 22 precisazioni,
+  lunga 24%, corta 26%). Scoperto il **d.lgs. 25 novembre 2026, n. 216**,
+  in vigore dal 26 novembre, che sostituisce la l. 247/2012: aggiornata
+  la schermata dell'esame. **Deontologia L2-L4 e deontologia-2025 in
+  attesa**: citano la l. 247/2012 e vanno riallineate sul testo del
+  decreto, che da qui non si legge (servono gazzettaufficiale.it o
+  normattiva.it nella rete dell'ambiente). Avviati procedura civile L2 e
+  procedura penale L2.
+
 ## Per chi riprende
 
 Parti dal punto 2. Leggi `docs/audit/domande/ISTRUZIONI.md`, poi un file
