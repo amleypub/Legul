@@ -5,7 +5,7 @@ diritto amministrativo, livello 1. Lavoro in corso, a blocchi di circa 20
 domande. Nessun `id`, `materia`, `difficolta` o `rispostaCorretta` è
 cambiato.
 
-Avanzamento: blocchi 1-6 (001-120) completati.
+Avanzamento: blocchi 1-7 (001-140) completati.
 
 ## Domande con errori di contenuto corretti
 
