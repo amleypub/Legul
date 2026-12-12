@@ -259,7 +259,7 @@ export const amministrativoL1: QuizQuestion[] = [
     difficolta: 1,
     domanda: 'Come si distinguono il rapporto organico e il rapporto di servizio?',
     opzioni: [
-      'Sono la stessa relazione giuridica osservata da prospettive diverse: entrambe imputano all’ente gli atti del dipendente e ne fondano i diritti',
+      'Sono la stessa relazione giuridica osservata da prospettive diverse, che imputa all’ente gli atti del dipendente e ne fonda i diritti',
       'Il rapporto organico è un rapporto contrattuale bilaterale, fonte di diritti e obblighi per il dipendente, mentre quello di servizio è un mero meccanismo di imputazione degli atti',
       'Il rapporto di servizio riguarda soltanto i titolari di organi elettivi, mentre quello organico riguarda i soli dipendenti di ruolo',
       'Il rapporto organico riguarda l’imputazione degli atti all’ente; il rapporto di servizio è il rapporto di lavoro o collaborazione tra persona fisica ed ente',
