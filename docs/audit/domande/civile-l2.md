@@ -5,7 +5,7 @@ diritto civile, livello 2. Lavoro in corso, a blocchi di circa venti
 domande. Nessun `id`, `materia`, `difficolta` o `rispostaCorretta` è
 cambiato.
 
-Avanzamento: blocchi 1-4 (civ-l2-001 – 082) completati.
+Avanzamento: blocchi 1-5 (civ-l2-001 – 102) completati.
 
 ## Domande con errori di contenuto corretti
 
@@ -21,6 +21,7 @@ Avanzamento: blocchi 1-4 (civ-l2-001 – 082) completati.
 | civ-l2-018 | La domanda chiedeva «le conseguenze patrimoniali» dell’addebito, ma l’addebito incide anche sui diritti successori (artt. 548 e 585 c.c.), che la risposta esatta non menziona | Domanda circoscritta al diritto al mantenimento e agli alimenti | art. 156 c.c. |
 | civ-l2-065 | La domanda chiedeva in assoluto il modo di acquisto della personalità giuridica, ma gli enti del Terzo settore possono acquistarla anche con l’iscrizione al RUNTS (come già corretto in civ-l1-007) | Aggiunto «di regola» nella domanda; spiegazione integrata con l’art. 7 d.P.R. 361/2000, l’efficacia costitutiva dell’iscrizione e l’art. 22 d.lgs. 117/2017 | art. 1 e 7 d.P.R. 361/2000; art. 22 d.lgs. 117/2017 |
 | civ-l2-066 | La risposta esatta riproduce l’art. 414, ma l’art. 416 consente di interdire anche il minore non emancipato nell’ultimo anno della minore età: la domanda generica («quali soggetti») non era del tutto univoca | Domanda riferita all’art. 414 c.c. | artt. 414 e 416 c.c. |
+| civ-l2-089 | La risposta esatta indicava fra le cause di revoca giudiziale su ricorso del singolo condomino la mancata apertura o utilizzazione del conto corrente condominiale, ma per questa irregolarità (e per quelle fiscali) l’art. 1129, comma 11, prevede che i condomini chiedano prima all’assemblea di revocare l’amministratore | Esempio della risposta ridotto all’omessa convocazione per il rendiconto (art. 1129, comma 12, n. 1); spiegazione integrata con il passaggio assembleare | art. 1129, commi 11 e 12, c.c. |
 | civ-l2-076 | La spiegazione diceva che la proroga del termine per l’inventario non può superare tre mesi, senza la riserva delle gravi circostanze | Aggiunto «salvo gravi circostanze» e il caso del chiamato non possessore, ora oggetto di un distrattore | artt. 485 e 487 c.c. |
 
 ## Domande dubbie lasciate com’erano
