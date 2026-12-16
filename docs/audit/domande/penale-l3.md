@@ -1,7 +1,24 @@
 # src/data/questions/penale-l3.ts — revisione
 
-163 domande di diritto penale, livello 3. Revisione del dicembre 2026, in
-corso: esaminate pen-l3-001…140.
+163 domande di diritto penale, livello 3. Revisione del dicembre 2026,
+completata: tutte le 163 domande esaminate.
+
+Le chiavi indicavano sempre l’opzione giusta, ma il testo di alcune
+risposte esatte era impreciso o superato. Abuso d’ufficio abrogato (pen-l3-031), nuovo art. 346-bis
+(pen-l3-030) e art. 314-bis (pen-l3-121) erano già impostati bene. Gli
+errori stavano in risposte esatte imprecise o superate (recidiva
+«obbligatoria», riciclaggio da «qualsiasi» contravvenzione, esclusione
+della tenuità estesa a ogni pubblico ufficiale), in spiegazioni sbagliate
+o ferme a prima delle riforme, in tre distrattori difendibili e in due
+casi toccati da novità: il danneggiamento depenalizzato (pen-l3-017) e
+le nuove regole sui coltelli del d.l. 23/2026 (pen-l3-077). La voce di
+priorità B del dossier (pen-l3-108, art. 13, comma 3-bis, d.lgs. 74/2000)
+è sistemata. Il file non contiene domande sulle altre novità segnalate
+(femminicidio, deepfake, decreto sicurezza 2025, prescrizione).
+
+Per le novità del 2026 non lette per esteso (WebFetch non raggiunge
+normattiva.it) si è riscritto solo ciò che le fonti secondarie concordi
+rendevano certo; il resto è fra i dubbi.
 
 ## Modificate nel contenuto
 
@@ -27,15 +44,33 @@ corso: esaminate pen-l3-001…140.
 | pen-l3-119 | La spiegazione indicava come pena accessoria l’interdizione «da uffici attinenti alla tutela di minori» | Interdizione perpetua da qualsiasi ufficio attinente alla tutela, alla curatela e all’amministrazione di sostegno | art. 583-quinquies, comma 2, c.p. |
 | pen-l3-121 | La domanda e la spiegazione riducevano l’art. 314-bis all’uso diverso «da quello previsto da specifiche disposizioni», omettendo il requisito delle disposizioni di legge o atti aventi forza di legge senza margini di discrezionalità e il vantaggio procurato «intenzionalmente»; due distrattori (abuso d’ufficio, «nessun reato») erano sbagliati in modo banale | Domanda e spiegazione sul testo della norma, con la fonte (d.l. 92/2024, conv. l. 112/2024); distrattori riscritti | art. 314-bis c.p. |
 | pen-l3-138 | La spiegazione citava «porzioni estese del suolo» (il testo dice «estese o significative del suolo o del sottosuolo») e non segnalava la riforma del 2026 | Testo corretto; segnalato il d.lgs. 81/2026 di attuazione della direttiva (UE) 2024/1203 | art. 452-bis c.p.; d.lgs. 21 aprile 2026, n. 81 (GU 18.5.2026) |
+| pen-l3-144 | La risposta esatta chiudeva con una frase senza senso e sbagliata («l’aggravamento è ulteriore trattandosi di esercente potestà o comunque di delitto commesso da minore determinato»): Tizio non è il genitore | Risposta: furto in abitazione ex art. 111 c.p., con pena aumentata; la spiegazione dà i diversi aumenti (delitti con arresto in flagranza, genitore determinatore) | art. 111 c.p. |
+| pen-l3-147 | La spiegazione rovesciava l’art. 120, comma 3: la formula «nonostante ogni contraria dichiarazione di volontà» riguarda il genitore che querela contro la volontà del minore, non il contrario | Spiegazione sul testo; il diritto del minore ultraquattordicenne è autonomo e concorrente, quindi il rifiuto del padre non gli impedisce di querelare | art. 120 c.p. |
+| pen-l3-159 | La spiegazione chiudeva con «le lesioni lievissime restano punibili a querela», ignorando l’estensione della querela | Dopo la riforma Cartabia le lesioni non aggravate sono di regola punibili a querela, non solo le lievissime | art. 582 c.p. (d.lgs. 150/2022) |
 
 ## Dubbie, lasciate com’erano
 
 | id | dubbio |
 |---|---|
+| pen-l3-033 | Il d.l. 23/2026, conv. l. 54/2026, ha reso più grave il furto con destrezza su mezzi di pagamento, documenti, dispositivi informatici e telefoni (nuovo periodo nell’art. 624-bis, secondo alcune fonti) e ne ha ripristinato in parte la procedibilità d’ufficio. La risposta resta esatta, perché le nuove ipotesi presuppongono la destrezza come definita dalle Sezioni Unite, ma il testo non si è potuto leggere: da verificare se la spiegazione debba citarle. |
+| pen-l3-072 | Come per pen-l2-117: la risposta («consenso o richiesta del condannato») e la spiegazione («consenso ovvero non opposizione») sul lavoro di pubblica utilità sostitutivo non sono state confrontate con il testo vigente dell’art. 56-bis l. 689/1981; sono coerenti con l’art. 545-bis c.p.p. |
+| pen-l3-118 | La spiegazione attribuisce al magistrato di sorveglianza i provvedimenti conseguenti alle violazioni delle prescrizioni; non si è verificato sul testo dell’art. 66 l. 689/1981 se la revoca spetti a lui per tutte le pene sostitutive. |
 | pen-l3-137 | Sul «money mule» la giurisprudenza non è univoca: quando il conto è messo a disposizione prima delle frodi, d’intesa con i truffatori, alcune pronunce ravvisano il concorso nella truffa. La chiave (riciclaggio) segue l’orientamento prevalente per chi è estraneo al reato presupposto; il distrattore sul concorso è formulato come «necessariamente». |
 | pen-l3-138 | Il d.lgs. 81/2026 ha modificato il titolo VI-bis del codice (pene e nuove fattispecie): non si è potuto leggere se abbia toccato anche il testo dell’art. 452-bis riportato nella spiegazione. La qualificazione del caso resta la stessa. |
-| pen-l3-033 | Il d.l. 23/2026, conv. l. 54/2026, ha reso più grave il furto con destrezza su mezzi di pagamento, documenti, dispositivi informatici e telefoni (nuovo periodo nell’art. 624-bis, secondo alcune fonti) e ne ha ripristinato in parte la procedibilità d’ufficio. La risposta resta esatta, perché le nuove ipotesi presuppongono la destrezza come definita dalle Sezioni Unite, ma il testo non si è potuto leggere: da verificare se la spiegazione debba citarle. |
 
 ## Lunghezza delle opzioni
 
-In corso.
+Prima della revisione la risposta esatta era l’unica opzione più lunga
+in 158 domande su 163 (97%). Distrattori riscritti in tutte le 163
+domande, perché siano lunghi e tecnici quanto la risposta esatta e
+sbagliati ciascuno per una ragione precisa (articolo vicino, istituto
+confinante, termine o soglia diversi, regola rovesciata, norma abrogata
+presentata come vigente). In molte domande la risposta esatta è stata
+asciugata senza perdere precisione. Le opzioni delle domande toccate
+sono ora su più righe, come in penale-l2.
+
+- Quota finale «esatta più lunga delle altre»: **23%** (37 su 163).
+- Quota finale «esatta più corta delle altre»: **23%** (37 su 163).
+- Posizioni A-D della risposta esatta: 25%, 25%, 26%, 23%, invariate.
+- `node scripts/verifica-domande.mjs --lunghezza src/data/questions/penale-l3.ts`
+  termina senza problemi.
