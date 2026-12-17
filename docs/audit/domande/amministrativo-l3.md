@@ -1,10 +1,27 @@
 # Registro di revisione — `src/data/questions/amministrativo-l3.ts`
 
-Revisione al 16 dicembre 2026 secondo `ISTRUZIONI.md`: 163 domande di
-diritto amministrativo, livello 3, controllate a blocchi di venti per
-chiave, spiegazione, attualità e chiarezza.
+Revisione al 16-17 dicembre 2026 secondo `ISTRUZIONI.md`: 163 domande di
+diritto amministrativo, livello 3, controllate tutte, a blocchi di circa
+venti, per chiave, spiegazione, attualità e chiarezza.
 
-Lavoro in corso: blocchi 001-060 completati.
+Ho riscritto le opzioni di tutte le 163 domande, quasi sempre i
+distrattori; in 155 ho anche riformulato o asciugato la risposta esatta,
+senza toglierle elementi giuridici. Ho toccato 59 spiegazioni e 9 domande
+(020, 024, 042, 062, 064, 081, 116, 123, 141). Nessun `rispostaCorretta`
+è cambiato: dove la chiave era sbagliata ho riscritto il testo
+dell’opzione nella stessa posizione. Nessun `id`, `materia` o `difficolta`
+è cambiato.
+
+Le domande amm-l3-015, 105 e 106 (annullamento d’ufficio entro sei mesi),
+già corrette in `correzioni-novita.md`, non sono state riaperte nel
+contenuto: ho riscritto soltanto i distrattori, usando come errori i
+termini superati (dodici e diciotto mesi). Per amm-l3-083 ho seguito il
+dossier delle novità (silenzio-assenso dopo il d.l. 19/2026).
+
+Fonti consultate con WebSearch, con misura. WebFetch non ha raggiunto
+lavoripubblici.it né bosettiegatti.eu, che la rete della sessione blocca:
+dove il testo vigente non era leggibile direttamente mi sono basato su più
+fonti concordi, e i punti incerti sono fra i dubbi.
 
 ## Domande con errori di contenuto corretti
 
@@ -12,9 +29,19 @@ Lavoro in corso: blocchi 001-060 completati.
 |---|---|---|---|
 | amm-l3-001 | La spiegazione attribuiva all’Adunanza plenaria n. 9 del 2014 la regola dell’esame del ricorso principale; quella sentenza la limitava ai vizi identici ed è stata superata dalla Corte di giustizia | Spiegazione riscritta: Fastweb (C-100/12), Puligienica (C-689/13), che supera la Plenaria 9/2014, e Lombardi (C-333/18); la vecchia tesi dei vizi identici è diventata un distrattore | CGUE, sentenze C-100/12 del 2013, C-689/13 del 2016, C-333/18 del 2019 |
 | amm-l3-020 | Il caso era incoerente: l’ordinanza-ingiunzione del prefetto «a seguito di verbale non opposto». Nel codice della strada il verbale non contestato e non pagato diventa titolo esecutivo (art. 203, comma 3); il prefetto ingiunge solo dopo aver respinto il ricorso amministrativo (art. 204) | Domanda riformulata sul rigetto del ricorso al prefetto; spiegazione sull’art. 205 del codice della strada, che rinvia all’art. 6 del d.lgs. 150/2011, distinto dall’art. 7 (opposizione al verbale) | artt. 203, 204 e 205 d.lgs. 285/1992; artt. 6 e 7 d.lgs. 150/2011 |
+| amm-l3-024 | Dopo il d.l. 69/2024 (Salva-casa) l’accertamento di conformità è sdoppiato: l’art. 36 (silenzio-rifiuto dopo sessanta giorni) vale solo per assenza di titolo o totale difformità, il nuovo art. 36-bis (parziali difformità) prevede il silenzio-assenso dopo quarantacinque giorni. La domanda, riferita a «un abuso edilizio» qualunque, non era più univoca | Domanda riferita a un intervento senza permesso di costruire; spiegazione con il termine di sessanta giorni e il confronto con l’art. 36-bis; il silenzio-assenso dell’art. 36-bis è ora un distrattore | artt. 36, comma 3, e 36-bis, comma 6, d.P.R. 380/2001 come modificati dal d.l. 69/2024, conv. l. 105/2024 (ingenio-web.it, ediltecnico.it, studiotecnicopagliai.it) |
 | amm-l3-041 | La risposta esatta e la spiegazione subordinavano l’accertamento dell’illegittimità a fini risarcitori alla proposizione della domanda di risarcimento: l’Adunanza plenaria n. 8 del 2022 ha stabilito il contrario | Risposta esatta riscritta: il giudice accerta l’illegittimità ex art. 34, comma 3, c.p.a.; basta la dichiarazione dell’interesse risarcitorio nelle forme dell’art. 73. La vecchia tesi è diventata un distrattore | Cons. Stato, Ad. plen., 13 luglio 2022, n. 8 (altalex.com, giustiziainsieme.it, sentenzeappalti.it) |
 | amm-l3-042 | Domanda non univoca: chiedeva quando impugnare una clausola che impone «oneri partecipativi asseritamente sproporzionati», cioè proprio una delle clausole che l’Adunanza plenaria n. 4 del 2018 ritiene immediatamente impugnabili | Domanda riscritta su una clausola sui criteri di attribuzione dei punteggi, che non impedisce la partecipazione; spiegazione con l’elenco delle clausole immediatamente lesive | Cons. Stato, Ad. plen., n. 1/2003 e n. 4/2018 |
-| amm-l3-024 | Dopo il d.l. 69/2024 (Salva-casa) l’accertamento di conformità è sdoppiato: l’art. 36 (silenzio-rifiuto dopo sessanta giorni) vale solo per assenza di titolo o totale difformità, il nuovo art. 36-bis (parziali difformità) prevede il silenzio-assenso dopo quarantacinque giorni. La domanda, riferita a «un abuso edilizio» qualunque, non era più univoca | Domanda riferita a un intervento senza permesso di costruire; spiegazione con il termine di sessanta giorni e il confronto con l’art. 36-bis; il silenzio-assenso dell’art. 36-bis è ora un distrattore | artt. 36, comma 3, e 36-bis, comma 6, d.P.R. 380/2001 come modificati dal d.l. 69/2024, conv. l. 105/2024 (ingenio-web.it, ediltecnico.it, studiotecnicopagliai.it) |
+| amm-l3-062 | La domanda chiedeva che cosa provare per il «danno da ritardo mero», a prescindere dalla spettanza, e la spiegazione attribuiva all’Adunanza plenaria n. 7 del 2021 la sua risarcibilità previa prova del pregiudizio. La Plenaria qualifica la responsabilità come aquiliana e richiede la lesione di un bene della vita: il distrattore «la spettanza del provvedimento finale» era difendibile | Domanda riscritta su che cosa va provato secondo la Plenaria 7/2021 (bene della vita spettante, nesso causale, colpa, danno-conseguenza); distrattori sul danno in re ipsa, sulla responsabilità contrattuale e sul potere sostitutivo; il mero ritardo resta coperto dall’indennizzo del comma 1-bis | Cons. Stato, Ad. plen., 23 aprile 2021, n. 7 (altalex.com, diritto.it, Il Sole 24 Ore NT+) |
+| amm-l3-064 | Dava come «orientamento consolidato» la giurisdizione ordinaria sul danno da affidamento nel provvedimento favorevole poi annullato: è la tesi delle Sezioni Unite, contraddetta dall’Adunanza plenaria n. 20 del 2021, che attribuisce la stessa domanda al giudice amministrativo | Domanda riferita espressamente alle Sezioni Unite (ord. n. 8236 del 2020); la spiegazione dà conto del contrasto con la Plenaria | Cass., SU, ord. n. 8236/2020; Cons. Stato, Ad. plen., n. 20/2021 (giustiziainsieme.it, romatrepress.uniroma3.it) |
+| amm-l3-081 | Chiedeva se c’è obbligo di provvedere su un’istanza «manifestamente inammissibile o palesemente infondata» e dava come esatta una risposta sulle istanze «abnormi o pretestuose», senza la regola espressa dell’art. 2, comma 1: per le istanze manifestamente irricevibili, inammissibili, improcedibili o infondate l’amministrazione conclude comunque con un provvedimento espresso in forma semplificata | Domanda e risposta riscritte sul secondo periodo dell’art. 2, comma 1; la spiegazione ricorda l’eccezione giurisprudenziale delle istanze abnormi o pretestuose e i poteri del giudice del silenzio | art. 2, comma 1, l. 241/1990 (l. 190/2012) |
+| amm-l3-088 | La spiegazione subordinava l’intervento tardivo sulla SCIA al «pericolo di danno grave»: era il testo dell’art. 19, comma 4, anteriore alla l. 124/2015 | Spiegazione sul testo vigente (solo le condizioni dell’art. 21-nonies, oggi con il limite di sei mesi); il vecchio presupposto è diventato un distrattore | art. 19, comma 4, l. 241/1990 come modificato dalla l. 124/2015; l. 182/2025 |
+| amm-l3-095 | La risposta esatta applicava a ogni accesso difensivo la soglia della «stretta indispensabilità», che l’art. 24, comma 7, riserva ai dati sensibili e giudiziari | Risposta e spiegazione graduate come la legge: necessità per i dati comuni, stretta indispensabilità per i dati sensibili e giudiziari, rango pari per salute e vita sessuale; divieto di richieste esplorative | art. 24, comma 7, l. 241/1990; art. 60 d.lgs. 196/2003; Cons. Stato, Ad. plen., n. 4/2021 |
+| amm-l3-116 | Domanda non univoca: chiedeva se l’«omesso pagamento» del contributo ANAC si sana con il soccorso istruttorio e dava come esatta una risposta sulla sola «mancata dimostrazione» del versamento; sul versamento non effettuato la giurisprudenza non è uniforme | Domanda riferita a un versamento tempestivo di cui manca la prova; la spiegazione segnala il contrasto sul versamento omesso e ricorda che il soccorso istruttorio è gratuito dal 2017 (la vecchia sanzione è un distrattore) | art. 101 d.lgs. 36/2023; d.lgs. 56/2017 |
+| amm-l3-123 | La risposta esatta dava come vigenti i divieti dell’art. 89, comma 7, del codice del 2016 (stessa ausiliaria per più concorrenti; ausiliaria e ausiliata nella stessa gara). Il d.lgs. 36/2023 non li riproduce: l’art. 104, comma 12, vieta la partecipazione congiunta solo nell’avvalimento premiale, e dopo il correttivo il divieto cede se si prova l’assenza di collegamenti | Domanda riscritta sulla partecipazione dell’ausiliaria che presta requisiti di partecipazione; la vecchia regola generale è diventata un distrattore | art. 104, comma 12, d.lgs. 36/2023 come modificato dall’art. 34 d.lgs. 209/2024; art. 89, comma 7, d.lgs. 50/2016 (ANCE, Regione Siciliana, Legacoop, codiceappalti.it) |
+| amm-l3-141 | La risposta esatta qualificava come interesse legittimo la posizione del vincitore dopo l’approvazione della graduatoria: per le Sezioni Unite è un diritto soggettivo all’assunzione, tutelato dal giudice ordinario | Domanda e risposta riscritte (diritto soggettivo, giudice del lavoro); la tesi dell’interesse legittimo e la riserva dell’art. 63, comma 4, sono ora distrattori; la spiegazione distingue gli atti della procedura e gli atti organizzativi, che restano al giudice amministrativo | art. 63, commi 1 e 4, d.lgs. 165/2001; Cass., SU, giurisprudenza costante (brocardi.it, diritto.it, astrid-online.it) |
+| amm-l3-143 | La risposta esatta subordinava l’illegittimità alla violazione «concretamente idonea» a compromettere la segretezza, mentre la spiegazione diceva il contrario; per l’Adunanza plenaria n. 26 del 2013 la violazione dell’anonimato da parte della commissione è di pericolo astratto | Risposta allineata (vizio anche senza prova del riconoscimento); la tesi della prova del riconoscimento è un distrattore; spiegazione con la Plenaria e la distinzione dei segni di riconoscimento | Cons. Stato, Ad. plen., n. 26/2013 |
+| amm-l3-158 | La risposta esatta e la spiegazione parlavano di «appalti ad alta intensità di manodopera»: l’art. 108, comma 2, lett. a), riguarda i servizi (stesso errore corretto in amm-l2-099) | «servizi ad alta intensità di manodopera» e servizi tecnici e intellettuali da 140.000 euro, come nel testo; spiegazione allineata ad amm-l2-099 | art. 108, comma 2, d.lgs. 36/2023 |
 
 ## Precisazioni minori (chiave giusta, testo migliorabile)
 
@@ -32,14 +59,67 @@ Lavoro in corso: blocchi 001-060 completati.
 | amm-l3-048 | — | Aggiunto in spiegazione che il rito superaccelerato sulle ammissioni (art. 120, comma 2-bis, c.p.a.) è abrogato, perché ora è un distrattore | d.l. 32/2019 |
 | amm-l3-057 | La spiegazione parlava genericamente di «termini abbreviati» | Spiegazione sull’art. 120, commi 5 e 7, c.p.a. (trenta giorni, motivi aggiunti obbligatori per i nuovi atti della gara) e sull’art. 119, comma 2, che esclude il dimezzamento | artt. 119, comma 2, e 120, commi 5 e 7, c.p.a. |
 | amm-l3-059 | — | Aggiunta l’Adunanza plenaria n. 2 del 2017, che esclude l’utile forfettario del dieci per cento (ora distrattore) | Cons. Stato, Ad. plen., n. 2/2017 |
+| amm-l3-061 | La spiegazione presentava la sentenza Stadt Graz come fonte di una «presunzione di colpa» | Distinta la regola generale (illegittimità come indice presuntivo della colpa, salvo errore scusabile) dagli appalti, dove la Corte di giustizia esclude del tutto il requisito della colpa | CGUE, C-314/09 del 2010 (Stadt Graz) |
+| amm-l3-063 | La spiegazione diceva che l’indennizzo da ritardo «si aggiunge» al risarcimento | Le somme corrisposte come indennizzo sono detratte dal risarcimento; indicati ambito ed esclusioni (silenzio qualificato, concorsi) | art. 2-bis, comma 1-bis, l. 241/1990 (d.l. 69/2013) |
+| amm-l3-076 | La spiegazione rinviava alla «disciplina in materia» | Citati l’art. 54 d.P.R. 327/2001 e l’art. 29 d.lgs. 150/2011 (corte d’appello in unico grado); la risposta esatta lo dice espressamente | art. 54 d.P.R. 327/2001; art. 29 d.lgs. 150/2011 |
+| amm-l3-080 | La spiegazione attribuiva all’art. 117, comma 2, c.p.a. la camera di consiglio e il dimezzamento dei termini | Camera di consiglio e dimezzamento sono nell’art. 87, commi 2, lett. b), e 3, che esclude dal dimezzamento la notifica del ricorso (ora distrattore) | artt. 87 e 117 c.p.a. |
+| amm-l3-082 | La spiegazione presentava come obbligatoria la trattazione separata della domanda risarcitoria | Riformulata sul testo: il giudice «può» definire con il rito camerale l’azione sul silenzio e trattare con il rito ordinario la domanda risarcitoria | art. 117, comma 6, c.p.a. |
+| amm-l3-083 | La spiegazione attribuiva la tesi anche all’Adunanza plenaria, senza indicare la pronuncia, e non teneva conto della novella | Tolto il riferimento alla Plenaria; aggiunti il nuovo comma 1 dell’art. 20 (il silenzio non si forma solo se la domanda non è pervenuta all’amministrazione competente o è priva degli elementi essenziali) e l’attestazione automatica, come indicato nel dossier delle novità | art. 20, commi 1 e 2-bis, l. 241/1990 come modificato dal d.l. 19/2026, conv. l. 50/2026 (stesse fonti di amm-l2-078) |
+| amm-l3-084 | Risposta e spiegazione richiamavano solo il reclamo al giudice dell’ottemperanza (art. 114, comma 6) per un commissario nominato nel giudizio sul silenzio | Fondate sull’art. 117, comma 4: le questioni sugli atti del commissario sono conosciute dallo stesso giudice del silenzio | art. 117, comma 4, c.p.a. |
+| amm-l3-085 | La spiegazione citava solo l’art. 43 c.p.a. | Citato l’art. 117, comma 5: il provvedimento sopravvenuto si impugna anche con motivi aggiunti, con il rito proprio, e l’intero giudizio prosegue con quel rito | art. 117, comma 5, c.p.a. |
+| amm-l3-090 | La spiegazione non indicava gli articoli | Citati gli artt. 10, 22 e 23 d.P.R. 380/2001 | d.P.R. 380/2001 |
+| amm-l3-100 | La risposta esatta parlava di accesso «necessario» alla difesa; per i segreti tecnici e commerciali il codice richiede che sia «indispensabile» | «indispensabile» nella risposta; spiegazione con l’art. 35, commi 4 e 5, e l’art. 36 | artt. 35 e 36 d.lgs. 36/2023 |
+| amm-l3-104 | La risposta esatta fondava la revoca solo su motivi sopravvenuti | Aggiunta la nuova valutazione dell’interesse pubblico, terzo presupposto dell’art. 21-quinquies | art. 21-quinquies, comma 1, l. 241/1990 |
+| amm-l3-107 | La spiegazione attribuiva al comma 1 la regola dei rapporti negoziali, che è nel comma 1-bis | Commi distinti come in amm-l3-027; aggiunta la giurisdizione esclusiva | art. 21-quinquies, commi 1 e 1-bis, l. 241/1990; art. 133, comma 1, lett. a), n. 4, c.p.a. |
+| amm-l3-108 | — | Aggiunta l’Adunanza plenaria n. 8 del 2017 sull’onere di motivazione attenuato per i titoli edilizi ottenuti con false rappresentazioni | Cons. Stato, Ad. plen., n. 8/2017 |
+| amm-l3-110 | La spiegazione riconduceva gli effetti dell’annullamento d’ufficio sul contratto agli artt. 121 e 122 c.p.a., che riguardano l’annullamento giurisdizionale | Spiegazione corretta: autotutela ammessa anche dopo la stipula (Ad. plen. 14/2014), perdita di efficacia del contratto secondo la giurisprudenza; distinti l’inefficacia giudiziale e il recesso | Cons. Stato, Ad. plen., n. 14/2014; artt. 121-122 c.p.a.; art. 123 d.lgs. 36/2023 |
+| amm-l3-111 | La spiegazione citava l’art. 133, comma 1, lett. a), senza il numero | Citato il n. 4 | art. 133, comma 1, lett. a), n. 4, c.p.a. |
+| amm-l3-112 | La spiegazione parlava di un termine «non inferiore a quello fissato dalla norma» | Termine da cinque a dieci giorni; distinte le lett. a) (documenti mancanti preesistenti, di data certa) e b) (irregolarità della domanda e del DGUE) | art. 101, commi 1 e 2, d.lgs. 36/2023 |
+| amm-l3-114 | — | Aggiunta la rettifica dell’errore materiale su iniziativa dell’operatore, fino all’apertura delle offerte | art. 101, comma 4, d.lgs. 36/2023 |
+| amm-l3-115 | La spiegazione citava l’art. 101 in generale | Citato il comma 3 (chiarimenti sull’offerta, termine da cinque a dieci giorni, divieto di modificarla) | art. 101, comma 3, d.lgs. 36/2023 |
+| amm-l3-122 | La spiegazione non diceva dove il codice prevede l’avvalimento premiale né i suoi limiti | Citati l’art. 104, comma 4 (dichiarazione del tipo di avvalimento) e il comma 12 (divieto di partecipazione congiunta, salvo prova dell’assenza di collegamenti) | art. 104, commi 4 e 12, d.lgs. 36/2023 |
+| amm-l3-126 | Risposta e spiegazione dicevano che la stazione appaltante «impone» la sostituzione, formula dell’art. 89, comma 3, del codice del 2016 | Riformulate sull’art. 104, comma 6: la stazione appaltante consente all’operatore di sostituire l’ausiliaria | art. 104, comma 6, d.lgs. 36/2023 (codiceappalti.it, TAR Campania 2025) |
+| amm-l3-130 | La risposta esatta richiedeva una situazione «imprevista»: la giurisprudenza non esclude l’urgenza per la sola risalenza del pericolo | Risposta incentrata su pericolo attuale e insufficienza degli strumenti ordinari; spiegazione allineata | giurisprudenza amministrativa sull’art. 54 TUEL |
+| amm-l3-137 | La spiegazione non citava la norma | Citato l’art. 12 d.P.R. 487/1994 (criteri fissati alla prima riunione) | art. 12 d.P.R. 487/1994 |
+| amm-l3-138 | La spiegazione parlava genericamente della Corte costituzionale e la risposta di «legge di gara» | Citate le sentenze n. 20/2009 e n. 175/2011; «la legge o il bando» | Corte cost. n. 20/2009 e n. 175/2011 |
+| amm-l3-147 | La spiegazione non teneva conto del Salva-casa | Aggiunti l’esclusione della «sanatoria giurisprudenziale» (ora distrattore) e la conformità asimmetrica dell’art. 36-bis per le parziali difformità | artt. 36 e 36-bis d.P.R. 380/2001 (d.l. 69/2024) |
+| amm-l3-148 | — | Aggiunto in spiegazione il silenzio-assenso dell’art. 36-bis, ora distrattore, per distinguerlo dal silenzio-rigetto dell’art. 36 | artt. 36, comma 3, e 36-bis d.P.R. 380/2001 |
+| amm-l3-149 | La spiegazione non indicava il termine per demolire | Aggiunti i novanta giorni e il limite dell’acquisizione gratuita per il proprietario estraneo all’abuso | art. 31, commi 2 e 3, d.P.R. 380/2001; Corte cost. n. 345/1991 |
+| amm-l3-150 | — | Aggiunte l’Adunanza plenaria n. 9 del 2017 e la sentenza costituzionale sull’acquisizione | Cons. Stato, Ad. plen., n. 9/2017; Corte cost. n. 345/1991 |
+| amm-l3-154 | La spiegazione citava l’art. 1 senza comma | Citati l’art. 1, comma 4 (criterio prioritario per la discrezionalità e per la regola del caso concreto) e l’art. 4 (interpretazione) | artt. 1 e 4 d.lgs. 36/2023 |
+| amm-l3-156 | — | Aggiunti l’art. 2, comma 3 (colpa grave; non lo è seguire indirizzi giurisprudenziali prevalenti o pareri) e la definizione generale della l. 1/2026 | art. 2, comma 3, d.lgs. 36/2023; l. 7 gennaio 2026, n. 1 |
+| amm-l3-157 | La spiegazione parlava di «soglie ivi indicate» | Indicati 150.000 euro per i lavori e 140.000 per servizi e forniture, il requisito delle esperienze pregresse e le procedure negoziate sopra soglia (ora distrattore) | art. 50, comma 1, d.lgs. 36/2023 |
+| amm-l3-160 | La spiegazione non citava la norma sullo scorporo | Citato l’art. 41, comma 14 | art. 41, comma 14, d.lgs. 36/2023 |
+| amm-l3-161 | La spiegazione presentava il termine di trenta giorni come effetto dei «termini dimezzati» | Riscritta come in amm-l2-101: termine speciale dell’art. 120 c.p.a., con le decorrenze, e art. 119, comma 2, che esclude il dimezzamento (ora distrattore) | artt. 119, comma 2, e 120 c.p.a. |
+| amm-l3-162 | — | Aggiunto che il correttivo ha ridefinito presupposti e indici della revisione; le percentuali non sono nelle opzioni | art. 60 d.lgs. 36/2023; d.lgs. 209/2024 |
 
-## Domande dubbie lasciate com’erano
+## Domande dubbie (lasciate com’erano o corrette con un dubbio residuo)
 
 | id | dubbio |
 |---|---|
-| amm-l3-028 | Avvalimento «di garanzia» nel nuovo codice: l’art. 104, comma 1, d.lgs. 36/2023 vuole l’indicazione specifica delle risorse per ogni contratto di avvalimento. Una parte della giurisprudenza (TAR Lazio 2024) non richiede l’elenco analitico per il fatturato globale, il Consiglio di Stato insiste sulla specificità per l’avvalimento operativo. La risposta esatta (solidità economico-finanziaria e responsabilità solidale) regge; la frase della spiegazione sull’elenco non necessario va ricontrollata se la giurisprudenza si assesta. |
+| amm-l3-028, 120 | Avvalimento «di garanzia» nel nuovo codice: l’art. 104, comma 1, d.lgs. 36/2023 vuole l’indicazione specifica delle risorse per ogni contratto di avvalimento. Una parte della giurisprudenza (TAR Lazio 2024) non richiede l’elenco analitico per il fatturato globale, il Consiglio di Stato insiste sulla specificità per l’avvalimento operativo. La risposta esatta (solidità economico-finanziaria e responsabilità solidale) regge; la frase della spiegazione sull’elenco non necessario va ricontrollata se la giurisprudenza si assesta. Per lo stesso motivo amm-l3-120 (e amm-l3-010) seguono la lettura testuale dell’art. 104, comma 1 («a pena di nullità» riferito anche all’indicazione delle risorse), che un TAR Lazio del 2025 contesta. |
+| amm-l3-064 | Il contrasto fra Sezioni Unite (giudice ordinario) e Adunanza plenaria n. 20 del 2021 (giudice amministrativo) sulla giurisdizione per il danno da affidamento non risulta composto; la domanda ora è riferita espressamente alle Sezioni Unite, ma se interviene una pronuncia di composizione va aggiornata. |
+| amm-l3-123 | Il testo del comma 12 dell’art. 104 dopo il correttivo è stato letto in fonti secondarie (ANCE, feappalti.it), non in Gazzetta. La domanda evita di affermare se il nuovo codice consenta alla stessa ausiliaria di prestare requisiti a più concorrenti: le fonti parlano solo della caduta del divieto di partecipazione congiunta. |
+| amm-l3-162 | Revisione dei prezzi dopo il correttivo: il dossier indica come da verificare la regola «oltre il 3%, riconosciuto al 90%» per i lavori. Le opzioni restano generiche (clausola obbligatoria al superamento di soglie); le percentuali andrebbero inserite solo dopo una lettura del testo coordinato dell’art. 60. |
 
 ## Lunghezza delle opzioni
 
 Prima della revisione la risposta esatta era l’unica opzione più lunga nel
-99% delle domande e la più corta nello 0%.
+99% delle domande (162 su 163) e la più corta nello 0%.
+
+Ho riscritto i distrattori nello stesso registro tecnico della risposta
+esatta, ciascuno sbagliato per una ragione precisa:
+
+- **un termine diverso o superato**: dodici e diciotto mesi per l’annullamento d’ufficio; sessanta giorni contro i trenta del rito appalti; quindici giorni per un dimezzamento che l’art. 119, comma 2, esclude; quarantacinque giorni dell’art. 36-bis contro i sessanta dell’art. 36 d.P.R. 380/2001;
+- **la regola superata o rovesciata**: vizi identici della Plenaria 9/2014; rito superaccelerato sulle ammissioni; utile forfettario del dieci per cento; pericolo di danno grave nel vecchio art. 19, comma 4; divieti dell’art. 89, comma 7, del codice del 2016; sanzione del soccorso istruttorio oneroso; revoca ex tunc e annullamento ex nunc;
+- **l’istituto confinante**: recesso, risoluzione e annullamento d’ufficio accanto alla revoca; revocazione e appello accanto all’opposizione di terzo; corte d’appello per l’indennità di esproprio accanto alla giurisdizione esclusiva; ufficiale del Governo (art. 54) accanto al rappresentante della comunità (art. 50); interesse legittimo e diritto soggettivo nel pubblico impiego.
+
+Dove serviva ho asciugato la risposta esatta, e in qualche domanda l’ho
+resa di proposito la più breve, per non creare l’indizio rovesciato.
+
+Dopo la revisione (`node scripts/verifica-domande.mjs --lunghezza
+src/data/questions/amministrativo-l3.ts`, esito senza problemi):
+
+- risposta esatta più lunga delle altre: **19%**;
+- risposta esatta più corta delle altre: **17%**;
+- risposte esatte per posizione A-D: 25%, 25%, 25% e 25%.
