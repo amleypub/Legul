@@ -65,3 +65,42 @@ gli artt. 18 e 19).
 `node scripts/verifica-domande.mjs --lunghezza src/data/questions/previdenza-l1.ts`:
 posizioni A-D 25% 25% 25% 25%; risposta esatta più lunga delle altre **6%**
 (1 su 16, prima 69%); più corta **19%** (3 su 16, prima 0%).
+
+## previdenza-l2
+
+### Errori di contenuto corretti
+
+| id | problema | correzione | fonte |
+|---|---|---|---|
+| prev-l2-010 | La chiave riferiva il reddito al «secondo anno anteriore alla domanda»; il testo vigente dell’art. 70, comma 2, d.lgs. 151/2001 dice «a quello dell’evento». La spiegazione parlava di «cinque mesi di astensione», ma per la libera professionista l’indennità non presuppone l’astensione. | Chiave: «secondo anno anteriore all’evento». La vecchia formula («domanda») resta in un distrattore, sbagliato anche per la percentuale. Spiegazione riscritta, con l’importo minimo del comma 3. | art. 70 d.lgs. 151/2001 (brocardi, miolegale); scheda Inarcassa sull’indennità di maternità; l. 289/2003 |
+| prev-l2-005 | La chiave affidava la «valutazione disciplinare» al Consiglio dell’Ordine. Dalla l. 247/2012 il potere disciplinare spetta ai consigli distrettuali di disciplina; l’ordine riceve la notizia e la trasmette. | Chiave: sanzioni del Regolamento unico e possibile procedimento davanti al consiglio distrettuale di disciplina. Spiegazione corretta. | art. 50 l. 247/2012; art. 16 cdf |
+
+### Precisazioni minori (chiave giusta)
+
+| id | intervento | fonte |
+|---|---|---|
+| prev-l2-003 | Il dubbio del dossier è risolto: per chi si iscrive prima dei 35 anni sono dimezzati per sei anni sia il minimo soggettivo sia il minimo integrativo, e l’anno vale per intero. Chiave asciugata, senza togliere nulla. | comunicati di Cassa Forense e degli ordini (Bari, Nola, Ragusa), ottobre 2024; studiocataldi, ildiritto |
+| prev-l2-004 | Aggiunto che il saldo dell’autoliquidazione scade il 31 dicembre (la prima rata il 30 settembre, con il modello 5). | diritto.it, Altalex, edotto (scadenze 2026) |
+| prev-l2-006 | Tolta l’affermazione, non verificata, che la legittimità del minimo integrativo sia stata «confermata dalla giurisprudenza amministrativa». Aggiunto che il Regolamento unico ha ridotto il minimo integrativo senza sopprimerlo. | comunicati di Cassa Forense, ottobre 2024 |
+| prev-l2-011 | Chiave sul testo dell’art. 16, comma 3, cdf: «regolarmente e tempestivamente» (prima: «con regolarità e puntualità»). | art. 16 cdf |
+| prev-l2-012 | Precisato «nel testo vigente» e citati gli artt. 21 e 22 cdf per aumento e diminuzione della sanzione. | codice annotato del CNF (versione in vigore dal 2 luglio 2024), secondo l’estratto di ricerca |
+| prev-l2-009, 013, 014 | Spiegazioni completate con la ragione per cui i distrattori nuovi sono sbagliati (durata del tirocinio, cancellazione dall’albo, minimi ridotti e non soppressi). | — |
+
+### Da riallineare al d.lgs. 216/2026
+
+prev-l2-005 (art. 50 l. 247/2012) e prev-l2-016 (art. 21, comma 8).
+
+### Dubbi
+
+| id | dubbio |
+|---|---|
+| prev-l2-015 | **Da verificare sul testo del Regolamento unico.** Una rassegna stampa del 2024 (fiscoetasse.com, sulla proposta di riforma) riferisce che per i nuovi iscritti al montante contributivo si aggiunge «un punto percentuale» di quanto versato come contributo integrativo. Se la regola è nel testo approvato, la chiave («non alimenta il montante») è sbagliata e la domanda va riscritta. Non ho trovato conferme e non l’ho toccata. Lo stesso dubbio vale per prev-l4-008 e per la frase analoga di prev-l4-015. |
+| prev-l2-012 | Le sanzioni dell’art. 16 cdf sono cambiate fra le versioni del codice annotato (in una l’avvertimento per il comma 1). Secondo l’estratto del codice annotato del CNF in vigore dal 2 luglio 2024 la sanzione è la censura, ma non ho letto il testo; da controllare comma per comma. |
+| prev-l2-013 | Non ho verificato la regola per cui con quarant’anni di contribuzione la pensione è piena già a 65 anni. |
+| prev-l2-001 | Una fonte giornalistica colloca il 18% dal 2028; il dossier e le altre fonti dicono 2027. Lasciato 2027. |
+
+### Quote finali
+
+`node scripts/verifica-domande.mjs --lunghezza src/data/questions/previdenza-l2.ts`:
+posizioni A-D 25% 25% 25% 25%; risposta esatta più lunga delle altre **13%**
+(2 su 16, prima 69%); più corta **6%** (1 su 16, prima 13%).
