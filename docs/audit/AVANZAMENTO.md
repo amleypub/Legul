@@ -128,11 +128,23 @@ con `npx tsc --noEmit` e `npx jest` verdi.
   precisazioni), penale L2 (17 domande corrette) e procedura civile L2
   (20 domande corrette). Avviati amministrativo L2, procedura penale L2,
   civile L3, penale L3.
-- **~12:30-14:50 e ~16:30-19:50** — Limite di utilizzo, due volte.
-- **19:52** — Ripresi i quattro revisori. File rivisti e nei limiti
-  (lunga ≤35%, corta ≤30%): civile, penale, procedura civile, procedura
-  penale e amministrativo L1 e L2, deontologia L1 (1.638 domande). Su
-  tutta la banca la risposta esatta più lunga è scesa al 69%.
+- **12-16 dicembre** — Limiti di utilizzo, compreso quello settimanale
+  (azzerato il 16 alle 02:00).
+- **16 dicembre, ~19:50** — Procedura penale L2 completata (17 domande
+  corrette). File rivisti e nei limiti (lunga ≤35%, corta ≤30%): civile,
+  penale, procedura civile, procedura penale e amministrativo L1 e L2,
+  deontologia L1. Su tutta la banca la risposta esatta più lunga è scesa
+  al 69%.
+- **16-17 dicembre** — Completati civile L3 (8 errori, 40
+  precisazioni), penale L3 (23), procedura penale L3 (25), amministrativo
+  L3 (15 errori, 45 precisazioni), procedura civile L3 (36), civile L4
+  (17), procedura civile L4 (37) e penale L4 (27). Avviati
+  amministrativo L4, procedura penale L4, deontologia L2 e previdenza
+  forense (L1-L4) con le modifiche deontologiche 2025. Poi di nuovo il
+  limite.
+- **18 dicembre, 22:25** — Ripresi i quattro revisori. File rivisti e
+  nei limiti: 19, con 2.959 domande. Su tutta la banca (5.068 domande)
+  la risposta esatta più lunga è scesa al 51%.
 
 ## Per chi riprende
 
