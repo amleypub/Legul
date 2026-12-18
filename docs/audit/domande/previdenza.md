@@ -94,7 +94,7 @@ prev-l2-005 (art. 50 l. 247/2012) e prev-l2-016 (art. 21, comma 8).
 
 | id | dubbio |
 |---|---|
-| prev-l2-015 | **Da verificare sul testo del Regolamento unico.** Una rassegna stampa del 2024 (fiscoetasse.com, sulla proposta di riforma) riferisce che per i nuovi iscritti al montante contributivo si aggiunge «un punto percentuale» di quanto versato come contributo integrativo. Se la regola è nel testo approvato, la chiave («non alimenta il montante») è sbagliata e la domanda va riscritta. Non ho trovato conferme e non l’ho toccata. Lo stesso dubbio vale per prev-l4-008 e per la frase analoga di prev-l4-015. |
+| prev-l2-015 | **Da verificare sul testo del Regolamento unico; fonti discordi.** Le rassegne sulla bozza di riforma del 2023-2024 (fiscoetasse.com, NT+ Diritto «Previdenza forense, dal 2024 si cambia») riferiscono che per i nuovi iscritti al montante si aggiunge «un punto percentuale» di quanto versato come contributo integrativo. Una guida del 2026 sui contributi (thefuturelawstudio.com) afferma invece che l’integrativo non alimenta il montante. Le pagine di Cassa Forense trovate (vademecum gennaio 2025, pagina sul Regolamento unico) non chiariscono la quota; un articolo della rivista La Previdenza Forense ricorda che la legge consente agli enti in regime contributivo di destinare parte dell’integrativo ai montanti, con l’approvazione dei Ministeri. Il testo del Regolamento (cassaforense.it, PDF) non si raggiunge da questa sessione. Ho fatto la verifica chiesta dal coordinatore il 18 dicembre con altre quattro ricerche: le fonti non sono chiare, quindi ho lasciato la domanda com’era. Se il testo approvato prevede l’accredito, la chiave («non alimenta il montante») è sbagliata e la domanda va riscritta. Lo stesso vale per prev-l4-008 e per la frase analoga di prev-l4-015. |
 | prev-l2-012 | Le sanzioni dell’art. 16 cdf sono cambiate fra le versioni del codice annotato (in una l’avvertimento per il comma 1). Secondo l’estratto del codice annotato del CNF in vigore dal 2 luglio 2024 la sanzione è la censura, ma non ho letto il testo; da controllare comma per comma. |
 | prev-l2-013 | Non ho verificato la regola per cui con quarant’anni di contribuzione la pensione è piena già a 65 anni. |
 | prev-l2-001 | Una fonte giornalistica colloca il 18% dal 2028; il dossier e le altre fonti dicono 2027. Lasciato 2027. |
@@ -104,3 +104,36 @@ prev-l2-005 (art. 50 l. 247/2012) e prev-l2-016 (art. 21, comma 8).
 `node scripts/verifica-domande.mjs --lunghezza src/data/questions/previdenza-l2.ts`:
 posizioni A-D 25% 25% 25% 25%; risposta esatta più lunga delle altre **13%**
 (2 su 16, prima 69%); più corta **6%** (1 su 16, prima 13%).
+
+## previdenza-l3
+
+### Errori di contenuto corretti
+
+Nessuno: le chiavi reggono. Le correzioni sono precisazioni.
+
+### Precisazioni minori (chiave giusta)
+
+| id | intervento | fonte |
+|---|---|---|
+| prev-l3-009 | La chiave parlava di «riduzione progressiva dell’importo» del trattamento minimo; ciò che si riduce per gradi è l’integrazione al minimo, come già diceva la spiegazione. Chiave allineata. | dossier `novita-area-civile.md`, PF1 |
+| prev-l3-012 | Aggiunto che la pensione di anzianità resta, con i requisiti di prima, per chi era già iscritto, che per chi si iscrive dal 2025 c’è la sola pensione di vecchiaia contributiva e che la reiscrizione all’albo la sospende. | cassaforense.it e ordini (comunicati di ottobre 2024); guide di studiocataldi e businessonline |
+| prev-l3-014 | Tolta l’affermazione, non verificata, che il Regolamento unico commisuri il costo del riscatto «ai redditi professionali dichiarati». | — |
+| prev-l3-003, 010, 013 | Spiegazioni completate con la ragione per cui i distrattori nuovi sono sbagliati (soglia dell’invalidità, adozione già coperta dall’art. 72, integrativo dovuto anche dal pensionato). | artt. 70 e 72 d.lgs. 151/2001 |
+
+### Da riallineare al d.lgs. 216/2026
+
+Nessuna domanda di questo file cita la l. 247/2012.
+
+### Dubbi
+
+| id | dubbio |
+|---|---|
+| prev-l3-003, prev-l3-004 | Requisiti di inabilità e invalidità (iscrizione continuativa anteriore ai quarant’anni e cinque anni di contribuzione; riduzione a meno di un terzo) non verificati sul testo del Regolamento unico. Sono quelli della disciplina storica (l. 576/1980) e il dossier non segnala novità. |
+| prev-l3-011 | Il divieto di cumulo è ricavato dagli artt. 70 e 71 d.lgs. 151/2001; non ho verificato il comma preciso (la dichiarazione di inesistenza del diritto ad altre indennità che accompagna la domanda). |
+| prev-l3-013 | Il dossier segnala, da una sola fonte non verificata, che l’aliquota soggettiva dei pensionati attivi sarebbe salita. La chiave dice solo «ridotta rispetto all’aliquota ordinaria» e regge comunque; non ho indicato percentuali. |
+
+### Quote finali
+
+`node scripts/verifica-domande.mjs --lunghezza src/data/questions/previdenza-l3.ts`:
+posizioni A-D 25% 25% 25% 25%; risposta esatta più lunga delle altre **19%**
+(3 su 16, prima 69%); più corta **0%** (prima 0%).
