@@ -1843,7 +1843,7 @@ export const amministrativoL4: QuizQuestion[] = [
     opzioni: [
       'Il controllo spetta soltanto al collegio sindacale e al revisore legale della società, perché la Corte dei conti non ha competenze su soggetti di diritto privato',
       'La Corte dei conti esercita sempre la giurisdizione di responsabilità sugli amministratori di qualunque società partecipata, anche minoritaria, per ogni danno arrecato al patrimonio sociale, quale che sia la quota detenuta',
-      'Il controllo è rimesso al tribunale delle imprese, che vigila sulla gestione su ricorso dell’ente socio e può nominare un amministratore giudiziario ai sensi dell’art. 2409 c.c.',
+      'Il controllo è rimesso al tribunale delle imprese, che vigila sulla gestione su ricorso dell’ente socio e può nominare un amministratore giudiziario per gravi irregolarità di gestione',
       'Esercita il controllo sulla gestione finanziaria degli enti cui lo Stato contribuisce in via ordinaria e, se ne ricorrono i presupposti, la giurisdizione di responsabilità, specie per le società in house',
     ],
     rispostaCorretta: 3,

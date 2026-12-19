@@ -152,6 +152,19 @@ Controllate e già allineate: civ-l1-105 (impresa familiare e convivente di fatt
 | CM8 | **D.l. 95/2025**, conv. **l. 8 agosto 2025, n. 118**: recepisce la dir. (UE) 2025/794 («stop the clock»), che modifica il **d.lgs. 125/2024** (CSRD) | agosto 2025 | **Rendicontazione di sostenibilità** rinviata di due anni per le grandi imprese non ancora obbligate e per le PMI quotate. Le nuove soglie della direttiva «Omnibus I» non sono state verificate in questa sessione. | [PROBABILE]; [NON VERIFICATO] sulle soglie Omnibus I |
 | CM9 | Diritto bancario: SU 15130/2024 (ammortamento alla francese, CV6), SU 5841/2025 (mutuo solutorio, CV7), SU 24825/2026 (fideiussioni ABI, CV9), d.lgs. 212/2025 (credito ai consumatori, CV12) | | Vedi la sezione 2. | |
 
+**Aggiunta del 19 dicembre 2026 (revisione di commerciale-l1).** Il d.lgs. 47/2026 (CM2) non tocca solo il TUF. L'art. 9 riscrive anche le norme del codice civile sulla governance della s.p.a.:
+- vigilanza dell'organo di controllo nell'art. 2396-quinquies (non più nel 2403) e poteri nel 2396-sexies;
+- denunzia ai sindaci nel 2396-ter: l'art. 2408 è abrogato;
+- il controllo giudiziario dell'art. 2409 è abrogato; l'art. 2477 c.c., ultimo comma, vi rinvia ancora;
+- abrogati i rinvii degli artt. 2409-octies e 2409-sexiesdecies e le etichette «dualistico/monistico»;
+- nuovi artt. 2381-bis e 2381-ter su deleghe e informazione; art. 2392 riscritto.
+
+L'abrogazione dell'art. 2409 è [CONFERMATA] da più fonti (ecnews, studio del Notariato del 7.9.2026, ItaliaOggi). La nuova numerazione (2396-ter/quater/quinquies/sexies) e il testo del nuovo art. 2392 sono [PROBABILI]: fonti professionali concordi, testo non letto. Fonti: https://www.ecnews.it/fiscale/societa-e-bilancio/bilancio/lart-9-d-lgs-n-47-2026-e-la-societa-per-azioni-riformata/ ; https://www.italiaoggi.it/diritto-e-fisco/diritto-e-impresa/srl-e-spa-con-le-stesse-regole-e-controllo-giudiziario-anche-nelle-coop-eon9enss ; https://www.aoshearman.com/en/insights/italy-rewrites-the-governance-rulebook-for-spas
+
+Domande toccate fuori da commerciale:
+- amm-l4-132: un distrattore citava l'art. 2409; corretto il 19.12.2026.
+- pen-l3-080: cita gli artt. 2392 e 2381, che restano in vigore; nessuna modifica.
+
 Non risulta un nuovo correttivo organico del CCII dopo il d.lgs. 136/2024: alcune pagine datate giugno 2026 riprendono notizie del 2024.
 
 Fonti CM1-CM8:
