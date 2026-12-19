@@ -16,10 +16,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Nel regime dell’art. 18 dello Statuto, la reintegrazione per il licenziamento disciplinare è disposta quando:',
     opzioni: [
-      'Il lavoratore ha più di dieci anni di anzianità',
-      'Il licenziamento è comunque illegittimo',
+      'Il licenziamento è sproporzionato rispetto alla gravità del fatto, anche se il contratto collettivo non prevede per quella condotta una sanzione conservativa',
+      'Il datore ha violato la procedura dell’art. 7 dello Statuto o ha omesso di motivare il recesso nella lettera di licenziamento',
       'Il fatto contestato non sussiste o rientra fra le condotte punibili con sanzione conservativa dai contratti collettivi',
-      'Il datore non ha rispettato il preavviso',
+      'Il lavoratore ha più di dieci anni di anzianità e il fatto contestato, pur sussistente, non integra una giusta causa',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -30,16 +30,16 @@ export const lavoroL2: QuizQuestion[] = [
     materia: 'Diritto del lavoro',
     difficolta: 2,
     domanda:
-      'L’«insussistenza del fatto contestato» rilevante ai fini della reintegrazione va intesa:',
+      'Nell’art. 18, comma 4, dello Statuto, l’«insussistenza del fatto contestato» rilevante ai fini della reintegrazione va intesa:',
     opzioni: [
-      'Come qualsiasi vizio procedurale',
-      'Come mancanza di prova scritta',
-      'In senso meramente materiale, con esclusione di ogni valutazione',
+      'Come comprensiva di ogni vizio della procedura disciplinare, compresa la tardività della contestazione dell’addebito',
+      'Come difetto di proporzionalità fra il fatto accertato e la sanzione espulsiva, valutato alla luce della gravità dell’inadempimento',
+      'In senso meramente materiale, con esclusione di ogni valutazione sulla sua illiceità o sulla sua imputabilità al lavoratore',
       'Comprendendo anche il fatto materialmente esistente ma privo del carattere di illiceità o di rilievo disciplinare',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'Superando la tesi del «fatto materiale nudo», la giurisprudenza ha chiarito che il fatto rilevante è il fatto giuridico: la condotta materialmente accertata ma priva di antigiuridicità o di qualsiasi rilievo disciplinare equivale a fatto insussistente, con conseguente reintegrazione. Resta escluso il sindacato sulla proporzionalità della sanzione, che conduce alla sola tutela indennitaria.',
+      'Superando la tesi del «fatto materiale nudo», la Cassazione (nn. 20540 e 20545/2015) ha chiarito che il fatto rilevante è il fatto giuridico: la condotta materialmente accertata ma priva di antigiuridicità o di qualsiasi rilievo disciplinare equivale a fatto insussistente, con conseguente reintegrazione. Resta escluso il sindacato sulla sola proporzionalità della sanzione, che conduce alla tutela indennitaria, salvo che il contratto collettivo punisca la condotta con una sanzione conservativa. Nel regime del d.lgs. n. 23/2015, che parla di «fatto materiale», la Cassazione ha accolto una lettura analoga (n. 12174/2019), e la Corte costituzionale (sent. n. 129/2024) ha ammesso la reintegrazione anche quando il contratto collettivo prevede per quella condotta una sanzione conservativa.',
   },
   {
     id: 'lav-l2-003',
@@ -48,10 +48,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La Corte costituzionale, con la sent. n. 194/2018, ha dichiarato illegittimo l’art. 3 del d.lgs. n. 23/2015:',
     opzioni: [
-      'Nella parte in cui determinava rigidamente l’indennità in due mensilità per ogni anno di servizio',
-      'Nella parte in cui si applicava ai dirigenti',
-      'Nella sua interezza',
-      'Nella parte in cui prevedeva la reintegrazione',
+      'Nella parte in cui determinava rigidamente l’indennità in due mensilità per ogni anno di servizio, senza altri criteri',
+      'Nella parte in cui fissava il limite massimo di ventiquattro mensilità, elevato a trentasei dal decreto dignità',
+      'Nella parte in cui escludeva la reintegrazione per il giustificato motivo oggettivo con fatto materiale insussistente',
+      'Nella parte in cui dimezzava gli importi e fissava un tetto di sei mensilità per i datori al di sotto delle soglie dell’art. 18',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -64,10 +64,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Con la sent. n. 22/2024 la Corte costituzionale è intervenuta sull’art. 2 del d.lgs. n. 23/2015:',
     opzioni: [
-      'Abrogando l’intera disciplina',
-      'Espungendo la parola «espressamente», così estendendo la reintegrazione a tutti i licenziamenti nulli per violazione di norme imperative, anche non espressamente qualificate come tali',
-      'Escludendo la reintegrazione per i licenziamenti discriminatori',
-      'Riducendo l’indennità minima',
+      'Dichiarandolo illegittimo per intero, con la conseguente reviviscenza dell’art. 18 dello Statuto anche per i lavoratori assunti dopo il 7 marzo 2015',
+      'Espungendo la parola «espressamente», così da estendere la reintegrazione piena a tutte le nullità del licenziamento previste dalla legge',
+      'Escludendo dalla reintegrazione piena il licenziamento discriminatorio, ricondotto alla sola tutela indennitaria dell’art. 3',
+      'Espungendo la parola «espressamente» dall’art. 3, così da estendere la reintegrazione a ogni licenziamento disciplinare ingiustificato',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -80,10 +80,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Con la sent. n. 128/2024 la Corte costituzionale ha esteso la reintegrazione:',
     opzioni: [
-      'Ai soli licenziamenti collettivi',
-      'A tutti i licenziamenti illegittimi',
+      'Al licenziamento per giustificato motivo oggettivo quando il datore abbia violato l’obbligo di repêchage, verificando male le posizioni disponibili',
+      'A tutti i licenziamenti disciplinari sproporzionati, anche se il fatto contestato sussiste ed è imputabile al lavoratore',
       'Al licenziamento per giustificato motivo oggettivo quando il fatto materiale posto a fondamento del recesso risulti insussistente',
-      'Al licenziamento intimato senza preavviso',
+      'Al licenziamento intimato senza la contestuale indicazione dei motivi, prima sanzionato con un’indennità da due a dodici mensilità',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -96,10 +96,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Nel regime dell’art. 18 dello Statuto, la Corte costituzionale con le sentt. nn. 59/2021 e 125/2022 ha inciso sul comma 7:',
     opzioni: [
-      'Escludendo ogni reintegrazione',
-      'Estendendo il regime ai dirigenti',
-      'Abrogando l’intero art. 18',
-      'Rendendo obbligatoria la reintegrazione in caso di insussistenza del fatto posto a base del giustificato motivo oggettivo, ed eliminando il requisito della «manifesta» insussistenza',
+      'Rendendo obbligatoria la reintegrazione anche per la violazione dell’obbligo di repêchage, ritenuta equivalente all’insussistenza del fatto',
+      'Eliminando la reintegrazione per il giustificato motivo oggettivo, ricondotto in ogni caso alla tutela indennitaria compresa fra dodici e ventiquattro mensilità',
+      'Estendendo ai licenziamenti economici nelle imprese sotto i quindici dipendenti la reintegrazione per manifesta insussistenza del fatto',
+      'Rendendo doverosa la reintegrazione per insussistenza del fatto alla base del giustificato motivo oggettivo ed eliminando l’aggettivo «manifesta»',
     ],
     rispostaCorretta: 3,
     spiegazione:
@@ -112,14 +112,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'L’offerta di conciliazione dell’art. 6 del d.lgs. n. 23/2015:',
     opzioni: [
-      'Consente al datore di offrire, entro il termine di impugnazione, un importo esente da imposizione fiscale e contributiva mediante assegno circolare, la cui accettazione comporta rinuncia all’impugnazione',
-      'Comporta la reintegrazione',
-      'Richiede l’omologazione del giudice',
-      'È obbligatoria per il datore',
+      'Consente al datore di offrire in sede protetta, entro il termine di impugnazione, un importo esente da imposte e contributi, la cui accettazione estingue il rapporto e preclude l’impugnazione',
+      'Consente al datore di offrire in qualsiasi momento del giudizio di primo grado un importo pari a quindici mensilità, che sostituisce la reintegrazione eventualmente disposta dal giudice',
+      'Obbliga il datore a offrire, prima del licenziamento, un importo pari a una mensilità per anno di servizio, a pena di inefficacia del recesso',
+      'Consente al datore di offrire in sede protetta un importo soggetto a tassazione ordinaria, la cui accettazione non preclude l’impugnazione per vizi formali',
     ],
     rispostaCorretta: 0,
     spiegazione:
-      'La norma prevede che il datore possa offrire, in una delle sedi protette ed entro i termini di impugnazione stragiudiziale, un importo determinato per legge in ragione dell’anzianità, mediante consegna di assegno circolare. L’accettazione comporta l’estinzione del rapporto e la rinuncia all’impugnazione; l’importo non costituisce reddito imponibile né è assoggettato a contribuzione.',
+      'La norma prevede che il datore possa offrire, in una delle sedi protette ed entro il termine di impugnazione stragiudiziale, un importo pari a una mensilità dell’ultima retribuzione di riferimento per il TFR per ogni anno di servizio, non inferiore a tre e non superiore a ventisette mensilità (misure elevate dal d.l. n. 87/2018), mediante consegna di assegno circolare. L’accettazione comporta l’estinzione del rapporto e la rinuncia all’impugnazione; l’importo non costituisce reddito imponibile né è assoggettato a contribuzione.',
   },
   {
     id: 'lav-l2-008',
@@ -128,10 +128,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il numero complessivo di contratti a termine stipulabili è limitato:',
     opzioni: [
-      'Al dieci per cento dei dipendenti a tempo indeterminato',
-      'Al venti per cento del numero dei lavoratori a tempo indeterminato in forza al 1° gennaio dell’anno di assunzione, salvo diversa previsione dei contratti collettivi',
-      'A tre contratti per datore',
-      'Non esiste alcun limite',
+      'Al trenta per cento dei lavoratori a tempo indeterminato in forza al 1° gennaio, senza possibilità di deroga da parte dei contratti collettivi',
+      'Al venti per cento dei lavoratori a tempo indeterminato in forza al 1° gennaio dell’anno di assunzione, salvo diversa previsione collettiva',
+      'Al dieci per cento dei dipendenti in forza alla data di ciascuna assunzione, compresi i lavoratori di età superiore a cinquant’anni',
+      'A un numero fissato ogni anno dall’Ispettorato territoriale, in proporzione all’organico medio dell’anno precedente',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -144,10 +144,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La violazione del limite massimo di durata del contratto a termine comporta:',
     opzioni: [
-      'Il diritto a un’indennità pari a una mensilità',
-      'Una sanzione amministrativa e nulla più',
+      'La nullità dell’intero contratto, con diritto del lavoratore alle sole retribuzioni per il lavoro già prestato ai sensi dell’art. 2126 c.c.',
+      'La trasformazione a tempo indeterminato con effetto retroattivo dalla data di stipulazione del primo contratto a termine',
       'La trasformazione del contratto a tempo indeterminato dalla data del superamento del termine',
-      'La nullità dell’intero contratto',
+      'Il diritto a un’indennità da 2,5 a 12 mensilità, senza trasformazione del rapporto, che cessa alla scadenza pattuita',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -177,9 +177,9 @@ export const lavoroL2: QuizQuestion[] = [
       'Fra due contratti a termine successivi deve intercorrere un intervallo di:',
     opzioni: [
       'Dieci giorni se il contratto precedente aveva durata fino a sei mesi, venti giorni se superiore',
-      'Novanta giorni in ogni caso',
-      'Nessun intervallo',
-      'Un anno',
+      'Venti giorni se il contratto precedente aveva durata fino a sei mesi, trenta giorni se superiore',
+      'Nessun intervallo nei primi dodici mesi, mentre dopo tale soglia occorre attendere sessanta giorni',
+      'Novanta giorni in ogni caso, salvo che il secondo contratto sia stipulato per ragioni sostitutive',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -192,10 +192,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La somministrazione irregolare consente al lavoratore:',
     opzioni: [
-      'Solo il risarcimento del danno',
+      'Di chiedere la costituzione di un rapporto alle dipendenze dell’utilizzatore con effetto dalla sentenza, previo tentativo obbligatorio di conciliazione in sede sindacale',
       'Di chiedere, con ricorso giudiziale, la costituzione di un rapporto di lavoro alle dipendenze dell’utilizzatore, con effetto dall’inizio della somministrazione',
-      'Di ottenere la reintegrazione presso l’agenzia',
-      'Di ottenere la sola conversione a tempo indeterminato con l’agenzia',
+      'Di ottenere la conversione a tempo indeterminato del rapporto con l’agenzia, che resta l’unico datore di lavoro anche dopo la sentenza',
+      'Di ottenere dall’utilizzatore il solo risarcimento del danno, perché il rapporto con l’agenzia resta valido ed efficace',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -208,10 +208,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'L’appalto si distingue dalla somministrazione illecita di manodopera per:',
     opzioni: [
-      'La durata del contratto',
-      'La sola forma scritta del contratto',
-      'L’organizzazione dei mezzi necessari da parte dell’appaltatore, l’esercizio del potere organizzativo e direttivo verso i lavoratori impiegati e l’assunzione del rischio d’impresa',
-      'Il numero dei lavoratori impiegati',
+      'La sola forma scritta del contratto e l’indicazione del corrispettivo, che fanno presumere la genuinità dell’appalto fino a prova contraria',
+      'La proprietà dei macchinari e delle attrezzature in capo all’appaltatore, requisito indispensabile anche negli appalti ad alta intensità di manodopera',
+      'L’organizzazione dei mezzi da parte dell’appaltatore, anche solo come potere direttivo sui lavoratori, e l’assunzione del rischio d’impresa',
+      'La durata del contratto e il numero dei lavoratori impiegati, che non devono superare i limiti previsti per la somministrazione a termine',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -224,14 +224,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il distacco è legittimo quando:',
     opzioni: [
-      'Il lavoratore vi consente per iscritto, in ogni caso',
-      'Il distaccatario assume il lavoratore',
-      'Il distaccante realizza un profitto dall’operazione',
+      'Il lavoratore vi consente per iscritto, poiché il consenso sostituisce l’interesse del distaccante e rende lecito anche un distacco definitivo',
+      'Il distaccatario assume il lavoratore per la durata del distacco, diventando responsabile del suo trattamento economico e normativo',
+      'Il distaccante ne trae un corrispettivo economico, che costituisce l’interesse richiesto dalla legge per la sua liceità',
       'Risponde a un interesse del distaccante, è temporaneo e il distaccante resta responsabile del trattamento economico e normativo',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'L’art. 30 del d.lgs. n. 276/2003 richiede l’interesse del distaccante, che deve essere specifico, rilevante e persistente, e la temporaneità, non necessariamente breve ma non definitiva. Il distacco che comporti mutamento di mansioni richiede il consenso del lavoratore; se avviene a più di cinquanta chilometri occorrono comprovate ragioni tecniche, organizzative, produttive o sostitutive.',
+      'L’art. 30 del d.lgs. n. 276/2003 richiede l’interesse del distaccante, che deve essere specifico, rilevante e persistente e non può ridursi al mero corrispettivo, e la temporaneità, non necessariamente breve ma non definitiva. Il distacco che comporti mutamento di mansioni richiede il consenso del lavoratore; se avviene a più di cinquanta chilometri occorrono comprovate ragioni tecniche, organizzative, produttive o sostitutive. Fra imprese legate da un contratto di rete l’interesse del distaccante sorge automaticamente (comma 4-ter).',
   },
   {
     id: 'lav-l2-015',
@@ -240,10 +240,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il trasferimento di ramo d’azienda presuppone, ai sensi dell’art. 2112 c.c.:',
     opzioni: [
-      'Un’articolazione funzionalmente autonoma di un’attività economica organizzata, identificata come tale dal cedente e dal cessionario al momento del trasferimento',
-      'Il trasferimento di almeno cinque lavoratori',
-      'La cessione di beni materiali',
-      'L’autorizzazione dell’Ispettorato del lavoro',
+      'Un’articolazione funzionalmente autonoma di un’attività economica organizzata, identificata come tale da cedente e cessionario al trasferimento',
+      'Un insieme di lavoratori individuato dal cedente, anche privo di un’autonoma organizzazione preesistente, purché vi sia il consenso del cessionario all’operazione',
+      'Un’articolazione funzionalmente autonoma, identificata come tale dalla contrattazione collettiva e autorizzata dall’Ispettorato del lavoro',
+      'La cessione di beni materiali di valore prevalente rispetto all’attività ceduta, senza la quale non si ha trasferimento di ramo',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -256,10 +256,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Nel trasferimento d’azienda con più di quindici dipendenti, cedente e cessionario devono:',
     opzioni: [
-      'Ottenere il consenso dei lavoratori',
-      'Dare comunicazione scritta alle rappresentanze sindacali e ai sindacati di categoria almeno venticinque giorni prima, avviando su richiesta un esame congiunto',
-      'Comunicare l’operazione solo dopo il perfezionamento',
-      'Chiedere l’autorizzazione del tribunale',
+      'Ottenere il consenso scritto di ciascun lavoratore coinvolto, in mancanza del quale il rapporto prosegue con il cedente',
+      'Dare comunicazione scritta ai sindacati almeno venticinque giorni prima dell’atto e, su loro richiesta, avviare un esame congiunto',
+      'Comunicare l’operazione alle rappresentanze sindacali entro dieci giorni dal perfezionamento, senza obbligo di esame congiunto',
+      'Dare comunicazione scritta ai sindacati almeno quarantacinque giorni prima e ottenerne l’assenso, a pena di nullità del trasferimento',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -272,10 +272,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il lavoratore può liberare il cedente dalle obbligazioni derivanti dal rapporto:',
     opzioni: [
-      'Con il semplice silenzio protratto per sei mesi',
-      'Con una dichiarazione unilaterale scritta',
+      'Con una dichiarazione unilaterale scritta, purché comunicata al cedente entro sei mesi dal trasferimento',
+      'Con il silenzio protratto per tre mesi dal trasferimento, che vale come consenso tacito alla liberazione',
       'Solo attraverso le procedure conciliative in sede protetta previste dagli artt. 410 e 411 c.p.c.',
-      'Mai',
+      'Mai, perché la solidarietà fra cedente e cessionario è inderogabile e non può essere oggetto di rinuncia',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -288,9 +288,9 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il lavoratore le cui condizioni di lavoro subiscano una sostanziale modifica nei tre mesi successivi al trasferimento:',
     opzioni: [
-      'Ha diritto alla reintegrazione presso il cedente',
-      'Può chiedere la nullità del trasferimento',
-      'Non ha rimedi',
+      'Può chiedere al giudice di essere reintegrato alle dipendenze del cedente, con il quale il rapporto si considera mai cessato',
+      'Può dimettersi con un preavviso ridotto alla metà, ma perde l’indennità sostitutiva e l’accesso alla NASpI',
+      'Può impugnare il trasferimento d’azienda entro sessanta giorni, chiedendone la dichiarazione di nullità per frode alla legge',
       'Può rassegnare le dimissioni con gli effetti dell’art. 2119 c.c., conservando il diritto all’indennità sostitutiva del preavviso',
     ],
     rispostaCorretta: 3,
@@ -304,10 +304,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il diritto di precedenza del lavoratore a termine:',
     opzioni: [
-      'Spetta a chi ha prestato attività per oltre sei mesi, nelle assunzioni a tempo indeterminato effettuate dal datore entro i dodici mesi successivi, per le stesse mansioni, e va manifestato per iscritto',
-      'Opera automaticamente senza manifestazione di volontà',
-      'Spetta solo ai lavoratori stagionali',
-      'Non esiste',
+      'Spetta a chi ha lavorato per oltre sei mesi, per le assunzioni a tempo indeterminato nei dodici mesi successivi e per le stesse mansioni, se manifestato per iscritto',
+      'Spetta a chi ha lavorato per oltre tre mesi, per tutte le assunzioni a tempo indeterminato nei ventiquattro mesi successivi, e opera automaticamente senza bisogno di richiesta',
+      'Spetta solo ai lavoratori stagionali, per le nuove assunzioni a termine nella stessa stagione, e va esercitato entro un mese dalla cessazione',
+      'Spetta a chi ha lavorato per oltre sei mesi, per le assunzioni a tempo indeterminato in qualsiasi mansione, e si esercita entro tre anni',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -320,10 +320,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il lavoro intermittente (a chiamata) può essere concluso:',
     opzioni: [
-      'Con qualunque lavoratore e senza limiti',
-      'Per prestazioni discontinue individuate dai contratti collettivi o dal decreto ministeriale, ovvero con soggetti con meno di ventiquattro anni o più di cinquantacinque, con limite complessivo di giornate',
-      'Solo nel settore agricolo',
-      'Solo a tempo determinato',
+      'Con qualunque lavoratore e per qualunque attività, purché il contratto sia stipulato per iscritto e preveda sempre l’indennità di disponibilità mensile',
+      'Per prestazioni discontinue individuate dai CCNL o dal decreto ministeriale, o con persone sotto i ventiquattro o sopra i cinquantacinque anni, entro un limite di giornate',
+      'Solo nei settori del turismo e dei pubblici esercizi, con lavoratori di età inferiore a trent’anni, senza limiti di giornate',
+      'Per prestazioni discontinue individuate dai CCNL, o con persone sotto i trenta o sopra i sessant’anni, entro il limite di centottanta giornate per anno solare',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -336,10 +336,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'L’indennità di disponibilità nel lavoro intermittente:',
     opzioni: [
-      'È dovuta solo dopo un anno di rapporto',
-      'Non è mai dovuta',
-      'Spetta al lavoratore che si sia obbligato contrattualmente a rispondere alla chiamata, nella misura stabilita dai contratti collettivi e comunque non inferiore a quella fissata dal decreto ministeriale',
-      'È pari all’intera retribuzione',
+      'Spetta a ogni lavoratore intermittente, anche se non obbligato a rispondere alla chiamata, ed è computata ai fini del TFR e delle mensilità aggiuntive',
+      'Spetta solo dopo un anno di rapporto, nella misura dell’intera retribuzione prevista per le giornate di effettivo lavoro',
+      'Spetta solo se il lavoratore si è obbligato a rispondere alla chiamata, nella misura fissata dai CCNL e non inferiore a quella del decreto ministeriale',
+      'Spetta al lavoratore obbligato a rispondere, ma non è soggetta a contribuzione e il rifiuto della chiamata non ha alcuna conseguenza',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -352,10 +352,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il contratto di somministrazione a tempo indeterminato (staff leasing):',
     opzioni: [
-      'È ammesso solo nel settore pubblico',
-      'Non richiede forma scritta',
-      'È vietato',
-      'È ammesso nel limite percentuale fissato dalla legge rispetto ai lavoratori a tempo indeterminato dell’utilizzatore, salvo diversa previsione collettiva',
+      'È ammesso solo per le attività individuate tassativamente dalla legge, senza limiti quantitativi e anche in forma orale',
+      'È vietato dal d.lgs. n. 81/2015, che ammette la somministrazione soltanto a tempo determinato e per ragioni temporanee',
+      'È ammesso entro il trenta per cento dei lavoratori a tempo indeterminato dell’utilizzatore, limite che i contratti collettivi non possono modificare',
+      'È ammesso entro il venti per cento dei lavoratori a tempo indeterminato dell’utilizzatore al 1° gennaio, salvo diversa previsione collettiva',
     ],
     rispostaCorretta: 3,
     spiegazione:
@@ -368,10 +368,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il divieto di ricorso alla somministrazione opera, fra l’altro:',
     opzioni: [
-      'Per sostituire lavoratori in sciopero',
-      'Per qualunque mansione operaia',
-      'Nelle imprese con oltre cento dipendenti',
-      'Nei contratti a tempo pieno',
+      'Per sostituire lavoratori che esercitano il diritto di sciopero',
+      'Presso unità produttive che abbiano effettuato licenziamenti collettivi nei due anni precedenti, per qualsiasi mansione',
+      'Per le mansioni operaie nelle imprese industriali con più di cento dipendenti',
+      'Per assumere lavoratori a tempo pieno, essendo ammessa solo la somministrazione a tempo parziale',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -384,10 +384,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il contratto collettivo aziendale, rispetto a quello nazionale:',
     opzioni: [
-      'È sempre subordinato e non può derogarvi',
-      'Può derogare, secondo la giurisprudenza, anche in senso peggiorativo, salvo i diritti già entrati nel patrimonio del lavoratore e i limiti inderogabili di legge',
-      'Non ha alcuna efficacia',
-      'Vincola solo il datore',
+      'Non può mai derogarvi in senso peggiorativo, perché fra contratti collettivi opera il criterio gerarchico a favore di quello nazionale',
+      'Può derogarvi anche in peggio, secondo la giurisprudenza, salvi i diritti già acquisiti dal lavoratore e i limiti inderogabili di legge',
+      'Prevale sempre su quello nazionale, anche sui diritti già maturati dal lavoratore, in virtù del principio di specialità',
+      'Vincola solo il datore e i lavoratori iscritti alla r.s.u. firmataria, senza possibilità di estensione agli altri dipendenti',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -400,10 +400,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il lavoratore che non sia iscritto ad alcun sindacato:',
     opzioni: [
-      'Deve stipulare un contratto individuale integrale',
-      'Non può in alcun modo vedersi applicato il contratto collettivo',
-      'Può vedersi applicato il contratto collettivo per effetto del rinvio contenuto nel contratto individuale o dell’adesione implicita desumibile dal comportamento delle parti',
-      'È soggetto al contratto collettivo per legge',
+      'È soggetto al contratto collettivo per legge, perché l’art. 39 Cost. ne prevede l’efficacia generale per tutti gli appartenenti alla categoria',
+      'Non può in alcun modo vedersi applicato il contratto collettivo, che non vale per lui neppure come parametro della retribuzione sufficiente dell’art. 36 Cost.',
+      'Può vedersi applicato il contratto collettivo per rinvio del contratto individuale o per adesione implicita desumibile dal comportamento delle parti',
+      'Può vedersi applicato il contratto collettivo solo se aderisce per iscritto all’associazione stipulante entro trenta giorni dall’assunzione',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -416,9 +416,9 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'L’assemblea dei lavoratori in azienda (art. 20 dello Statuto):',
     opzioni: [
-      'Non è retribuita in alcun caso',
-      'Richiede l’autorizzazione dell’Ispettorato del lavoro',
-      'Può essere convocata solo dal datore',
+      'Si tiene solo fuori dall’orario di lavoro e non è mai retribuita, salvo diversa previsione del contratto aziendale',
+      'Si tiene durante l’orario di lavoro nel limite di dodici ore annue retribuite, previa autorizzazione dell’Ispettorato territoriale del lavoro',
+      'È convocata dal datore di lavoro, che ne fissa l’ordine del giorno, nel limite di dieci ore annue retribuite',
       'Si tiene fuori dall’orario di lavoro, ovvero durante l’orario nel limite di dieci ore annue retribuite, salvo migliori condizioni collettive',
     ],
     rispostaCorretta: 3,
@@ -432,10 +432,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il licenziamento del dirigente:',
     opzioni: [
-      'È libero, salvo il diritto all’indennità supplementare prevista dalla contrattazione collettiva in caso di recesso ingiustificato, e salve le ipotesi di nullità',
-      'Richiede sempre la giusta causa',
-      'Comporta la reintegrazione in caso di illegittimità',
-      'È soggetto alla disciplina limitativa della l. n. 604/1966',
+      'È libero, salva l’indennità supplementare del contratto collettivo se il recesso è ingiustificato e salve le ipotesi di nullità',
+      'Richiede la giusta causa o il giustificato motivo della l. n. 604/1966, con la tutela obbligatoria in caso di recesso illegittimo',
+      'È libero e non richiede forma scritta, perché ai dirigenti non si applica alcuna disposizione della l. n. 604/1966',
+      'Comporta la reintegrazione se ingiustificato, perché il d.lgs. n. 23/2015 estende ai dirigenti la tutela delle tutele crescenti',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -448,14 +448,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Nel pubblico impiego privatizzato, l’annullamento del licenziamento illegittimo comporta:',
     opzioni: [
-      'La sola tutela indennitaria come nel settore privato',
+      'La sola tutela indennitaria del d.lgs. n. 23/2015, che si applica anche ai dipendenti pubblici assunti dopo il 7 marzo 2015',
       'La reintegrazione nel posto di lavoro, secondo l’art. 63 del d.lgs. n. 165/2001, non trovando applicazione il contratto a tutele crescenti',
-      'La riassunzione a discrezione dell’amministrazione',
-      'La conversione in rapporto a termine',
+      'La riassunzione entro tre giorni o, a scelta dell’amministrazione, un’indennità fra 2,5 e 6 mensilità, come nella tutela obbligatoria',
+      'La reintegrazione solo se il licenziamento è discriminatorio; negli altri casi un’indennità fra dodici e ventiquattro mensilità',
     ],
     rispostaCorretta: 1,
     spiegazione:
-      'L’art. 63, comma 2, del d.lgs. n. 165/2001 impone al giudice di annullare il licenziamento e di condannare l’amministrazione alla reintegrazione e al risarcimento nei limiti previsti. La giurisprudenza ha escluso l’applicabilità del d.lgs. n. 23/2015 al pubblico impiego, valorizzando la specialità del regime e il vincolo del concorso pubblico.',
+      'L’art. 63, comma 2, del d.lgs. n. 165/2001, come modificato dal d.lgs. n. 75/2017, impone al giudice che annulla o dichiara nullo il licenziamento di condannare l’amministrazione alla reintegrazione e al pagamento di un’indennità commisurata all’ultima retribuzione di riferimento per il TFR, dal licenziamento alla reintegrazione e comunque non superiore a ventiquattro mensilità. La giurisprudenza ha escluso l’applicabilità del d.lgs. n. 23/2015 al pubblico impiego, valorizzando la specialità del regime e il vincolo del concorso pubblico.',
   },
   {
     id: 'lav-l2-029',
@@ -464,14 +464,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Nel pubblico impiego, la violazione delle norme sul contratto a termine:',
     opzioni: [
-      'Comporta la sola sanzione amministrativa',
-      'Comporta la conversione a tempo indeterminato',
-      'Non comporta la costituzione di rapporti a tempo indeterminato, ma il diritto al risarcimento del danno, secondo l’art. 36 del d.lgs. n. 165/2001',
-      'Non produce alcuna conseguenza',
+      'Comporta la conversione a tempo indeterminato dalla data del superamento dei limiti, come accade nel lavoro privato ex art. 19',
+      'Comporta un’indennità fra 2,5 e 12 mensilità, senza conversione e senza possibilità di provare un maggior danno',
+      'Non comporta la conversione a tempo indeterminato, ma un’indennità da quattro a ventiquattro mensilità, salvo prova del maggior danno',
+      'Comporta soltanto la responsabilità erariale e disciplinare del dirigente, senza alcun diritto del lavoratore al risarcimento del danno',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'L’art. 36, comma 5, del d.lgs. n. 165/2001 esclude la conversione, in ragione del vincolo costituzionale del concorso, e riconosce il diritto al risarcimento del danno. Le Sezioni Unite (n. 5072/2016) hanno individuato il criterio nell’indennità dell’art. 32, comma 5, della l. n. 183/2010, con esonero dall’onere della prova del danno, fatta salva la prova di un pregiudizio maggiore.',
+      'L’art. 36, comma 5, del d.lgs. n. 165/2001 esclude la conversione, in ragione del vincolo costituzionale del concorso (art. 97 Cost.). Le Sezioni Unite (n. 5072/2016) avevano individuato il risarcimento nell’indennità dell’art. 32, comma 5, della l. n. 183/2010 (da 2,5 a 12 mensilità), con esonero dalla prova del danno. L’art. 12 del d.l. n. 131/2024, conv. dalla l. n. 166/2024, ha fissato direttamente nell’art. 36, comma 5, un’indennità da quattro a ventiquattro mensilità dell’ultima retribuzione di riferimento per il TFR, graduata secondo la gravità della violazione, il numero dei contratti in successione e la durata del rapporto, salva la prova del maggior danno.',
   },
   {
     id: 'lav-l2-030',
@@ -480,9 +480,9 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La cassa integrazione guadagni straordinaria può essere richiesta per:',
     opzioni: [
-      'Qualunque riduzione di fatturato',
-      'La cessazione definitiva dell’attività, in via ordinaria',
-      'Eventi meteorologici transitori',
+      'Situazioni temporanee di mercato ed eventi meteorologici transitori non imputabili all’impresa',
+      'Qualunque riduzione del fatturato superiore al venti per cento rispetto all’anno precedente',
+      'Cessazione definitiva dell’attività, in via ordinaria e senza limiti di durata',
       'Riorganizzazione aziendale, crisi aziendale e contratto di solidarietà',
     ],
     rispostaCorretta: 3,
@@ -497,13 +497,13 @@ export const lavoroL2: QuizQuestion[] = [
       'Il contratto di solidarietà difensivo:',
     opzioni: [
       'Prevede una riduzione dell’orario di lavoro per evitare, in tutto o in parte, la riduzione o la dichiarazione di esubero del personale',
-      'Comporta la cessazione del rapporto',
-      'È riservato al settore agricolo',
-      'Prevede l’assunzione di nuovi lavoratori',
+      'Prevede una riduzione dell’orario di lavoro per consentire nuove assunzioni, con integrazione salariale a carico del datore',
+      'Prevede la sospensione a zero ore di tutti i lavoratori in esubero, con successiva risoluzione consensuale dei rapporti',
+      'Prevede una riduzione dell’orario decisa unilateralmente dal datore, senza accordo sindacale, entro il limite del sessanta per cento',
     ],
     rispostaCorretta: 0,
     spiegazione:
-      'Il contratto di solidarietà difensivo consiste in un accordo con le rappresentanze sindacali che riduce l’orario per evitare esuberi, con integrazione salariale a carico dell’INPS. La riduzione media oraria non può superare il sessanta per cento dell’orario giornaliero, settimanale o mensile, e per ciascun lavoratore la riduzione complessiva non può eccedere il settanta per cento nell’arco dell’intero periodo.',
+      'Il contratto di solidarietà difensivo è un accordo con le organizzazioni sindacali che riduce l’orario per evitare esuberi, con integrazione salariale a carico della CIGS (art. 21, comma 5, d.lgs. n. 148/2015). Dal 1° gennaio 2022 (l. n. 234/2021) la riduzione media oraria non può superare l’ottanta per cento dell’orario giornaliero, settimanale o mensile, e per ciascun lavoratore la riduzione complessiva non può eccedere il novanta per cento nell’arco dell’intero periodo (in precedenza i limiti erano del sessanta e del settanta per cento). Il contratto di solidarietà espansivo (art. 41) riduce invece l’orario per favorire nuove assunzioni.',
   },
   {
     id: 'lav-l2-032',
@@ -512,10 +512,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'L’infortunio in itinere è indennizzabile dall’INAIL:',
     opzioni: [
-      'Sempre, in qualunque circostanza',
+      'In ogni caso, anche durante deviazioni per ragioni personali, perché la tutela copre l’intero tempo che precede e segue il lavoro',
       'Quando si verifica nel normale percorso di andata e ritorno fra abitazione e luogo di lavoro, salvo interruzioni o deviazioni non necessitate',
-      'Solo se avvenuto con mezzo aziendale',
-      'Mai',
+      'Solo se il lavoratore utilizza un mezzo messo a disposizione dal datore, con esclusione di ogni infortunio occorso con mezzo privato o in bicicletta',
+      'Solo se il datore ha previamente autorizzato per iscritto il percorso seguito dal lavoratore e il mezzo di trasporto utilizzato',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -528,10 +528,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il danno differenziale nella responsabilità del datore per infortunio:',
     opzioni: [
-      'È risarcibile solo in caso di dolo',
-      'Non è risarcibile',
+      'È risarcibile solo in caso di dolo del datore, essendo esclusa la responsabilità per colpa',
+      'Coincide con l’intero danno biologico, che il datore deve risarcire senza detrarre quanto già indennizzato dall’INAIL',
       'È la parte di danno che eccede l’indennizzo INAIL, risarcibile dal datore quando ricorra la sua responsabilità',
-      'Coincide con l’indennizzo INAIL',
+      'È la parte di danno che eccede l’indennizzo INAIL, ma è a carico dell’INAIL stesso, che la liquida con le tabelle di legge',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -544,14 +544,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il licenziamento per giustificato motivo oggettivo, nelle imprese soggette all’art. 18 dello Statuto:',
     opzioni: [
-      'Richiede il consenso delle organizzazioni sindacali',
-      'È vietato',
-      'Non richiede alcuna procedura preventiva',
-      'È preceduto dalla comunicazione all’Ispettorato del lavoro e al lavoratore, con procedura di conciliazione, per i rapporti anteriori al 7 marzo 2015',
+      'Richiede il previo esame congiunto con le rappresentanze sindacali, come nel licenziamento collettivo, per ogni rapporto',
+      'È preceduto dalla procedura di conciliazione presso l’Ispettorato anche per i rapporti soggetti al d.lgs. n. 23/2015 sul contratto a tutele crescenti',
+      'Non richiede procedure preventive, ma la lettera deve indicare le posizioni alternative verificate ai fini del repêchage',
+      'È preceduto da comunicazione all’Ispettorato e al lavoratore e da un tentativo di conciliazione, per i rapporti anteriori al 7 marzo 2015',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'L’art. 7 della l. n. 604/1966, come riformato dalla l. n. 92/2012, impone una procedura preventiva davanti all’Ispettorato territoriale del lavoro. La procedura non si applica ai rapporti soggetti al d.lgs. n. 23/2015, né ai licenziamenti per superamento del comporto, per inidoneità fisica o sopravvenuta o intimati durante il periodo di prova.',
+      'L’art. 7 della l. n. 604/1966, come riformato dalla l. n. 92/2012, impone al datore che possiede i requisiti dimensionali dell’art. 18, comma 8, dello Statuto una comunicazione preventiva all’Ispettorato territoriale del lavoro e al lavoratore, seguita da un tentativo di conciliazione. La procedura non si applica ai rapporti soggetti al d.lgs. n. 23/2015 (art. 3, comma 3), né, per espressa previsione del comma 6, al licenziamento per superamento del comporto e alle cessazioni nei cambi di appalto e in edilizia indicate dall’art. 2, comma 34, della l. n. 92/2012.',
   },
   {
     id: 'lav-l2-035',
@@ -560,10 +560,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La sopravvenuta inidoneità fisica del lavoratore:',
     opzioni: [
-      'Impone al datore di verificare la possibilità di adibire il lavoratore a mansioni compatibili, anche inferiori, e di adottare accomodamenti ragionevoli in caso di disabilità',
-      'Comporta la risoluzione automatica del rapporto',
-      'Rileva solo se permanente e totale',
-      'Giustifica sempre il licenziamento',
+      'Impone di verificare mansioni compatibili, anche inferiori, e, in caso di disabilità, di adottare accomodamenti ragionevoli prima del recesso',
+      'Comporta la risoluzione automatica del rapporto per impossibilità sopravvenuta, senza necessità di licenziamento',
+      'Giustifica il licenziamento solo se l’inidoneità è permanente e totale, mentre quella parziale impone la sospensione del rapporto senza retribuzione',
+      'Giustifica sempre il licenziamento per giustificato motivo oggettivo, senza obbligo di ricercare mansioni diverse o inferiori',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -576,14 +576,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Le quote di riserva per i lavoratori disabili (l. n. 68/1999) impongono ai datori con più di cinquanta dipendenti:',
     opzioni: [
-      'Nessun obbligo',
+      'L’assunzione di due lavoratori disabili, a prescindere dall’organico',
       'L’assunzione di lavoratori disabili nella misura del sette per cento dei lavoratori occupati',
-      'L’assunzione di due disabili in ogni caso',
-      'Il solo versamento di un contributo esonerativo',
+      'L’assunzione di lavoratori disabili nella misura del quindici per cento dei lavoratori occupati',
+      'Il solo versamento di un contributo esonerativo al Fondo regionale, in alternativa libera all’assunzione',
     ],
     rispostaCorretta: 1,
     spiegazione:
-      'L’art. 3 della l. n. 68/1999 gradua l’obbligo: sette per cento dei lavoratori occupati per i datori con più di cinquanta dipendenti, due lavoratori per quelli da cinquantuno a centocinquanta, un lavoratore per quelli da quindici a trentacinque. Sono previsti esoneri parziali con contributo e la possibilità di convenzioni con i servizi per l’impiego.',
+      'L’art. 3 della l. n. 68/1999 gradua l’obbligo: sette per cento dei lavoratori occupati per i datori con più di cinquanta dipendenti, due lavoratori per quelli da trentasei a cinquanta, un lavoratore per quelli da quindici a trentacinque. Sono previsti esoneri parziali, con versamento di un contributo, solo nei casi e alle condizioni di legge, e la possibilità di convenzioni con i servizi per l’impiego.',
   },
   {
     id: 'lav-l2-037',
@@ -592,10 +592,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Le molestie, ai sensi del codice delle pari opportunità:',
     opzioni: [
-      'Richiedono la prova del danno biologico',
-      'Sono rilevanti solo se penalmente sanzionate',
-      'Sono considerate discriminazioni, e consistono in comportamenti indesiderati posti in essere per ragioni connesse al sesso, con lo scopo o l’effetto di violare la dignità e creare un clima ostile',
-      'Rilevano solo se provenienti dal datore',
+      'Rilevano solo se integrano un reato e sono accertate con sentenza penale, che costituisce presupposto dell’azione civile antidiscriminatoria',
+      'Sono comportamenti indesiderati del solo datore di lavoro, rilevanti soltanto se il lavoratore prova di averne riportato un danno biologico permanente',
+      'Sono discriminazioni: comportamenti indesiderati per ragioni connesse al sesso, con lo scopo o l’effetto di violare la dignità e creare un clima ostile',
+      'Sono illeciti disciplinari del solo molestatore, che non costituiscono discriminazioni e non consentono l’azione prevista dal codice delle pari opportunità',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -608,10 +608,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il mobbing, nella ricostruzione giurisprudenziale, richiede:',
     opzioni: [
-      'La sola percezione soggettiva del lavoratore',
-      'Una previsione espressa di legge',
-      'Un singolo atto vessatorio',
-      'Una pluralità di condotte, protratte nel tempo, unificate da un intento persecutorio e produttive di un danno alla salute o alla personalità del lavoratore',
+      'Un singolo atto vessatorio di particolare gravità, purché ne derivi una malattia professionale riconosciuta dall’INAIL',
+      'La sola percezione soggettiva di ostilità da parte del lavoratore, senza necessità di provare condotte specifiche o un intento',
+      'Una pluralità di condotte vessatorie, anche lecite singolarmente, purché poste in essere da colleghi di pari livello e non dal datore',
+      'Più condotte protratte nel tempo, unificate da un intento persecutorio, che ledano la salute o la personalità del lavoratore',
     ],
     rispostaCorretta: 3,
     spiegazione:
@@ -624,10 +624,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il demansionamento illegittimo può fondare il risarcimento:',
     opzioni: [
-      'Del danno patrimoniale da perdita di professionalità e del danno non patrimoniale, che però non è in re ipsa e va allegato e provato, anche per presunzioni',
-      'Automaticamente, in misura pari alla retribuzione',
-      'Solo se accompagnato da un licenziamento',
-      'Del solo danno patrimoniale documentato',
+      'Dei danni patrimoniali e non patrimoniali, che però non sono in re ipsa e vanno allegati e provati, anche per presunzioni',
+      'Automaticamente, in misura pari a una percentuale della retribuzione per ogni mese di demansionamento, senza necessità di prova',
+      'Del solo danno patrimoniale documentato, essendo escluso il danno non patrimoniale nella responsabilità contrattuale del datore',
+      'Solo se il demansionamento è stato seguito dal licenziamento o dalle dimissioni del lavoratore per giusta causa',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -640,14 +640,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'L’accordo individuale di modifica delle mansioni in pejus (art. 2103, comma 6, c.c.):',
     opzioni: [
-      'È vietato',
-      'È consentito nelle sedi protette, nell’interesse del lavoratore alla conservazione dell’occupazione, all’acquisizione di diversa professionalità o al miglioramento delle condizioni di vita',
-      'È libero e informale',
-      'Richiede l’autorizzazione dell’Ispettorato',
+      'È consentito in qualsiasi forma, anche orale, purché il lavoratore riceva un’indennità pari alla differenza retributiva di un anno e mantenga la categoria legale',
+      'È consentito nelle sedi protette, nell’interesse del lavoratore a conservare l’occupazione, acquisire una diversa professionalità o migliorare le condizioni di vita',
+      'È consentito solo con l’autorizzazione dell’Ispettorato del lavoro e mai con riduzione della retribuzione o del livello',
+      'È nullo ai sensi dell’ultimo comma dell’art. 2103 c.c., che vieta ogni patto contrario alla disciplina delle mansioni',
     ],
     rispostaCorretta: 1,
     spiegazione:
-      'Il comma 6 dell’art. 2103 c.c. ammette accordi individuali di modifica delle mansioni, della categoria legale, del livello e della relativa retribuzione, purché stipulati nelle sedi protette e nell’interesse del lavoratore alla conservazione dell’occupazione, all’acquisizione di una diversa professionalità o al miglioramento delle condizioni di vita. Il lavoratore può farsi assistere da un rappresentante sindacale o da un avvocato.',
+      'Il comma 6 dell’art. 2103 c.c. ammette accordi individuali di modifica delle mansioni, della categoria legale, del livello e della relativa retribuzione, purché stipulati nelle sedi protette dell’art. 2113, ultimo comma, o davanti alle commissioni di certificazione, e nell’interesse del lavoratore alla conservazione dell’occupazione, all’acquisizione di una diversa professionalità o al miglioramento delle condizioni di vita. Il lavoratore può farsi assistere da un rappresentante sindacale, da un avvocato o da un consulente del lavoro. Il divieto di patti contrari dell’ultimo comma fa salvi proprio questi accordi.',
   },
   {
     id: 'lav-l2-041',
@@ -656,14 +656,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il patto di prova apposto a un contratto a termine:',
     opzioni: [
-      'Dura sempre sei mesi',
-      'Non incontra limiti',
-      'Deve essere proporzionato alla durata del contratto e alle mansioni, secondo la disciplina introdotta dal d.lgs. n. 104/2022',
-      'È vietato',
+      'Dura al massimo sei mesi, come nel rapporto a tempo indeterminato, salva la durata inferiore prevista dal contratto collettivo',
+      'È proporzionato alla durata: un giorno di effettiva prestazione ogni trenta di calendario, con un minimo di cinque giorni e un massimo di sessanta',
+      'È proporzionato alla durata: un giorno di effettiva prestazione ogni quindici di calendario, con un minimo di due giorni e massimi di quindici o trenta',
+      'È vietato nei contratti di durata non superiore a sei mesi e può essere ripetuto in caso di rinnovo per le stesse mansioni',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'Il d.lgs. n. 104/2022, attuativo della direttiva sulle condizioni di lavoro trasparenti e prevedibili, ha stabilito che nel rapporto a termine la durata della prova sia stabilita in misura proporzionale alla durata del contratto e alle mansioni, e che in caso di rinnovo per le stesse mansioni non possa essere apposto un nuovo periodo di prova.',
+      'L’art. 7, comma 2, del d.lgs. n. 104/2022 stabilisce che nel rapporto a termine la prova sia proporzionata alla durata del contratto e alle mansioni. Il collegato lavoro (l. n. 203/2024), in vigore dal 12 gennaio 2025, ne ha fissato la misura: salve le disposizioni più favorevoli dei contratti collettivi, un giorno di effettiva prestazione ogni quindici giorni di calendario dall’inizio del rapporto, non meno di due giorni e non più di quindici per i contratti fino a sei mesi e di trenta per quelli da sei a dodici mesi. In caso di rinnovo per le stesse mansioni non può essere previsto un nuovo periodo di prova.',
   },
   {
     id: 'lav-l2-042',
@@ -672,14 +672,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Gli obblighi informativi verso il lavoratore, dopo il d.lgs. n. 104/2022:',
     opzioni: [
-      'Sono adempiuti con la sola busta paga',
-      'Sono facoltativi',
-      'Riguardano solo la retribuzione',
-      'Comprendono un ampio novero di informazioni sulle condizioni di lavoro, da fornire per iscritto entro termini determinati, inclusi i sistemi decisionali automatizzati impiegati per la gestione del rapporto',
+      'Si esauriscono nella consegna della busta paga e di copia del contratto collettivo applicato, da effettuare entro sei mesi dall’inizio del rapporto di lavoro',
+      'Sono facoltativi e possono essere adempiuti oralmente, salvo richiesta scritta del lavoratore entro il primo mese di lavoro',
+      'Riguardano solo retribuzione e orario, mentre i sistemi automatizzati sono oggetto della sola informativa sulla privacy',
+      'Riguardano molti aspetti del rapporto, da comunicare per iscritto entro termini precisi, compreso l’uso di sistemi decisionali o di monitoraggio automatizzati',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'Il decreto ha ampliato il contenuto dell’informativa dovuta al lavoratore, imponendo l’indicazione di elementi quali durata della prova, formazione, ferie, procedure di licenziamento, orario e sua prevedibilità. L’art. 1-bis impone inoltre un’informativa specifica sull’utilizzo di sistemi decisionali o di monitoraggio automatizzati, con previo confronto sindacale.',
+      'Il decreto ha ampliato il contenuto dell’informativa dovuta al lavoratore (art. 1 del d.lgs. n. 152/1997), imponendo l’indicazione di elementi quali durata della prova, formazione, ferie, procedure di licenziamento, orario e sua prevedibilità. L’art. 1-bis del d.lgs. n. 152/1997 impone inoltre un’informativa specifica sull’uso di sistemi decisionali o di monitoraggio integralmente automatizzati (così dopo il d.l. n. 48/2023), da fornire anche alle rappresentanze sindacali.',
   },
   {
     id: 'lav-l2-043',
@@ -689,13 +689,13 @@ export const lavoroL2: QuizQuestion[] = [
       'La retribuzione del lavoratore va corrisposta:',
     opzioni: [
       'Con strumenti di pagamento tracciabili, essendo vietato il pagamento in contanti della retribuzione',
-      'Solo tramite assegno circolare',
-      'Con cadenza esclusivamente mensile',
-      'Anche in contanti, senza limiti',
+      'Anche in contanti, purché il lavoratore sottoscriva la busta paga, che vale come quietanza dell’avvenuto pagamento',
+      'Solo mediante bonifico sul conto corrente del lavoratore, essendo vietati anche l’assegno e le carte prepagate',
+      'In contanti fino alla soglia antiriciclaggio e con strumenti tracciabili oltre tale soglia',
     ],
     rispostaCorretta: 0,
     spiegazione:
-      'La l. n. 205/2017 ha vietato il pagamento della retribuzione in contanti, imponendo l’uso di strumenti tracciabili quali bonifico, strumenti di pagamento elettronico o assegno, con sanzione amministrativa a carico del datore. La firma della busta paga non costituisce prova dell’avvenuto pagamento.',
+      'La l. n. 205/2017 (art. 1, commi 910 ss.) ha vietato dal 1° luglio 2018 il pagamento della retribuzione in contanti, imponendo l’uso di strumenti tracciabili quali bonifico, strumenti di pagamento elettronico o assegno, con sanzione amministrativa a carico del datore. La firma della busta paga non costituisce prova dell’avvenuto pagamento. Il divieto non riguarda i rapporti con le pubbliche amministrazioni e il lavoro domestico.',
   },
   {
     id: 'lav-l2-044',
@@ -704,10 +704,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il principio di onnicomprensività della retribuzione:',
     opzioni: [
-      'È un principio generale inderogabile',
-      'Non ha valore di regola generale: la base di calcolo degli istituti indiretti e differiti è quella individuata dalla legge o dalla contrattazione collettiva',
-      'Impone di includere ogni emolumento in ogni istituto',
-      'Vale solo per il TFR',
+      'È un principio generale inderogabile, per cui ogni emolumento corrisposto con continuità entra nella base di calcolo di tutti gli istituti',
+      'Non è una regola generale: la base di calcolo di ciascun istituto indiretto o differito è fissata dalla legge o dal contratto collettivo',
+      'Vale soltanto per il TFR, per il quale la legge esclude dalla base di calcolo ogni emolumento diverso dalla paga base',
+      'È stato introdotto dal d.lgs. n. 66/2003 per il calcolo della retribuzione delle ferie, che deve comprendere ogni elemento',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -718,16 +718,16 @@ export const lavoroL2: QuizQuestion[] = [
     materia: 'Diritto del lavoro',
     difficolta: 2,
     domanda:
-      'I riders e i lavoratori delle piattaforme digitali:',
+      'Dopo le riforme del 2026, i rider e gli altri lavoratori delle piattaforme digitali:',
     opzioni: [
-      'Non godono di alcuna tutela',
-      'Sono sempre lavoratori autonomi puri',
-      'Se etero-organizzati sono soggetti alla disciplina del lavoro subordinato; ai collaboratori autonomi si applicano comunque le tutele minime del capo V-bis del d.lgs. n. 81/2015',
-      'Sono sempre lavoratori subordinati',
+      'Sono lavoratori autonomi ai quali spettano soltanto le tutele minime del capo V-bis del d.lgs. n. 81/2015, introdotto dal d.l. n. 101/2019',
+      'Sono sempre lavoratori subordinati, per effetto di una presunzione assoluta che la piattaforma non può superare con la prova contraria',
+      'Beneficiano di presunzioni legali relative di subordinazione: per i rider dal d.l. n. 62/2026, per il lavoro su piattaforma dal d.lgs. n. 208/2026',
+      'Sono subordinati solo se il giudice accerta in concreto l’etero-direzione dell’art. 2094 c.c., senza alcuna presunzione legale a loro favore',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'Il d.l. n. 101/2019 ha inciso sull’art. 2 e ha introdotto il capo V-bis del d.lgs. n. 81/2015, che detta livelli minimi di tutela per i lavoratori autonomi delle piattaforme: forma scritta e informativa, divieto di retribuzione a cottimo, copertura INAIL, tutela contro la discriminazione algoritmica. La Cassazione, con la sent. n. 1663/2020, ha ricondotto i riders di quel caso all’art. 2.',
+      'Il d.l. n. 101/2019 ha inciso sull’art. 2 e ha introdotto il capo V-bis del d.lgs. n. 81/2015, con tutele minime per i rider autonomi (forma scritta e informativa, compenso non legato alle sole consegne in mancanza di contratti collettivi, copertura INAIL, tutela antidiscriminatoria); la Cassazione, con la sent. n. 1663/2020, ha ricondotto i rider di quel caso all’art. 2. Nel 2026 il quadro è cambiato: l’art. 12 del d.l. n. 62/2026, conv. dalla l. n. 112/2026, ha introdotto per i rider una presunzione relativa di subordinazione quando la piattaforma organizza e controlla il lavoro con strumenti digitali; il d.lgs. n. 208/2026, che recepisce la direttiva (UE) 2024/2831 ed è in vigore dal 2 dicembre 2026, prevede all’art. 5 una presunzione legale di subordinazione per il lavoro mediante piattaforme, superabile con la prova contraria; per i rapporti in corso vale solo per il periodo successivo all’entrata in vigore.',
   },
   {
     id: 'lav-l2-046',
@@ -736,10 +736,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il lavoro autonomo non imprenditoriale gode, ai sensi della l. n. 81/2017:',
     opzioni: [
-      'Della disciplina integrale del lavoro subordinato',
-      'Solo di agevolazioni fiscali',
-      'Di nessuna tutela specifica',
-      'Di tutele contro le clausole e le condotte abusive, dei termini di pagamento della disciplina sui ritardi, e di alcune tutele in caso di gravidanza, malattia e infortunio',
+      'Della disciplina integrale del lavoro subordinato, quando la collaborazione con lo stesso committente si protrae per più di sei mesi nell’arco di un anno',
+      'Delle sole agevolazioni fiscali del regime forfettario e della deducibilità integrale delle spese di formazione professionale',
+      'Di un compenso minimo orario fissato per legge e del diritto alla reintegrazione nel rapporto in caso di recesso del committente senza congruo preavviso',
+      'Di tutele contro clausole e condotte abusive del committente, della disciplina sui ritardi di pagamento e di tutele in caso di gravidanza, malattia e infortunio',
     ],
     rispostaCorretta: 3,
     spiegazione:
@@ -753,9 +753,9 @@ export const lavoroL2: QuizQuestion[] = [
       'Il licenziamento ritorsivo:',
     opzioni: [
       'È nullo per illiceità del motivo, che deve essere unico e determinante, con onere della prova a carico del lavoratore',
-      'Comporta la sola indennità risarcitoria',
-      'È valido se accompagnato da un motivo formale legittimo',
-      'È una specie di licenziamento per giusta causa',
+      'È nullo anche se concorre con una giusta causa effettiva, perché basta che l’intento ritorsivo abbia avuto un qualche peso',
+      'È annullabile e dà diritto alla sola indennità risarcitoria, a meno che il datore occupi più di quindici dipendenti',
+      'È nullo per motivo illecito, ma l’onere di provare l’assenza di intento ritorsivo grava sempre sul datore di lavoro',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -766,16 +766,16 @@ export const lavoroL2: QuizQuestion[] = [
     materia: 'Diritto del lavoro',
     difficolta: 2,
     domanda:
-      'La rinuncia del lavoratore al termine di decadenza per impugnare il licenziamento:',
+      'Nel processo, la decadenza dall’impugnazione del licenziamento prevista dall’art. 6 della l. n. 604/1966:',
     opzioni: [
-      'È valida se anteriore alla scadenza',
-      'È inefficace se preventiva, potendo la decadenza essere oggetto di rinuncia solo dopo che si è verificata',
-      'È sempre nulla',
-      'Richiede la forma dell’atto pubblico',
+      'È rilevata d’ufficio dal giudice in ogni stato e grado, perché tutela l’interesse pubblico alla certezza dei rapporti',
+      'Va eccepita dal datore convenuto nella memoria di costituzione, perché non è rilevabile d’ufficio dal giudice',
+      'Può essere eccepita dal datore per la prima volta anche in appello, trattandosi di eccezione in senso lato',
+      'Opera solo se il datore l’ha indicata nella lettera di licenziamento, avvertendo il lavoratore del termine',
     ],
     rispostaCorretta: 1,
     spiegazione:
-      'La decadenza è posta a tutela di un interesse generale alla certezza dei rapporti: la rinuncia preventiva sarebbe elusiva della funzione dell’istituto. È invece ammissibile la rinuncia successiva, quando la decadenza si sia già verificata e il datore vi abbia interesse, con i limiti che l’art. 2113 c.c. pone alle rinunce su diritti indisponibili.',
+      'La decadenza dell’art. 6 della l. n. 604/1966 non riguarda materia sottratta alla disponibilità delle parti: per l’art. 2969 c.c. non può quindi essere rilevata d’ufficio, e il datore deve sollevarla come eccezione in senso stretto nella memoria di costituzione (art. 416 c.p.c.), a pena di preclusione; per la stessa ragione può rinunciarvi, anche non eccependola. La legge non impone al datore di avvertire il lavoratore del termine, che decorre dalla ricezione della comunicazione del licenziamento.',
   },
   {
     id: 'lav-l2-049',
@@ -784,10 +784,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La revoca del licenziamento, se effettuata entro quindici giorni dalla comunicazione dell’impugnazione:',
     opzioni: [
-      'È inefficace',
-      'Non produce effetti senza il consenso del lavoratore',
-      'Comporta il ripristino del rapporto senza soluzione di continuità, con diritto alla retribuzione maturata nel periodo, e non si applicano i regimi sanzionatori',
-      'Comporta comunque la reintegrazione con risarcimento',
+      'Non produce effetti senza l’accettazione espressa del lavoratore, che può preferire la prosecuzione del giudizio',
+      'Ripristina il rapporto senza soluzione di continuità, ma il lavoratore conserva il diritto all’indennità risarcitoria di legge',
+      'Ripristina il rapporto senza soluzione di continuità, con diritto alla retribuzione del periodo, ed esclude i regimi sanzionatori',
+      'Ripristina il rapporto solo dalla data della revoca, senza retribuzione per il periodo intercorso dal licenziamento',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -800,14 +800,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'L’aliunde perceptum, nel calcolo del risarcimento da licenziamento illegittimo:',
     opzioni: [
-      'È detraibile solo su richiesta del lavoratore',
-      'Comprende anche la NASpI percepita',
-      'Non è mai detraibile',
+      'È detraibile solo su eccezione del lavoratore e comprende anche l’indennità di disoccupazione NASpI percepita',
+      'Non è mai detraibile, perché il risarcimento per il licenziamento illegittimo ha funzione sanzionatoria',
+      'È detraibile solo nella reintegrazione piena e deve essere provato dal lavoratore con le proprie dichiarazioni dei redditi',
       'È detraibile dal risarcimento nel regime della reintegrazione, ed è onere del datore allegarne e provarne gli elementi',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'Nella tutela reintegratoria attenuata l’art. 18, comma 4, dello Statuto impone la detrazione di quanto il lavoratore ha percepito per lo svolgimento di altre attività lavorative. L’onere di allegazione e prova grava sul datore, pur potendo il giudice esercitare poteri istruttori officiosi. Nella reintegrazione piena il risarcimento non può comunque essere inferiore a cinque mensilità.',
+      'Sia nella reintegrazione piena sia in quella attenuata va detratto quanto il lavoratore ha percepito, nel periodo di estromissione, per lo svolgimento di altre attività lavorative; nella reintegrazione attenuata (art. 18, comma 4, dello Statuto; art. 3, comma 2, del d.lgs. n. 23/2015) si detrae anche quanto avrebbe potuto percepire cercando con diligenza una nuova occupazione, con il tetto di dodici mensilità. Non si detrae l’indennità di disoccupazione, che non deriva da altra attività lavorativa. L’onere di allegazione e prova grava sul datore, pur potendo il giudice esercitare poteri istruttori d’ufficio; nella reintegrazione piena il risarcimento non può comunque essere inferiore a cinque mensilità.',
   },
   {
     id: 'lav-l2-051',
@@ -816,10 +816,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il lavoratore reintegrato può optare per l’indennità sostitutiva della reintegrazione:',
     opzioni: [
-      'Pari a quindici mensilità dell’ultima retribuzione di riferimento per il TFR, richiedibile entro trenta giorni dalla comunicazione del deposito della sentenza o dall’invito del datore a riprendere servizio',
-      'Pari a ventiquattro mensilità',
-      'In qualunque momento, senza limiti',
-      'Pari a sei mensilità, entro sessanta giorni',
+      'Pari a quindici mensilità dell’ultima retribuzione di riferimento per il TFR, da chiedere entro trenta giorni dalla comunicazione del deposito della sentenza o dall’invito a riprendere servizio',
+      'Pari a ventiquattro mensilità dell’ultima retribuzione globale di fatto, da chiedere entro sessanta giorni dal passaggio in giudicato della sentenza di reintegrazione',
+      'Pari a quindici mensilità, soggette a contribuzione previdenziale, da chiedere in qualunque momento, anche dopo l’effettiva ripresa del servizio',
+      'Pari a sei mensilità dell’ultima retribuzione, da chiedere entro trenta giorni, ma solo con il consenso del datore di lavoro',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -832,10 +832,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La procedura di licenziamento collettivo si articola in:',
     opzioni: [
-      'Una sola comunicazione finale',
-      'Una fase sindacale, con comunicazione e possibile esame congiunto, e una eventuale fase amministrativa davanti all’autorità competente',
-      'Un procedimento davanti al giudice',
-      'Un accordo individuale con ciascun lavoratore',
+      'Una sola comunicazione all’Ispettorato, che autorizza i licenziamenti entro trenta giorni previa verifica dei criteri di scelta',
+      'Una fase sindacale di esame congiunto e un’eventuale fase amministrativa in caso di mancato accordo',
+      'Un procedimento davanti al tribunale, che accerta la riduzione di personale e omologa l’elenco dei lavoratori da licenziare',
+      'Una fase sindacale obbligatoriamente conclusa da accordo, in mancanza del quale i licenziamenti non possono essere intimati',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -848,14 +848,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La violazione dei criteri di scelta nel licenziamento collettivo comporta, per i rapporti soggetti all’art. 18 dello Statuto:',
     opzioni: [
-      'La conversione in licenziamento individuale',
-      'La sola indennità risarcitoria',
-      'La reintegrazione con risarcimento nei limiti delle dodici mensilità',
-      'La nullità dell’intera procedura',
+      'La sola indennità risarcitoria fra dodici e ventiquattro mensilità, come per i vizi della procedura',
+      'La reintegrazione con risarcimento non inferiore a cinque mensilità, come per i licenziamenti nulli',
+      'La reintegrazione attenuata dell’art. 18, comma 4, con un’indennità risarcitoria non superiore a dodici mensilità',
+      'La nullità dell’intera procedura e la reintegrazione di tutti i lavoratori licenziati, anche se scelti correttamente',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'L’art. 5, comma 3, della l. n. 223/1991, come modificato dalla l. n. 92/2012, distingue: il licenziamento intimato senza forma scritta è inefficace con reintegrazione piena; la violazione dei criteri di scelta comporta la reintegrazione attenuata; la violazione delle procedure dà luogo alla sola tutela indennitaria. Nel regime del d.lgs. n. 23/2015 anche la violazione dei criteri è sanzionata in via indennitaria.',
+      'L’art. 5, comma 3, della l. n. 223/1991, come modificato dalla l. n. 92/2012, distingue: il licenziamento intimato senza forma scritta è inefficace con reintegrazione piena; la violazione dei criteri di scelta comporta la reintegrazione attenuata; la violazione delle procedure dà luogo alla sola tutela indennitaria. Nel regime del d.lgs. n. 23/2015 (art. 10) anche la violazione dei criteri è sanzionata in via indennitaria, scelta che la Corte costituzionale (sent. n. 7/2024) ha ritenuto non illegittima.',
   },
   {
     id: 'lav-l2-054',
@@ -864,14 +864,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il collocamento obbligatorio, in caso di mancata assunzione, consente:',
     opzioni: [
-      'Nessun rimedio giurisdizionale',
-      'La sola richiesta di risarcimento',
-      'La sola sanzione amministrativa',
+      'Al lavoratore il solo risarcimento del danno da ritardata assunzione, perché il giudice non può costituire coattivamente il rapporto',
+      'La sola sanzione amministrativa irrogata dall’Ispettorato, senza alcuna azione individuale del lavoratore avviato',
+      'Al servizio per l’impiego di assumere il lavoratore in luogo del datore, addebitandogli il costo della retribuzione',
       'Al lavoratore avente diritto di agire per l’accertamento del proprio diritto all’assunzione, con sentenza costitutiva del rapporto',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'La giurisprudenza riconosce al soggetto avente diritto all’assunzione obbligatoria un’azione volta a ottenere una pronuncia costitutiva del rapporto ai sensi dell’art. 2932 c.c., oltre al risarcimento del danno da ritardata assunzione. Restano ferme le sanzioni amministrative previste dalla l. n. 68/1999 a carico del datore inadempiente.',
+      'La giurisprudenza riconosce al soggetto avente diritto all’assunzione obbligatoria un’azione volta a ottenere una pronuncia costitutiva del rapporto ai sensi dell’art. 2932 c.c. (di recente Cass. n. 5048/2024), oltre al risarcimento del danno da ritardata assunzione. Restano ferme le sanzioni amministrative previste dalla l. n. 68/1999 a carico del datore inadempiente.',
   },
   {
     id: 'lav-l2-055',
@@ -881,9 +881,9 @@ export const lavoroL2: QuizQuestion[] = [
       'Il lavoratore che rifiuti la prestazione per inadempimento del datore agli obblighi di sicurezza:',
     opzioni: [
       'Può legittimamente astenersi invocando l’eccezione di inadempimento, purché il rifiuto sia proporzionato e conforme a buona fede',
-      'Deve comunque prestare l’attività e agire in giudizio',
-      'Perde il diritto alla retribuzione in ogni caso',
-      'Commette sempre inadempimento',
+      'Deve comunque prestare l’attività e può solo agire in giudizio, perché l’art. 1460 c.c. non si applica al rapporto di lavoro',
+      'Può astenersi, ma perde in ogni caso il diritto alla retribuzione per tutto il periodo di astensione, anche se il rifiuto è legittimo',
+      'Può astenersi solo dopo aver ottenuto un provvedimento d’urgenza del giudice che accerti l’inadempimento del datore',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -896,14 +896,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il diritto alla disconnessione:',
     opzioni: [
-      'Non è previsto dall’ordinamento',
-      'È riconosciuto nel lavoro agile, dovendo l’accordo individuare le misure tecniche e organizzative che assicurano la disconnessione dalle strumentazioni di lavoro',
-      'Si applica solo ai dirigenti',
-      'Vieta ogni comunicazione aziendale',
+      'È riconosciuto a tutti i lavoratori subordinati da una norma generale del d.lgs. n. 66/2003, che vieta ogni contatto aziendale dopo le diciotto',
+      'È previsto nel lavoro agile: l’accordo individua le misure tecniche e organizzative per la disconnessione dalle strumentazioni di lavoro',
+      'È riservato ai dirigenti, che possono rifiutare le comunicazioni fuori orario in base al contratto collettivo di categoria',
+      'È previsto nel lavoro agile, ma vieta al datore qualsiasi comunicazione con il lavoratore durante la giornata lavorativa',
     ],
     rispostaCorretta: 1,
     spiegazione:
-      'L’art. 19 della l. n. 81/2017, integrato dalle successive modifiche, impone che l’accordo di lavoro agile individui i tempi di riposo e le misure tecniche e organizzative necessarie ad assicurare la disconnessione del lavoratore dalle strumentazioni tecnologiche. Il diritto è funzionale al rispetto dei limiti di durata dell’orario e alla tutela della salute.',
+      'L’art. 19 della l. n. 81/2017 impone che l’accordo di lavoro agile individui i tempi di riposo del lavoratore e le misure tecniche e organizzative necessarie ad assicurarne la disconnessione dalle strumentazioni tecnologiche; il Protocollo nazionale sul lavoro agile del 7 dicembre 2021 ne ha precisato i contenuti. Il diritto è funzionale al rispetto dei limiti di durata dell’orario e alla tutela della salute; non esiste una norma generale per tutti i lavoratori subordinati.',
   },
   {
     id: 'lav-l2-057',
@@ -912,14 +912,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il congedo di paternità obbligatorio:',
     opzioni: [
-      'Spetta solo se la madre vi rinuncia',
-      'Non esiste',
-      'È riconosciuto per un periodo determinato dalla legge, fruibile nei mesi intorno alla nascita, ed è autonomo rispetto al congedo della madre',
-      'Coincide con il congedo di maternità',
+      'Dura tre mesi e spetta al padre solo in alternativa alla madre, quando questa rinuncia al proprio congedo di maternità',
+      'Dura dieci giorni lavorativi, ma è facoltativo e spetta solo se la madre è a sua volta lavoratrice dipendente',
+      'Dura dieci giorni lavorativi, fruibili dai due mesi precedenti ai cinque successivi al parto, ed è autonomo rispetto al congedo della madre',
+      'Dura un mese, da fruire entro i primi tre mesi di vita del bambino, con un’indennità pari al trenta per cento della retribuzione media giornaliera',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'Il d.lgs. n. 105/2022, attuativo della direttiva sull’equilibrio fra attività professionale e vita familiare, ha reso strutturale il congedo obbligatorio del padre lavoratore, fruibile nei mesi che precedono e seguono la nascita e indipendente dal diritto della madre. Il decreto ha inoltre potenziato i congedi parentali e le tutele contro le discriminazioni legate alla genitorialità.',
+      'Il d.lgs. n. 105/2022, attuativo della direttiva (UE) 2019/1158, ha introdotto l’art. 27-bis nel d.lgs. n. 151/2001: congedo obbligatorio di dieci giorni lavorativi (venti in caso di parto plurimo), fruibili anche in modo non continuativo dai due mesi precedenti ai cinque successivi al parto, indennizzati al cento per cento e indipendenti dal congedo della madre. La Corte costituzionale (sent. n. 115/2025) lo ha esteso alla madre intenzionale nelle coppie di donne risultanti genitori nei registri dello stato civile. Va distinto dal congedo di paternità alternativo dell’art. 28 (morte, grave infermità o abbandono della madre).',
   },
   {
     id: 'lav-l2-058',
@@ -928,10 +928,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La certificazione dei contratti di lavoro:',
     opzioni: [
-      'È obbligatoria per tutti i contratti',
-      'È rilasciata dall’INPS',
-      'Rende incontestabile la qualificazione del rapporto',
-      'Ha efficacia giuridica fino a sentenza di merito, e l’impugnazione presuppone il previo tentativo obbligatorio di conciliazione davanti alla commissione che ha certificato',
+      'È obbligatoria per i contratti di collaborazione coordinata e continuativa, che in mancanza di certificazione si presumono subordinati fino a prova contraria',
+      'È rilasciata dall’INPS e rende incontestabile la qualificazione del rapporto anche da parte degli enti previdenziali',
+      'Rende incontestabile la qualificazione del rapporto fra le parti, che possono impugnarla soltanto per vizi del consenso entro sei mesi dalla certificazione',
+      'Produce effetti anche verso i terzi fino alla sentenza di merito; il ricorso richiede il previo tentativo di conciliazione davanti alla commissione',
     ],
     rispostaCorretta: 3,
     spiegazione:
@@ -944,10 +944,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Il lavoratore che agisce per differenze retributive deve:',
     opzioni: [
-      'Allegare e provare i fatti costitutivi del proprio diritto, fra cui lo svolgimento delle mansioni e la corretta qualificazione contrattuale invocata',
-      'Limitarsi a produrre le buste paga',
-      'Attendere l’accertamento dell’Ispettorato del lavoro',
-      'Provare solo l’esistenza del rapporto',
+      'Provare i fatti costitutivi del diritto, fra cui le mansioni svolte e i presupposti dell’inquadramento rivendicato',
+      'Limitarsi a produrre le buste paga, perché spetta al datore provare di aver corrisposto il trattamento dovuto per l’inquadramento',
+      'Provare solo l’esistenza del rapporto, perché l’inquadramento superiore si presume dalla durata del servizio prestato',
+      'Ottenere prima l’accertamento ispettivo delle mansioni, che costituisce condizione di procedibilità della domanda giudiziale',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -960,14 +960,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'Le somme dovute al lavoratore, in caso di ritardo:',
     opzioni: [
-      'Producono i soli interessi legali',
-      'Danno diritto agli interessi e alla rivalutazione monetaria, che il giudice può riconoscere anche d’ufficio',
-      'Non producono alcun accessorio',
-      'Sono rivalutate solo se richiesto in appello',
+      'Producono i soli interessi legali dalla domanda giudiziale, mentre la rivalutazione richiede la prova del maggior danno',
+      'Danno diritto agli interessi e alla rivalutazione monetaria, che il giudice liquida anche senza domanda specifica',
+      'Danno diritto alla rivalutazione monetaria oppure agli interessi, a scelta del lavoratore, ma mai a entrambi',
+      'Sono rivalutate solo se il lavoratore ne fa espressa domanda nel ricorso introduttivo, a pena di decadenza',
     ],
     rispostaCorretta: 1,
     spiegazione:
-      'L’art. 429, comma 3, c.p.c. impone al giudice, nel condannare al pagamento di somme di denaro per crediti di lavoro, di determinare anche gli interessi e il maggior danno da svalutazione monetaria, senza necessità di specifica domanda. I due accessori sono cumulabili, secondo l’orientamento consolidato successivo alla sent. n. 1 del 1986 delle Sezioni Unite.',
+      'L’art. 429, comma 3, c.p.c. impone al giudice, nel condannare al pagamento di somme di denaro per crediti di lavoro, di determinare anche gli interessi e il maggior danno da svalutazione monetaria, senza necessità di specifica domanda e senza che il lavoratore debba provare il maggior danno, come richiederebbe l’art. 1224, comma 2, c.c. Nel lavoro privato i due accessori sono cumulabili; per i crediti dei dipendenti pubblici opera invece il divieto di cumulo dell’art. 22, comma 36, della l. n. 724/1994.',
   },
   {
     id: 'lav-l2-061',
@@ -976,14 +976,14 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La sentenza di primo grado che accoglie la domanda del lavoratore:',
     opzioni: [
-      'È esecutiva solo se munita di formula speciale',
-      'Non è esecutiva fino al passaggio in giudicato',
-      'È provvisoriamente esecutiva, e l’esecuzione può essere sospesa dal giudice d’appello solo per gravi motivi',
-      'È sempre sospesa dall’appello',
+      'È esecutiva solo se il giudice la dichiara tale su istanza del lavoratore, quando ricorrano gravi motivi o il pericolo nel ritardo',
+      'Non è esecutiva fino al passaggio in giudicato, trattandosi di sentenza resa nei confronti del datore',
+      'È provvisoriamente esecutiva, e il giudice d’appello può sospenderla solo se dall’esecuzione possa derivare all’altra parte un gravissimo danno',
+      'È provvisoriamente esecutiva, ma la proposizione dell’appello da parte del datore ne sospende automaticamente l’efficacia fino alla decisione',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'L’art. 431 c.p.c. attribuisce provvisoria esecutività alle sentenze di condanna a favore del lavoratore, eseguibili anche con la sola copia del dispositivo. Il giudice d’appello può disporre la sospensione, con ordinanza non impugnabile, quando dall’esecuzione possa derivare un gravissimo danno, secondo la disciplina dettata dallo stesso articolo.',
+      'L’art. 431 c.p.c. attribuisce provvisoria esecutività alle sentenze di condanna a favore del lavoratore, eseguibili anche con la sola copia del dispositivo. Il giudice d’appello può disporne la sospensione, con ordinanza non impugnabile, solo quando dall’esecuzione possa derivare all’altra parte un gravissimo danno; il criterio meno rigoroso dei «gravi motivi» vale per le sentenze di condanna a favore del datore (art. 431, commi 5 e 6).',
   },
   {
     id: 'lav-l2-062',
@@ -992,10 +992,10 @@ export const lavoroL2: QuizQuestion[] = [
     domanda:
       'La conciliazione in sede sindacale:',
     opzioni: [
-      'Richiede l’omologazione del tribunale',
-      'È riservata al pubblico impiego',
-      'È inefficace',
-      'È una delle sedi protette che rendono definitive le rinunce e transazioni del lavoratore, purché sia effettiva l’assistenza sindacale',
+      'Richiede l’omologazione del tribunale per rendere inoppugnabili le rinunce del lavoratore, come la conciliazione giudiziale',
+      'Produce effetti solo nel pubblico impiego, mentre nel lavoro privato le rinunce restano impugnabili entro sei mesi',
+      'Rende definitive le rinunce anche se il sindacalista è stato scelto dal datore, purché il verbale sia sottoscritto',
+      'È una sede protetta che rende inoppugnabili rinunce e transazioni, purché l’assistenza del sindacalista sia effettiva',
     ],
     rispostaCorretta: 3,
     spiegazione:
