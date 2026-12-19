@@ -4,7 +4,7 @@ Revisione secondo `ISTRUZIONI.md`, a blocchi di circa 20 domande, con il
 file attuale al 17-18 dicembre 2026. Nessun `id`, `materia` o `difficolta`
 è cambiato.
 
-Stato: blocchi 1-4 (001-080) fatti.
+Stato: blocchi 1-5 (001-100) fatti.
 
 Verifiche sul web con WebSearch; WebFetch non raggiunge brocardi.it,
 miolegale.it né avvocatoandreani.it dalla rete della sessione, quindi per
@@ -29,6 +29,7 @@ concordi.
 | prp-l4-065 | La risposta esatta trattava i messaggi già scambiati e conservati come prova documentale «trattandosi di comunicazioni ormai concluse»: la Corte costituzionale li qualifica corrispondenza tutelata dall’art. 15 Cost., da acquisire con le forme del sequestro | Domanda ancorata alla sentenza; risposta esatta: corrispondenza, sequestro ex art. 254, non intercettazione; la tesi del documento privo di tutela dopo la lettura è diventata un distrattore | Corte cost. 170/2023 |
 | prp-l4-067 | La risposta esatta e la spiegazione descrivevano l’obbligo di rinnovazione senza il limite introdotto dal d.lgs. 150/2022 (prove assunte in dibattimento o con l’integrazione probatoria nell’abbreviato) | Risposta e spiegazione con il testo vigente e con il limite dell’art. 593, c. 2 (l. 114/2024) all’appello del PM | art. 603, c. 3-bis, c.p.p. (d.lgs. 150/2022); allineata a prp-l3-067 |
 | prp-l4-071 | La chiave imponeva la rinnovazione in ogni abbreviato, citando le Sezioni Unite Patalano: dopo il d.lgs. 150/2022 l’obbligo riguarda solo le prove dichiarative assunte con l’integrazione probatoria | Domanda precisata (abbreviato non condizionato, reato estraneo all’art. 550, dichiarazioni delle indagini); chiave riscritta nella stessa posizione: nessun obbligo di rinnovazione, motivazione rafforzata; la regola Patalano è diventata un distrattore | art. 603, c. 3-bis, c.p.p. (d.lgs. 150/2022); Corte cost. 320/2007; allineata a prp-l3-067 |
+| prp-l4-085, 087, 091 | Il giudicato cautelare era descritto come preclusione sul «dedotto e deducibile» (in 087 era la chiave). Per l’orientamento consolidato delle Sezioni Unite la preclusione copre le sole questioni dedotte, anche implicitamente, e decise | 087: chiave riscritta nella stessa posizione (dedotto sì, deducibile no), la vecchia regola è diventata un distrattore; 085: risposta esatta senza il «deducibile», che è diventato un distrattore; 091: spiegazione corretta | Cass. SU 8 luglio 1994, Buffa, e giurisprudenza successiva (contributo di R. Criscuolo su giudicato e giudicando cautelare, journals.uniurb.it) |
 
 ## Precisazioni minori (chiave giusta, testo migliorabile)
 
@@ -54,6 +55,10 @@ concordi.
 | prp-l4-055, 056 | Spiegazioni con le Sezioni Unite del 2024 (Giorgi e Gjuzi), l’art. 234-bis c.p.p. e la sentenza della Corte di giustizia del 30 aprile 2024 (C-670/22) sull’autorità di emissione | Cass. SU 2024; CGUE C-670/22 |
 | prp-l4-061, 063 | 061: spiegazione con l’art. 14, par. 7, della direttiva 2014/41/UE come letto dalla Corte di giustizia; 063: spiegazione con l’art. 4 d.lgs. 108/2017 e i casi in cui serve il giudice | CGUE C-670/22; d.lgs. 108/2017 |
 | prp-l4-068, 075, 079, 080 | Spiegazioni con la l. 103/2017 (068), le Sezioni Unite Pavan sul perito (075), le ipotesi alternative solo congetturali (079), le Sezioni Unite Troise sulla riforma in assoluzione (080) | Cass. SU 2019, Pavan; Cass. SU 2018, Troise |
+| prp-l4-082 | Spiegazione con l’art. 273, c. 1-bis, che richiama l’art. 192, cc. 3 e 4, ma non il comma 2 | art. 273 c.p.p. |
+| prp-l4-094, 095, 097, 099 | Spiegazioni con Corte cost. 200/2016 e il caso Zolotukhin (094), la riapertura delle indagini ex art. 414 (095), l’ambito dell’art. 4 Prot. 7 CEDU e dell’art. 11 c.p. (097), la revoca della sentenza di non luogo a procedere e l’effetto preclusivo del patteggiamento (099) | artt. 414, 434 e 649 c.p.p. |
+| prp-l4-096 | Spiegazione con i limiti della preclusione affermata dalle Sezioni Unite Donati (stessa sede giudiziaria, stesso ufficio del PM) e con la formula di non doversi procedere | Cass. SU 2005, Donati |
+| prp-l4-100 | La risposta esatta parlava di «sentenza più favorevole»: l’art. 669, c. 1, indica la sentenza con la condanna meno grave | art. 669 c.p.p. |
 
 ## Domande dubbie lasciate com’erano
 
