@@ -19,10 +19,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Secondo l’art. 2082 c.c., è imprenditore chi esercita:',
     opzioni: [
-      'Qualsiasi attività lavorativa retribuita, anche occasionale',
+      'Abitualmente un’attività di lavoro autonomo prevalentemente personale, anche se priva di organizzazione',
       'Professionalmente un’attività economica organizzata al fine della produzione o dello scambio di beni o servizi',
-      'Un’attività commerciale iscritta nel registro delle imprese, a prescindere dall’organizzazione',
-      'Un’attività di lavoro autonomo con almeno un dipendente',
+      'Un’attività commerciale iscritta nel registro delle imprese, a prescindere dall’organizzazione e dall’abitualità',
+      'Professionalmente un’attività organizzata, purché a scopo di lucro soggettivo e iscritta nel registro delle imprese',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -35,14 +35,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Chi è il piccolo imprenditore ai sensi dell’art. 2083 c.c.?',
     opzioni: [
-      'Chi ha meno di dieci dipendenti',
-      'Chi realizza un fatturato annuo inferiore a 200.000 euro',
+      'Chi nei tre esercizi precedenti ha avuto un attivo non superiore a 300.000 euro e ricavi fino a 200.000 euro',
+      'Chi esercita un’attività organizzata prevalentemente con capitale proprio, senza ricorso al credito di terzi',
       'Chi esercita un’attività professionale organizzata prevalentemente con il lavoro proprio e dei componenti della famiglia',
-      'Chi non è iscritto nel registro delle imprese',
+      'Chi esercita un’attività professionale non iscritta nel registro delle imprese e priva di lavoratori dipendenti',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'L’art. 2083 c.c. indica coltivatori diretti, artigiani, piccoli commercianti e chiunque eserciti un’attività professionale organizzata prevalentemente con il lavoro proprio e dei componenti della famiglia. Il criterio è qualitativo: la prevalenza del lavoro personale sul capitale investito e sul lavoro altrui. I limiti quantitativi rilevano su un piano diverso, quello dell’accesso alla liquidazione giudiziale.',
+      'L’art. 2083 c.c. indica coltivatori diretti, artigiani, piccoli commercianti e chiunque eserciti un’attività professionale organizzata prevalentemente con il lavoro proprio e dei componenti della famiglia. Il criterio è qualitativo: la prevalenza del lavoro personale sul capitale investito e sul lavoro altrui. I limiti quantitativi (attivo, ricavi, debiti) definiscono un’altra figura, l’«impresa minore» dell’art. 2, comma 1, lett. d), del Codice della crisi, e rilevano per l’accesso alla liquidazione giudiziale.',
   },
   {
     id: 'comm-l1-003',
@@ -51,9 +51,9 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'L’imprenditore agricolo, dopo la riforma del d.lgs. n. 228/2001, è definito dall’art. 2135 c.c. come chi esercita:',
     opzioni: [
-      'Qualsiasi attività svolta in un fondo rustico di sua proprietà',
-      'Attività di trasformazione di prodotti agricoli acquistati da terzi',
-      'La sola coltivazione del fondo, con esclusione dell’allevamento',
+      'Coltivazione del fondo e allevamento, purché svolti su un fondo rustico di proprietà dell’imprenditore',
+      'Coltivazione, allevamento e trasformazione di prodotti agricoli acquistati in prevalenza da terzi',
+      'Coltivazione del fondo e selvicoltura, escluso l’allevamento',
       'Coltivazione del fondo, selvicoltura, allevamento di animali e attività connesse',
     ],
     rispostaCorretta: 3,
@@ -68,9 +68,9 @@ export const commercialeL1: QuizQuestion[] = [
       'Che efficacia ha l’iscrizione nella sezione ordinaria del registro delle imprese?',
     opzioni: [
       'Dichiarativa: i fatti iscritti sono opponibili ai terzi, quelli non iscritti no, salvo prova della conoscenza effettiva',
-      'Di mera pubblicità notizia, priva di effetti verso i terzi',
-      'Sanante di eventuali vizi dell’atto iscritto',
-      'Costitutiva per ogni tipo di impresa',
+      'Di pubblicità notizia: i fatti iscritti diventano conoscibili, ma l’opponibilità ai terzi non dipende dall’iscrizione',
+      'Sanante in via generale: dopo l’iscrizione i vizi dell’atto iscritto non possono più essere fatti valere da nessuno',
+      'Costitutiva per ogni impresa: chi esercita un’attività commerciale acquista la qualità di imprenditore con l’iscrizione',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -83,10 +83,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Per quali soggetti l’iscrizione nel registro delle imprese ha efficacia costitutiva?',
     opzioni: [
-      'Per tutti gli imprenditori commerciali',
+      'Per tutti gli imprenditori commerciali, che ne acquistano la qualità',
       'Per le società di capitali, che acquistano la personalità giuridica con l’iscrizione',
-      'Per gli imprenditori agricoli',
-      'Per le società semplici',
+      'Per le società di persone regolari, che con l’iscrizione ottengono l’autonomia patrimoniale perfetta',
+      'Per le società semplici, che con l’iscrizione nella sezione speciale diventano persone giuridiche',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -115,14 +115,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'L’institore è:',
     opzioni: [
-      'Il revisore legale dei conti della società',
-      'Il liquidatore nominato dal tribunale',
-      'Il socio accomandante che partecipa alla gestione',
-      'Colui che è preposto dal titolare all’esercizio dell’impresa o di una sua sede o ramo',
+      'Colui che, senza essere preposto all’impresa, ha il potere continuativo di compiere atti a essa pertinenti',
+      'Il commesso cui l’imprenditore affida singole operazioni, con i soli poteri che esse ordinariamente comportano',
+      'Il socio accomandante autorizzato a compiere singoli affari per la società in forza di una procura speciale',
+      'Colui che è preposto dal titolare all’esercizio dell’impresa, di una sede secondaria o di un ramo particolare',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'L’art. 2203 c.c. definisce institore chi è preposto dal titolare all’esercizio dell’impresa, di una sede secondaria o di un ramo particolare. Può compiere tutti gli atti pertinenti all’esercizio dell’impresa, salvo alienare o ipotecare beni immobili del preponente, se non espressamente autorizzato (art. 2204 c.c.).',
+      'L’art. 2203 c.c. definisce institore chi è preposto dal titolare all’esercizio dell’impresa, di una sede secondaria o di un ramo particolare. Può compiere tutti gli atti pertinenti all’esercizio dell’impresa, salvo alienare o ipotecare beni immobili del preponente, se non espressamente autorizzato (art. 2204 c.c.). Va distinto dal procuratore, che ha un potere continuativo di rappresentanza senza essere preposto all’impresa (art. 2209 c.c.), e dal commesso (art. 2210 c.c.).',
   },
   {
     id: 'comm-l1-008',
@@ -132,9 +132,9 @@ export const commercialeL1: QuizQuestion[] = [
       'Le limitazioni ai poteri dell’institore sono opponibili ai terzi:',
     opzioni: [
       'Solo se iscritte nel registro delle imprese o se si prova che i terzi ne erano a conoscenza',
-      'Mai, essendo i poteri institori inderogabili',
-      'Solo se comunicate individualmente a ciascun terzo',
-      'Sempre, anche se non pubblicate',
+      'Solo se comunicate per iscritto a ciascun terzo prima della conclusione del singolo affare',
+      'Mai, perché i poteri dell’institore sono fissati dalla legge e il preponente non può ridurli',
+      'Sempre, se risultano dalla procura firmata dal preponente, anche se non è stata depositata',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -147,10 +147,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Che cos’è l’azienda secondo l’art. 2555 c.c.?',
     opzioni: [
-      'La società titolare dell’attività d’impresa',
+      'L’attività economica organizzata che l’imprenditore esercita professionalmente sul mercato',
       'Il complesso dei beni organizzati dall’imprenditore per l’esercizio dell’impresa',
-      'L’insieme dei rapporti di lavoro subordinato facenti capo all’imprenditore',
-      'Il capitale sociale sottoscritto e versato',
+      'L’insieme dei rapporti di lavoro e dei contratti stipulati dall’imprenditore per l’impresa',
+      'Il patrimonio dell’imprenditore, compresi i beni personali non destinati all’impresa',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -163,7 +163,7 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Per quanto tempo l’alienante di un’azienda commerciale deve astenersi dalla concorrenza?',
     opzioni: [
-      'Un anno dal trasferimento',
+      'Diciotto mesi dal trasferimento',
       'Tre anni dal trasferimento',
       'Cinque anni dal trasferimento',
       'Dieci anni dal trasferimento',
@@ -177,16 +177,16 @@ export const commercialeL1: QuizQuestion[] = [
     materia: 'Diritto commerciale',
     difficolta: 1,
     domanda:
-      'Nel trasferimento d’azienda, il terzo contraente di un contratto non personale:',
+      'Nel trasferimento d’azienda, nei contratti stipulati per l’esercizio dell’azienda che non hanno carattere personale, il terzo contraente:',
     opzioni: [
-      'Vede il contratto risolto di diritto',
-      'Può opporsi entro trenta giorni senza motivazione',
-      'Deve prestare il proprio consenso alla successione dell’acquirente',
+      'Vede il contratto risolto di diritto, salvo che alienante e acquirente pattuiscano il subentro',
+      'Subentra e può recedere entro trenta giorni senza motivo',
+      'Resta vincolato verso l’acquirente solo se presta il consenso alla cessione del contratto',
       'Subentra automaticamente e può recedere entro tre mesi per giusta causa',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'L’art. 2558 c.c. prevede la successione automatica dell’acquirente nei contratti stipulati per l’esercizio dell’azienda che non abbiano carattere personale, senza bisogno del consenso del terzo. Questi può però recedere entro tre mesi dalla notizia del trasferimento, se sussiste una giusta causa, salvo in tal caso la responsabilità dell’alienante.',
+      'L’art. 2558 c.c. prevede, se non è pattuito diversamente, la successione automatica dell’acquirente nei contratti stipulati per l’esercizio dell’azienda che non abbiano carattere personale, senza bisogno del consenso del terzo (che è invece richiesto per la cessione del contratto, art. 1406 c.c.). Il terzo può però recedere entro tre mesi dalla notizia del trasferimento, se sussiste una giusta causa, salvo in tal caso la responsabilità dell’alienante.',
   },
   {
     id: 'comm-l1-012',
@@ -196,13 +196,13 @@ export const commercialeL1: QuizQuestion[] = [
       'Di quali debiti anteriori risponde l’acquirente dell’azienda commerciale?',
     opzioni: [
       'Dei debiti risultanti dai libri contabili obbligatori',
-      'Dei soli debiti tributari',
-      'Di tutti i debiti, senza eccezione',
+      'Di tutti i debiti inerenti all’azienda, anche se non risultano dai libri',
+      'Dei debiti risultanti dai libri, ma solo se l’alienante è insolvente',
       'Di nessun debito, salvo espresso accollo',
     ],
     rispostaCorretta: 0,
     spiegazione:
-      'L’art. 2560 c.c. stabilisce che l’alienante non è liberato dai debiti anteriori se non risulta il consenso dei creditori; nel trasferimento di un’azienda commerciale, l’acquirente risponde in solido dei debiti che risultano dai libri contabili obbligatori. L’iscrizione contabile è quindi condizione della responsabilità dell’acquirente. Per i debiti da lavoro opera la regola speciale dell’art. 2112 c.c.',
+      'L’art. 2560 c.c. stabilisce che l’alienante non è liberato dai debiti anteriori se non risulta il consenso dei creditori; nel trasferimento di un’azienda commerciale, l’acquirente risponde in solido dei debiti che risultano dai libri contabili obbligatori, senza beneficio di preventiva escussione dell’alienante. L’iscrizione contabile è quindi condizione della responsabilità dell’acquirente. Per i debiti da lavoro opera la regola speciale dell’art. 2112 c.c.',
   },
   {
     id: 'comm-l1-013',
@@ -227,14 +227,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Quanto dura la registrazione di un marchio d’impresa e come si conserva?',
     opzioni: [
-      'Fino alla cessazione dell’impresa titolare',
-      'Cinque anni, non rinnovabili',
+      'Cinque anni dalla registrazione, rinnovabile una sola volta per un ulteriore quinquennio',
+      'Venti anni dal deposito della domanda, non rinnovabili',
       'Dieci anni dalla domanda, rinnovabile indefinitamente per periodi di dieci anni',
-      'Venti anni, non rinnovabili',
+      'Fino alla cessazione dell’impresa titolare, purché il marchio sia usato in modo effettivo',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'L’art. 16 del codice della proprietà industriale (d.lgs. n. 30/2005) fissa la durata in dieci anni dalla data di deposito della domanda, con rinnovo per periodi decennali senza limiti. Il marchio decade però per non uso quinquennale (art. 24 c.p.i.) e per volgarizzazione o decettività sopravvenuta (art. 13 e 14 c.p.i.).',
+      'L’art. 15 del codice della proprietà industriale (d.lgs. n. 30/2005) fissa la durata in dieci anni dalla data di deposito della domanda, e l’art. 16 consente il rinnovo per periodi decennali senza limiti. Il marchio decade però per non uso quinquennale (art. 24 c.p.i.) e per volgarizzazione o decettività sopravvenuta (artt. 13 e 14 c.p.i.). La durata ventennale non rinnovabile è quella del brevetto per invenzione (art. 60 c.p.i.).',
   },
   {
     id: 'comm-l1-015',
@@ -260,9 +260,9 @@ export const commercialeL1: QuizQuestion[] = [
       'Nell’azione per concorrenza sleale, quanto all’elemento soggettivo:',
     opzioni: [
       'La colpa si presume, una volta accertato l’atto di concorrenza sleale',
-      'L’elemento soggettivo è irrilevante anche ai fini risarcitori',
-      'Occorre la prova della colpa grave',
-      'Il dolo deve essere sempre provato dall’attore',
+      'La colpa va provata dall’attore secondo le regole generali dell’art. 2043 c.c.',
+      'Occorre la prova del dolo, perché l’illecito presuppone l’intento di nuocere',
+      'L’elemento soggettivo è irrilevante, anche ai fini del risarcimento del danno',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -291,14 +291,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Nella società in nome collettivo, il patto che limita la responsabilità di alcuni soci:',
     opzioni: [
-      'Richiede l’approvazione del tribunale',
-      'È nullo in ogni caso',
-      'Non ha effetto nei confronti dei terzi, se non iscritto o portato a loro conoscenza',
-      'È valido e opponibile a chiunque',
+      'È opponibile ai terzi che ne abbiano avuto conoscenza, come avviene nella società semplice',
+      'È opponibile ai terzi se risulta dall’atto costitutivo iscritto nel registro delle imprese',
+      'È nullo e travolge l’intero contratto sociale',
+      'Vale solo nei rapporti interni fra i soci e non ha mai effetto nei confronti dei terzi',
     ],
-    rispostaCorretta: 2,
+    rispostaCorretta: 3,
     spiegazione:
-      'L’art. 2291 c.c. sancisce la responsabilità illimitata e solidale di tutti i soci per le obbligazioni sociali e precisa che il patto contrario non ha effetto nei confronti dei terzi. Il patto conserva quindi validità nei rapporti interni, regolando la ripartizione finale del peso del debito.',
+      'L’art. 2291 c.c. sancisce la responsabilità illimitata e solidale di tutti i soci per le obbligazioni sociali e precisa che il patto contrario non ha effetto nei confronti dei terzi: l’inopponibilità è assoluta e non viene meno né con l’iscrizione né con la conoscenza dei terzi. Diversa è la regola della società semplice, dove il patto che limita la responsabilità dei soci non amministratori è opponibile ai terzi a cui sia stato portato a conoscenza con mezzi idonei (art. 2267 c.c.). Il patto conserva validità nei rapporti interni, regolando la ripartizione finale del peso del debito.',
   },
   {
     id: 'comm-l1-019',
@@ -307,9 +307,9 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Nella s.n.c. registrata, il creditore sociale che agisce verso il socio:',
     opzioni: [
-      'Deve prima ottenere l’autorizzazione degli altri soci',
-      'Può agire solo dopo lo scioglimento della società',
-      'Può aggredirne il patrimonio senza alcun limite',
+      'Può agire solo dopo lo scioglimento della società e la chiusura della liquidazione',
+      'Può agire subito, ma il socio può indicare beni sociali su cui soddisfarsi agevolmente',
+      'Può aggredirne subito il patrimonio personale, senza alcun limite',
       'Non può pretendere il pagamento se non dopo l’escussione del patrimonio sociale',
     ],
     rispostaCorretta: 3,
@@ -324,13 +324,13 @@ export const commercialeL1: QuizQuestion[] = [
       'Il socio accomandante di una s.a.s. che compie atti di amministrazione:',
     opzioni: [
       'Assume responsabilità illimitata e solidale verso i terzi e può essere escluso',
-      'Diventa automaticamente accomandatario a tutti gli effetti',
-      'Perde il diritto agli utili per l’esercizio in corso',
-      'Non subisce alcuna conseguenza',
+      'Diventa accomandatario a tutti gli effetti e acquista di diritto i poteri di gestione',
+      'Risponde illimitatamente solo delle obbligazioni nate dagli atti di gestione compiuti',
+      'Perde il diritto agli utili dell’esercizio, ma conserva la responsabilità limitata',
     ],
     rispostaCorretta: 0,
     spiegazione:
-      'L’art. 2320 c.c. pone il divieto di immistione: l’accomandante non può compiere atti di amministrazione né trattare o concludere affari in nome della società, se non in forza di procura speciale per singoli affari. La violazione comporta responsabilità illimitata e solidale verso i terzi per tutte le obbligazioni sociali e la possibilità di esclusione.',
+      'L’art. 2320 c.c. pone il divieto di immistione: l’accomandante non può compiere atti di amministrazione né trattare o concludere affari in nome della società, se non in forza di procura speciale per singoli affari. La violazione comporta responsabilità illimitata e solidale verso i terzi per tutte le obbligazioni sociali, non solo per quelle nate dagli atti compiuti, e la possibilità di esclusione (art. 2286 c.c.). Non lo trasforma però in accomandatario.',
   },
   {
     id: 'comm-l1-021',
@@ -355,10 +355,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Il capitale minimo della società a responsabilità limitata:',
     opzioni: [
-      'Non è previsto dalla legge',
-      'È fisso in 10.000 euro, senza eccezioni',
+      'È di 10.000 euro inderogabili, da versare almeno per il venticinque per cento alla costituzione',
+      'È di 50.000 euro come nella s.p.a., ma basta versarne un quarto alla sottoscrizione',
       'È di 10.000 euro, ma può essere determinato in misura inferiore, pari almeno a un euro',
-      'È di 50.000 euro come nella s.p.a.',
+      'È di 10.000 euro, e può scendere fino a un euro solo nella s.r.l. semplificata',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -371,14 +371,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'La s.r.l. semplificata (art. 2463-bis c.c.) si caratterizza perché:',
     opzioni: [
-      'Non è iscritta nel registro delle imprese',
-      'Ha responsabilità illimitata dei soci',
-      'Non ha organo amministrativo',
+      'I soci possono essere anche società di capitali, purché il capitale resti inferiore a diecimila euro',
+      'L’atto costitutivo può essere redatto per scrittura privata e le sue clausole sono liberamente modificabili',
+      'Gli amministratori devono essere scelti fra i soci e il capitale si versa per un quarto presso una banca',
       'I soci devono essere persone fisiche e l’atto costitutivo è redatto secondo un modello standard tipizzato',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'La s.r.l.s. ha capitale da un euro a meno di diecimila, interamente versato in denaro all’organo amministrativo, soci esclusivamente persone fisiche e atto costitutivo redatto per atto pubblico conforme al modello standard tipizzato, le cui clausole sono inderogabili. È esente da imposta di bollo, diritti di segreteria e onorari notarili.',
+      'La s.r.l.s. ha capitale da un euro a meno di diecimila, interamente versato in denaro all’organo amministrativo, soci esclusivamente persone fisiche e atto costitutivo redatto per atto pubblico conforme al modello standard tipizzato (d.m. n. 138/2012), le cui clausole sono inderogabili. Dal d.l. n. 76/2013 gli amministratori possono essere anche non soci. L’atto costitutivo e l’iscrizione sono esenti da bollo e diritti di segreteria, e non sono dovuti onorari notarili.',
   },
   {
     id: 'comm-l1-024',
@@ -388,9 +388,9 @@ export const commercialeL1: QuizQuestion[] = [
       'Nella s.r.l. la partecipazione sociale è rappresentata da:',
     opzioni: [
       'Quote, che non possono costituire oggetto di offerta al pubblico di prodotti finanziari',
-      'Obbligazioni convertibili',
-      'Certificati di deposito',
-      'Azioni liberamente trasferibili sul mercato',
+      'Azioni nominative, il cui trasferimento si annota nel libro dei soci tenuto dagli amministratori',
+      'Azioni di categoria, quando lo statuto attribuisce a singoli soci particolari diritti amministrativi',
+      'Quote, che ogni s.r.l. può offrire liberamente al pubblico come prodotti finanziari',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -403,10 +403,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Che cosa NON può essere conferito in una società per azioni?',
     opzioni: [
-      'Beni immobili',
-      'Prestazioni d’opera o di servizi',
-      'Crediti',
-      'Denaro',
+      'Beni immobili, previa relazione giurata di stima dell’esperto',
+      'Prestazioni d’opera o di servizi, anche se assistite da fideiussione',
+      'Crediti verso terzi, previa relazione giurata di stima',
+      'Beni immateriali come marchi, brevetti e know-how, purché suscettibili di stima',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -419,10 +419,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'I conferimenti di beni in natura in s.p.a. richiedono, di regola:',
     opzioni: [
-      'L’approvazione del collegio sindacale',
-      'Nessuna formalità particolare',
+      'La relazione giurata di un revisore legale scelto dalla società, come per la s.r.l.',
+      'L’approvazione del collegio sindacale, che ne attesta il valore nella relazione al bilancio',
       'Una relazione giurata di stima di un esperto designato dal tribunale',
-      'Il solo consenso unanime dei soci',
+      'Il consenso unanime dei soci',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -467,14 +467,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Da quanti membri effettivi è composto il collegio sindacale di s.p.a.?',
     opzioni: [
-      'Da uno o due',
+      'Da un sindaco unico o, se lo statuto lo prevede, da tre membri effettivi',
       'Da tre o cinque sindaci effettivi, oltre a due supplenti',
-      'Sempre da sette',
-      'Da un numero liberamente determinato dallo statuto',
+      'Da tre a sette sindaci effettivi, nel numero fissato dallo statuto',
+      'Da due sindaci effettivi e due supplenti, tutti revisori legali',
     ],
     rispostaCorretta: 1,
     spiegazione:
-      'L’art. 2397 c.c. prevede tre o cinque sindaci effettivi, soci o non soci, e due sindaci supplenti. Almeno un membro effettivo e uno supplente devono essere revisori legali iscritti nell’apposito registro; gli altri devono essere scelti fra iscritti agli albi professionali individuati dal decreto ministeriale o professori universitari di ruolo in materie economiche o giuridiche.',
+      'L’art. 2397 c.c. prevede tre o cinque sindaci effettivi, soci o non soci, e due sindaci supplenti; il contenuto della norma non è stato toccato dal d.lgs. n. 47/2026. Almeno un membro effettivo e uno supplente devono essere revisori legali iscritti nell’apposito registro; gli altri devono essere scelti fra iscritti agli albi professionali individuati dal decreto ministeriale o professori universitari di ruolo in materie economiche o giuridiche. Il sindaco unico è ammesso nella s.r.l. (art. 2477 c.c.), non nella s.p.a.',
   },
   {
     id: 'comm-l1-030',
@@ -483,14 +483,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Il collegio sindacale di s.p.a. ha il compito di vigilare, fra l’altro, su:',
     opzioni: [
-      'La correttezza delle dichiarazioni fiscali dei soci',
-      'La convenienza economica delle scelte gestionali',
+      'La convenienza economica e l’opportunità delle scelte gestionali compiute dagli amministratori delegati',
       'L’osservanza della legge e dello statuto e sull’adeguatezza dell’assetto organizzativo, amministrativo e contabile',
-      'La solvibilità dei singoli clienti della società',
+      'La correttezza delle dichiarazioni fiscali dei soci e la solvibilità dei principali clienti della società',
+      'La congruità del prezzo di emissione delle nuove azioni, che il collegio fissa in caso di aumento di capitale',
     ],
-    rispostaCorretta: 2,
+    rispostaCorretta: 1,
     spiegazione:
-      'L’art. 2403 c.c. affida al collegio la vigilanza sull’osservanza della legge e dello statuto, sul rispetto dei principi di corretta amministrazione e sull’adeguatezza dell’assetto organizzativo, amministrativo e contabile e sul suo concreto funzionamento. Il controllo non si estende al merito e all’opportunità delle scelte gestionali, coperte dalla business judgment rule.',
+      'Dal 29 aprile 2026 i doveri di vigilanza dell’organo di controllo sono disciplinati, per tutti i sistemi di amministrazione e controllo, dall’art. 2396-quinquies c.c., introdotto dal d.lgs. n. 47/2026 (prima erano nell’art. 2403, che ora riguarda il controllo contabile): vigilanza sull’osservanza della legge e dello statuto, sul rispetto dei principi di corretta amministrazione e sull’adeguatezza dell’assetto organizzativo, amministrativo e contabile e sul suo concreto funzionamento, compreso il sistema di controllo interno e di gestione dei rischi. Il controllo non si estende al merito e all’opportunità delle scelte gestionali, coperte dalla business judgment rule.',
   },
   {
     id: 'comm-l1-031',
@@ -499,9 +499,9 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'La revisione legale dei conti, nelle s.p.a. che non fanno ricorso al mercato del capitale di rischio:',
     opzioni: [
-      'È esercitata dall’assemblea dei soci',
-      'Non è mai obbligatoria',
-      'È sempre esercitata da una società di revisione esterna',
+      'È esercitata dal collegio sindacale, salvo che lo statuto la affidi a un revisore esterno',
+      'È sempre affidata a una società di revisione iscritta nel registro, designata dal tribunale',
+      'Non è obbligatoria se la società non supera per due esercizi consecutivi i limiti per redigere il bilancio abbreviato',
       'Può essere affidata dallo statuto al collegio sindacale, se la società non è tenuta al bilancio consolidato',
     ],
     rispostaCorretta: 3,
@@ -515,10 +515,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Quando è obbligatoria la nomina dell’organo di controllo o del revisore nella s.r.l.?',
     opzioni: [
-      'Quando la società è tenuta al bilancio consolidato, controlla una società obbligata alla revisione legale o supera per due esercizi consecutivi determinate soglie dimensionali',
-      'Solo su richiesta di tanti soci che rappresentino un terzo del capitale',
-      'Solo nelle s.r.l. con capitale superiore a 50.000 euro',
-      'Sempre, in ogni s.r.l.',
+      'Se è tenuta al bilancio consolidato, controlla una società soggetta a revisione legale o supera per due esercizi uno dei limiti di legge',
+      'Solo se lo statuto lo prevede o se lo chiedono tanti soci che rappresentino almeno un terzo del capitale sociale',
+      'Se il capitale sociale non è inferiore a quello minimo della s.p.a., pari a cinquantamila euro',
+      'Se supera per tre esercizi consecutivi due dei limiti previsti per redigere il bilancio in forma abbreviata',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -533,8 +533,8 @@ export const commercialeL1: QuizQuestion[] = [
     opzioni: [
       'Nessuna: l’accantonamento è sempre facoltativo',
       'Un ventesimo, fino al quinto del capitale sociale',
-      'Un decimo, senza limite massimo',
-      'Un quinto, fino a metà del capitale',
+      'Un decimo, finché la riserva non eguaglia il capitale',
+      'Un quinto, fino a metà del capitale sociale',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -547,10 +547,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Di quali documenti si compone il bilancio d’esercizio?',
     opzioni: [
-      'Di stato patrimoniale e libro giornale',
-      'Del solo stato patrimoniale',
+      'Di stato patrimoniale, conto economico, nota integrativa e relazione sulla gestione',
+      'Di stato patrimoniale, conto economico e relazione del collegio sindacale',
       'Di stato patrimoniale, conto economico, rendiconto finanziario e nota integrativa',
-      'Di conto economico e relazione degli amministratori',
+      'Di stato patrimoniale, libro giornale, libro degli inventari e nota integrativa',
     ],
     rispostaCorretta: 2,
     spiegazione:
@@ -580,9 +580,9 @@ export const commercialeL1: QuizQuestion[] = [
       'Che cosa distingue le azioni di risparmio dalle azioni ordinarie?',
     opzioni: [
       'Sono prive del diritto di voto e dotate di privilegi patrimoniali',
-      'Attribuiscono voto plurimo',
-      'Non partecipano agli utili',
-      'Sono riservate ai soci fondatori',
+      'Attribuiscono il voto plurimo, fino a dieci voti per azione, nelle sole società non quotate',
+      'Sono assegnate gratuitamente ai dipendenti',
+      'Danno diritto di voto solo su particolari argomenti, senza alcun privilegio sugli utili',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -595,10 +595,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Il diritto di opzione in caso di aumento di capitale a pagamento spetta:',
     opzioni: [
-      'Ai soli soci fondatori',
+      'Ai soli soci, in proporzione alle azioni possedute, esclusi i possessori di obbligazioni convertibili',
       'Ai soci e ai possessori di obbligazioni convertibili, in proporzione alle azioni possedute',
-      'Ai creditori sociali',
-      'Ai dipendenti della società',
+      'Ai soci in parti uguali, indipendentemente dal numero di azioni possedute da ciascuno',
+      'Ai soci e ai titolari di strumenti finanziari partecipativi, in proporzione all’apporto',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -628,7 +628,7 @@ export const commercialeL1: QuizQuestion[] = [
       'Se il capitale della s.p.a. si riduce di oltre un terzo per perdite ma resta sopra il minimo legale, gli amministratori devono:',
     opzioni: [
       'Chiedere immediatamente l’apertura della liquidazione giudiziale',
-      'Ridurre di propria iniziativa il capitale',
+      'Ridurre di propria iniziativa il capitale in proporzione alle perdite accertate',
       'Non fare nulla fino all’approvazione del bilancio successivo',
       'Convocare senza indugio l’assemblea per gli opportuni provvedimenti',
     ],
@@ -644,13 +644,13 @@ export const commercialeL1: QuizQuestion[] = [
       'Nella società cooperativa vige il principio:',
     opzioni: [
       '«Una testa, un voto»: ogni socio cooperatore ha un voto, qualunque sia la quota',
-      'Del voto plurimo per i soci fondatori',
-      'Dell’assenza di diritto di voto per i soci persone fisiche',
-      'Del voto proporzionale al capitale sottoscritto',
+      'Del voto proporzionale alla quota, temperato da un tetto massimo per ciascun socio',
+      'Del voto plurimo per i soci fondatori, fino a dieci voti come nelle s.p.a. non quotate',
+      '«Una testa, un voto» per tutti i soci, compresi i finanziatori, senza alcuna eccezione',
     ],
     rispostaCorretta: 0,
     spiegazione:
-      'L’art. 2538 c.c. attribuisce a ciascun socio cooperatore un solo voto, qualunque sia il valore della quota o il numero delle azioni possedute. È l’espressione del principio democratico e dello scopo mutualistico, che distingue la cooperativa dalle società lucrative. Ai soci finanziatori possono essere attribuiti più voti, entro i limiti di legge.',
+      'L’art. 2538 c.c. attribuisce a ciascun socio cooperatore un solo voto, qualunque sia il valore della quota o il numero delle azioni possedute. È l’espressione del principio democratico e dello scopo mutualistico, che distingue la cooperativa dalle società lucrative. Le deroghe sono limitate: ai soci cooperatori persone giuridiche l’atto costitutivo può attribuire più voti, ma non oltre cinque (art. 2538 c.c.), e ai soci finanziatori possono spettare più voti, che non possono superare un terzo di quelli spettanti ai soci presenti o rappresentati in assemblea (art. 2526 c.c.).',
   },
   {
     id: 'comm-l1-041',
@@ -659,12 +659,12 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Il consorzio, ai sensi dell’art. 2602 c.c., è il contratto con cui più imprenditori:',
     opzioni: [
-      'Costituiscono una società di capitali comune',
+      'Costituiscono una società di capitali comune, alla quale conferiscono le rispettive aziende per gestirle',
+      'Si obbligano a non farsi concorrenza in una zona determinata, senza però istituire alcuna organizzazione comune fra loro',
+      'Esercitano in comune un’attività economica allo scopo di dividerne gli utili, rispondendo illimitatamente',
       'Istituiscono un’organizzazione comune per la disciplina o lo svolgimento di determinate fasi delle rispettive imprese',
-      'Si obbligano a non farsi concorrenza per dieci anni',
-      'Trasferiscono le proprie aziende a un unico soggetto',
     ],
-    rispostaCorretta: 1,
+    rispostaCorretta: 3,
     spiegazione:
       'L’art. 2602 c.c. definisce il consorzio come il contratto con cui più imprenditori istituiscono un’organizzazione comune per la disciplina o per lo svolgimento di determinate fasi delle rispettive imprese. Si distinguono i consorzi con sola attività interna da quelli con attività esterna, per i quali l’art. 2612 c.c. impone l’iscrizione nel registro delle imprese e la costituzione di un fondo consortile.',
   },
@@ -691,14 +691,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Quali eccezioni può opporre il debitore al portatore del titolo di credito?',
     opzioni: [
-      'Nessuna eccezione',
-      'Solo le eccezioni di prescrizione',
-      'Tutte le eccezioni derivanti dai rapporti con i precedenti portatori',
-      'Le eccezioni reali e quelle personali al portatore, salvo che questi abbia agito intenzionalmente a danno del debitore',
+      'Tutte le eccezioni fondate sui rapporti personali con i precedenti portatori, anche verso il portatore in buona fede',
+      'Le eccezioni reali e quelle personali al portatore; le altre solo se il portatore conosceva il rapporto sottostante',
+      'Solo le eccezioni di forma e di falsità della firma, escluse quelle personali verso lo stesso portatore',
+      'Le eccezioni reali e quelle personali al portatore; le altre solo se questi ha agito intenzionalmente a danno del debitore',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'L’art. 1993 c.c. consente le eccezioni di forma, quelle fondate sul contesto letterale del titolo, quelle di falsità della firma, di difetto di capacità o di rappresentanza e di mancanza delle condizioni necessarie per l’esercizio dell’azione (eccezioni reali), oltre a quelle personali al portatore. Le eccezioni fondate su rapporti con i precedenti portatori sono opponibili solo se il possessore ha agito intenzionalmente a danno del debitore.',
+      'L’art. 1993 c.c. consente le eccezioni di forma, quelle fondate sul contesto letterale del titolo, quelle di falsità della firma, di difetto di capacità o di rappresentanza e di mancanza delle condizioni necessarie per l’esercizio dell’azione (eccezioni reali), oltre a quelle personali al portatore. Le eccezioni fondate su rapporti con i precedenti portatori sono opponibili solo se il possessore, acquistando il titolo, ha agito intenzionalmente a danno del debitore (exceptio doli): la semplice conoscenza del rapporto sottostante non basta.',
   },
   {
     id: 'comm-l1-044',
@@ -708,9 +708,9 @@ export const commercialeL1: QuizQuestion[] = [
       'La cambiale tratta si distingue dal vaglia cambiario perché:',
     opzioni: [
       'Contiene un ordine di pagamento rivolto a un terzo, e non una promessa di pagamento',
-      'Non è titolo esecutivo',
-      'Non può circolare per girata',
-      'Non richiede il bollo',
+      'Contiene una promessa di pagamento dell’emittente, e non un ordine rivolto a un terzo',
+      'Circola solo mediante cessione del credito, mentre il vaglia circola per girata',
+      'Non è titolo esecutivo, a differenza del vaglia cambiario regolarmente bollato',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -739,14 +739,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Quale soggetto NON può essere assoggettato a liquidazione giudiziale?',
     opzioni: [
-      'L’imprenditore individuale commerciale sopra soglia',
-      'La società per azioni in stato di insolvenza',
+      'L’imprenditore individuale commerciale che superi anche una sola delle soglie dimensionali',
+      'La società per azioni insolvente, anche se cancellata dal registro da meno di un anno',
       'L’imprenditore commerciale che non superi congiuntamente le soglie dimensionali di legge',
-      'La società in nome collettivo che eserciti attività commerciale',
+      'La società in nome collettivo insolvente che eserciti un’attività commerciale',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'L’art. 121 CCII riserva la liquidazione giudiziale agli imprenditori commerciali che non dimostrino il possesso congiunto dei requisiti di cui all’art. 2, comma 1, lett. d): attivo patrimoniale non superiore a trecentomila euro, ricavi lordi non superiori a duecentomila euro e debiti anche non scaduti non superiori a cinquecentomila euro. Gli imprenditori minori e quelli agricoli accedono alle procedure di composizione delle crisi da sovraindebitamento.',
+      'L’art. 121 CCII riserva la liquidazione giudiziale agli imprenditori commerciali che non dimostrino il possesso congiunto dei requisiti di cui all’art. 2, comma 1, lett. d): attivo patrimoniale non superiore a trecentomila euro, ricavi lordi non superiori a duecentomila euro e debiti anche non scaduti non superiori a cinquecentomila euro. Basta quindi superare una sola soglia per esservi soggetti. La liquidazione giudiziale può essere aperta anche entro un anno dalla cancellazione dal registro delle imprese (art. 33 CCII). Gli imprenditori minori e quelli agricoli accedono alle procedure di composizione delle crisi da sovraindebitamento.',
   },
   {
     id: 'comm-l1-047',
@@ -755,14 +755,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Come definisce l’insolvenza l’art. 2 del Codice della crisi?',
     opzioni: [
-      'Come la perdita integrale del capitale sociale',
-      'Come il mancato deposito del bilancio per due esercizi',
-      'Come la semplice esistenza di debiti scaduti',
-      'Come lo stato del debitore che si manifesta con inadempimenti o altri fatti esteriori, dimostrativi dell’incapacità di soddisfare regolarmente le proprie obbligazioni',
+      'Come lo stato che rende probabile l’insolvenza, per l’inadeguatezza dei flussi di cassa prospettici dei dodici mesi successivi',
+      'Come la perdita integrale del capitale sociale, non seguita dalla sua ricostituzione o dalla trasformazione',
+      'Come l’esistenza di debiti scaduti e non pagati per un ammontare complessivo superiore a trentamila euro',
+      'Come lo stato che si manifesta con inadempimenti o altri fatti esteriori dimostrativi dell’incapacità di adempiere regolarmente',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'L’art. 2, comma 1, lett. b), CCII definisce l’insolvenza come lo stato del debitore che si manifesta con inadempimenti od altri fatti esteriori, i quali dimostrino che non è più in grado di soddisfare regolarmente le proprie obbligazioni. È uno stato di impotenza strutturale e non transitoria, distinto dalla crisi, che l’art. 2, lett. a), definisce come probabilità di futura insolvenza.',
+      'L’art. 2, comma 1, lett. b), CCII definisce l’insolvenza come lo stato del debitore che si manifesta con inadempimenti od altri fatti esteriori, i quali dimostrino che non è più in grado di soddisfare regolarmente le proprie obbligazioni. È uno stato di impotenza strutturale e non transitoria, distinto dalla crisi, che la lett. a) definisce come lo stato che rende probabile l’insolvenza e si manifesta con l’inadeguatezza dei flussi di cassa prospettici a far fronte alle obbligazioni dei dodici mesi successivi. La soglia dei trentamila euro di debiti scaduti è invece una condizione di procedibilità della liquidazione giudiziale (art. 49, comma 5, CCII).',
   },
   {
     id: 'comm-l1-048',
@@ -772,9 +772,9 @@ export const commercialeL1: QuizQuestion[] = [
       'La composizione negoziata della crisi (artt. 12 ss. CCII):',
     opzioni: [
       'È un percorso volontario e riservato, in cui l’imprenditore conserva la gestione e si avvale di un esperto indipendente',
-      'Può essere attivata solo dai creditori',
-      'Comporta automaticamente la nomina di un curatore',
-      'È una procedura concorsuale giudiziale che spossessa l’imprenditore',
+      'È una procedura concorsuale giudiziale, che spossessa l’imprenditore e affida l’impresa a un commissario giudiziale',
+      'Può essere attivata anche dai creditori, che chiedono al tribunale la nomina di un esperto indipendente',
+      'È un percorso volontario, ma l’esperto nominato assume la gestione dell’impresa fino alla chiusura delle trattative',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -787,14 +787,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'L’art. 2086, comma 2, c.c. impone all’imprenditore che operi in forma societaria o collettiva:',
     opzioni: [
-      'Di aderire a un consorzio di garanzia',
+      'Di nominare in ogni caso un collegio sindacale o un revisore legale, indipendentemente dalle dimensioni dell’impresa',
       'Di dotarsi di un assetto organizzativo, amministrativo e contabile adeguato, anche in funzione della rilevazione tempestiva della crisi',
-      'Di nominare in ogni caso un collegio sindacale',
-      'Di redigere il bilancio consolidato',
+      'Di segnalare all’OCRI ogni indizio di crisi entro sessanta giorni dalla sua rilevazione, a pena di responsabilità',
+      'Di aderire a un consorzio di garanzia collettiva dei fidi, per assicurarsi l’accesso al credito in caso di crisi',
     ],
     rispostaCorretta: 1,
     spiegazione:
-      'Il comma 2 dell’art. 2086 c.c., introdotto dal Codice della crisi, impone il dovere di istituire un assetto adeguato alla natura e alle dimensioni dell’impresa, anche in funzione della rilevazione tempestiva della crisi e della perdita della continuità aziendale, e di attivarsi senza indugio per l’adozione di uno degli strumenti previsti dall’ordinamento. È la norma cardine del sistema di allerta interna.',
+      'Il comma 2 dell’art. 2086 c.c., introdotto dall’art. 375 del Codice della crisi, impone il dovere di istituire un assetto adeguato alla natura e alle dimensioni dell’impresa, anche in funzione della rilevazione tempestiva della crisi e della perdita della continuità aziendale, e di attivarsi senza indugio per l’adozione di uno degli strumenti previsti dall’ordinamento. È la norma cardine della rilevazione tempestiva della crisi (art. 3 CCII). Le procedure di allerta davanti all’OCRI, previste dal testo originario del Codice, sono state soppresse dal d.lgs. n. 83/2022 e sostituite dalla composizione negoziata.',
   },
   {
     id: 'comm-l1-050',
@@ -803,14 +803,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'La business judgment rule comporta che il giudice:',
     opzioni: [
-      'Possa valutare solo le scelte approvate dall’assemblea',
-      'Possa sindacare liberamente la convenienza economica delle scelte gestionali',
+      'Possa sindacare liberamente la convenienza economica delle scelte, valutandone ex post i risultati conseguiti',
+      'Debba esonerare gli amministratori da responsabilità per ogni scelta, anche se assunta senza alcuna istruttoria',
       'Non possa sindacare il merito delle scelte gestionali, salvo che siano irrazionali o assunte senza le cautele e le informazioni necessarie',
-      'Debba sempre esonerare gli amministratori da responsabilità',
+      'Non possa sindacare le scelte autorizzate dall’assemblea, che esonerano gli amministratori da ogni responsabilità',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'La regola, di elaborazione giurisprudenziale e coerente con l’art. 2392 c.c., esclude il sindacato sul merito e sull’opportunità delle decisioni imprenditoriali, che restano rischiose per definizione. Resta invece sindacabile il processo decisionale: la scelta manifestamente irrazionale o adottata senza le verifiche e le informazioni che la diligenza richiedeva fonda responsabilità.',
+      'La regola, di elaborazione giurisprudenziale e coerente con l’art. 2392 c.c., esclude il sindacato sul merito e sull’opportunità delle decisioni imprenditoriali, che restano rischiose per definizione. Resta invece sindacabile il processo decisionale: la scelta manifestamente irrazionale o adottata senza le verifiche e le informazioni che la diligenza richiedeva fonda responsabilità. L’autorizzazione dell’assemblea, quando prevista dallo statuto, non esonera gli amministratori dalla loro responsabilità (art. 2364, comma 1, n. 5, c.c.).',
   },
   {
     id: 'comm-l1-051',
@@ -819,14 +819,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'A quale diligenza sono tenuti gli amministratori di s.p.a. ai sensi dell’art. 2392 c.c.?',
     opzioni: [
-      'Alla sola assenza di dolo',
-      'Alla diligenza minima, trattandosi di incarico fiduciario',
-      'Alla diligenza del buon padre di famiglia',
+      'Alla diligenza del mandatario, cioè del buon padre di famiglia, come prevedeva il testo originario',
+      'Alla diligenza minima, perché l’incarico è fiduciario e la responsabilità richiede la colpa grave',
+      'All’assenza di dolo o colpa grave, come il prestatore d’opera nei problemi di speciale difficoltà',
       'Alla diligenza richiesta dalla natura dell’incarico e dalle loro specifiche competenze',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'La riforma del 2003 ha sostituito il parametro del mandatario con quello della diligenza richiesta dalla natura dell’incarico e dalle specifiche competenze dell’amministratore, professionalizzando lo standard. Gli amministratori sono solidalmente responsabili, salvo si tratti di attribuzioni proprie del comitato esecutivo o di funzioni in concreto attribuite a uno o più di essi.',
+      'La riforma del 2003 ha sostituito il parametro del mandatario con quello della diligenza richiesta dalla natura dell’incarico e dalle specifiche competenze dell’amministratore, professionalizzando lo standard. La limitazione di responsabilità dell’art. 2236 c.c. non si applica agli amministratori. Il d.lgs. n. 47/2026 ha riscritto l’art. 2392, coordinando la responsabilità solidale degli amministratori con la nuova disciplina delle deleghe e dell’informazione consiliare (artt. 2381-bis e 2381-ter c.c.).',
   },
   {
     id: 'comm-l1-052',
@@ -836,9 +836,9 @@ export const commercialeL1: QuizQuestion[] = [
       'L’azione sociale di responsabilità contro gli amministratori di s.p.a. è deliberata:',
     opzioni: [
       'Dall’assemblea, anche in occasione dell’approvazione del bilancio, o dal collegio sindacale con la maggioranza dei due terzi',
-      'Dal singolo socio, senza alcuna deliberazione',
-      'Dal tribunale, d’ufficio',
-      'Dal collegio sindacale, in via esclusiva',
+      'Dal singolo socio, senza bisogno di alcuna deliberazione, come avviene nella società a responsabilità limitata',
+      'Dal collegio sindacale in via esclusiva, con deliberazione unanime e previa autorizzazione del tribunale',
+      'Dall’assemblea, purché la materia sia indicata nell’ordine del giorno, con la maggioranza dei due terzi del capitale',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -867,14 +867,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Quale fra questi è un sistema alternativo di amministrazione e controllo della s.p.a.?',
     opzioni: [
-      'Il sistema fiduciario',
-      'Il sistema consortile',
+      'Il sistema assembleare puro, in cui l’assemblea gestisce direttamente l’impresa sociale',
+      'Il sistema consortile, con un comitato di gestione nominato dalle imprese consorziate',
       'Il sistema dualistico, con consiglio di sorveglianza e consiglio di gestione',
-      'Il sistema assembleare puro',
+      'Il sistema monocratico, con amministratore unico e sindaco unico nominati dall’assemblea',
     ],
     rispostaCorretta: 2,
     spiegazione:
-      'Accanto al sistema tradizionale (consiglio di amministrazione e collegio sindacale), la riforma del 2003 ha introdotto il sistema dualistico, con consiglio di gestione e consiglio di sorveglianza nominato dall’assemblea (artt. 2409-octies ss. c.c.), e quello monistico, con consiglio di amministrazione al cui interno opera il comitato per il controllo sulla gestione (artt. 2409-sexiesdecies ss. c.c.).',
+      'Accanto al sistema tradizionale (consiglio di amministrazione e collegio sindacale), la riforma del 2003 ha introdotto il sistema dualistico, con consiglio di gestione e consiglio di sorveglianza nominato dall’assemblea, e quello monistico, con consiglio di amministrazione al cui interno opera il comitato per il controllo sulla gestione (art. 2380 c.c.). Il d.lgs. n. 47/2026, in vigore dal 29 aprile 2026, ha tolto dal codice le etichette «dualistico» e «monistico» e le norme di rinvio (artt. 2409-octies e 2409-sexiesdecies), dettando regole comuni agli organi di controllo dei tre sistemi (fra cui gli artt. 2396-quinquies e 2396-sexies c.c.); i due modelli alternativi restano, e le espressioni restano d’uso corrente. Il sindaco unico è ammesso solo nella s.r.l.',
   },
   {
     id: 'comm-l1-055',
@@ -883,9 +883,9 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'La trasformazione è l’operazione con cui:',
     opzioni: [
-      'Il patrimonio di una società è diviso fra più beneficiarie',
-      'Una società trasferisce la sede all’estero',
-      'Due società si fondono in un nuovo soggetto',
+      'Il patrimonio di una società è assegnato in tutto o in parte a una o più società beneficiarie',
+      'Due società si fondono in un nuovo soggetto, che assume i diritti e gli obblighi di entrambe',
+      'Una società cede l’azienda a un’altra, che subentra nei contratti ai sensi dell’art. 2558 c.c.',
       'Una società muta il proprio tipo o la propria causa, conservando i diritti e gli obblighi anteriori',
     ],
     rispostaCorretta: 3,
@@ -901,7 +901,7 @@ export const commercialeL1: QuizQuestion[] = [
     opzioni: [
       'Sessanta giorni',
       'Novanta giorni',
-      'Sei mesi',
+      'Centoventi giorni',
       'Trenta giorni',
     ],
     rispostaCorretta: 0,
@@ -915,10 +915,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Una volta eseguite le iscrizioni dell’atto di fusione, l’invalidità della fusione:',
     opzioni: [
-      'Può essere sempre pronunciata, con effetto retroattivo',
+      'Può sempre essere pronunciata, con effetto retroattivo e ricostituzione delle società originarie',
       'Non può più essere pronunciata, salvo il diritto al risarcimento del danno',
-      'Può essere fatta valere solo dai soci di minoranza',
-      'Comporta la ricostituzione automatica delle società originarie',
+      'Può essere pronunciata entro tre anni, ma senza pregiudizio dei diritti acquistati dai terzi',
+      'Può essere fatta valere solo dai soci di minoranza che non hanno approvato il progetto',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -947,14 +947,14 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'La società unipersonale a responsabilità limitata:',
     opzioni: [
-      'Comporta sempre la responsabilità illimitata del socio',
-      'Richiede un capitale minimo di 50.000 euro',
-      'È vietata dall’ordinamento italiano',
+      'È ammessa, ma l’unico socio risponde sempre illimitatamente delle obbligazioni sociali, come nella s.n.c.',
+      'È ammessa solo se l’unico socio è una persona fisica che non sia già socio unico di un’altra società',
+      'È ammessa, ma richiede un capitale minimo di cinquantamila euro, interamente versato alla costituzione',
       'È ammessa, ma l’unico socio risponde illimitatamente se non sono rispettati gli obblighi di conferimento e di pubblicità',
     ],
     rispostaCorretta: 3,
     spiegazione:
-      'L’art. 2462, comma 2, c.c. prevede che in caso di insolvenza della società l’unico socio risponda illimitatamente quando i conferimenti non siano stati integralmente eseguiti o non sia stata attuata la pubblicità prescritta dall’art. 2470 c.c. Fuori da queste ipotesi opera la regola generale della responsabilità limitata al patrimonio sociale.',
+      'L’art. 2462, comma 2, c.c. prevede che in caso di insolvenza della società l’unico socio risponda illimitatamente quando i conferimenti non siano stati integralmente eseguiti o non sia stata attuata la pubblicità prescritta dall’art. 2470 c.c. Fuori da queste ipotesi opera la regola generale della responsabilità limitata al patrimonio sociale. Le limitazioni del regime anteriore al 2003 (socio unico persona giuridica o già socio unico di altra società) non esistono più.',
   },
   {
     id: 'comm-l1-060',
@@ -964,9 +964,9 @@ export const commercialeL1: QuizQuestion[] = [
       'Le deliberazioni assembleari contrarie alla legge o allo statuto sono, di regola:',
     opzioni: [
       'Annullabili su impugnazione dei soci assenti, dissenzienti o astenuti, degli amministratori e dei sindaci',
-      'Inefficaci verso i soli soci dissenzienti',
-      'Inesistenti',
-      'Nulle e impugnabili senza limiti di tempo',
+      'Nulle, con impugnazione proponibile da chiunque vi abbia interesse entro tre anni dall’iscrizione',
+      'Inefficaci nei confronti dei soli soci assenti o dissenzienti, che non restano vincolati dalla delibera',
+      'Annullabili su impugnazione di qualunque socio, anche favorevole, entro un anno dalla deliberazione',
     ],
     rispostaCorretta: 0,
     spiegazione:
@@ -979,10 +979,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'Il socio in conflitto di interessi in un’assemblea di s.p.a.:',
     opzioni: [
-      'Non può in nessun caso esercitare il voto',
+      'Deve astenersi dal voto, a pena di nullità della deliberazione approvata con il suo voto determinante',
       'Può votare, ma la delibera è impugnabile se il suo voto è stato determinante e la società può subirne danno',
-      'Deve astenersi a pena di nullità della delibera',
-      'Perde il diritto di voto per l’intero esercizio',
+      'Può votare, e la delibera è impugnabile solo se il suo voto ha già cagionato un danno effettivo alla società',
+      'Non può in alcun caso votare, né le sue azioni sono computate ai fini della regolare costituzione',
     ],
     rispostaCorretta: 1,
     spiegazione:
@@ -995,10 +995,10 @@ export const commercialeL1: QuizQuestion[] = [
     domanda:
       'L’amministratore di s.p.a. portatore di un interesse in una determinata operazione deve:',
     opzioni: [
-      'Chiedere l’autorizzazione dell’assemblea',
-      'Dimettersi immediatamente',
+      'Astenersi in ogni caso dalla deliberazione e dalla riunione, anche se non è amministratore delegato',
+      'Chiedere la preventiva autorizzazione dell’assemblea, che delibera sulla convenienza dell’operazione',
       'Dare notizia agli altri amministratori e al collegio sindacale, precisandone natura, termini, origine e portata',
-      'Astenersi in ogni caso dal partecipare alla riunione',
+      'Dare notizia agli altri amministratori solo se il suo interesse è in conflitto con quello della società',
     ],
     rispostaCorretta: 2,
     spiegazione:
