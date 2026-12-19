@@ -94,7 +94,7 @@ prev-l2-005 (art. 50 l. 247/2012) e prev-l2-016 (art. 21, comma 8).
 
 | id | dubbio |
 |---|---|
-| prev-l2-015 | **Da verificare sul testo del Regolamento unico; fonti discordi.** Le rassegne sulla bozza di riforma del 2023-2024 (fiscoetasse.com, NT+ Diritto «Previdenza forense, dal 2024 si cambia») riferiscono che per i nuovi iscritti al montante si aggiunge «un punto percentuale» di quanto versato come contributo integrativo. Una guida del 2026 sui contributi (thefuturelawstudio.com) afferma invece che l’integrativo non alimenta il montante. Le pagine di Cassa Forense trovate (vademecum gennaio 2025, pagina sul Regolamento unico) non chiariscono la quota; un articolo della rivista La Previdenza Forense ricorda che la legge consente agli enti in regime contributivo di destinare parte dell’integrativo ai montanti, con l’approvazione dei Ministeri. Il testo del Regolamento (cassaforense.it, PDF) non si raggiunge da questa sessione. Ho fatto la verifica chiesta dal coordinatore il 18 dicembre con altre quattro ricerche: le fonti non sono chiare, quindi ho lasciato la domanda com’era. Se il testo approvato prevede l’accredito, la chiave («non alimenta il montante») è sbagliata e la domanda va riscritta. Lo stesso vale per prev-l4-008 e per la frase analoga di prev-l4-015. |
+| prev-l2-015 | **Da verificare sul testo del Regolamento unico; fonti discordi.** Le rassegne sulla bozza di riforma del 2023-2024 (fiscoetasse.com, NT+ Diritto «Previdenza forense, dal 2024 si cambia») riferiscono che per i nuovi iscritti al montante si aggiunge «un punto percentuale» di quanto versato come contributo integrativo. Una guida del 2026 sui contributi (thefuturelawstudio.com) afferma invece che l’integrativo non alimenta il montante. Le pagine di Cassa Forense trovate (vademecum gennaio 2025, pagina sul Regolamento unico) non chiariscono la quota; un articolo della rivista La Previdenza Forense ricorda che la legge consente agli enti in regime contributivo di destinare parte dell’integrativo ai montanti, con l’approvazione dei Ministeri. Il testo del Regolamento (cassaforense.it, PDF) non si raggiunge da questa sessione. Ho fatto la verifica chiesta dal coordinatore il 18 dicembre con altre quattro ricerche: le fonti non sono chiare, quindi ho lasciato la domanda com’era. Se il testo approvato prevede l’accredito, la chiave («non alimenta il montante») è sbagliata e la domanda va riscritta. Lo stesso vale per prev-l4-008. |
 | prev-l2-012 | Le sanzioni dell’art. 16 cdf sono cambiate fra le versioni del codice annotato (in una l’avvertimento per il comma 1). Secondo l’estratto del codice annotato del CNF in vigore dal 2 luglio 2024 la sanzione è la censura, ma non ho letto il testo; da controllare comma per comma. |
 | prev-l2-013 | Non ho verificato la regola per cui con quarant’anni di contribuzione la pensione è piena già a 65 anni. |
 | prev-l2-001 | Una fonte giornalistica colloca il 18% dal 2028; il dossier e le altre fonti dicono 2027. Lasciato 2027. |
@@ -137,3 +137,60 @@ Nessuna domanda di questo file cita la l. 247/2012.
 `node scripts/verifica-domande.mjs --lunghezza src/data/questions/previdenza-l3.ts`:
 posizioni A-D 25% 25% 25% 25%; risposta esatta più lunga delle altre **19%**
 (3 su 16, prima 69%); più corta **0%** (prima 0%).
+
+## previdenza-l4
+
+### Errori di contenuto corretti
+
+| id | problema | correzione | fonte |
+|---|---|---|---|
+| prev-l4-010 | La spiegazione diceva che la Cassa segnala l’inadempimento al consiglio dell’ordine, «cui spetta valutare la condotta e, se del caso, aprire il procedimento». Il potere disciplinare spetta ai consigli distrettuali di disciplina; l’ordine trasmette la notizia. | Spiegazione corretta. Il distrattore sulla «sospensione amministrativa disposta dalla Cassa» resta sbagliato e la spiegazione dice perché. | art. 50 l. 247/2012; art. 16 cdf |
+| prev-l4-006 | La spiegazione presentava l’orizzonte trentennale dell’art. 3, comma 12, l. 335/1995 come l’unico vincolo di equilibrio. Dal 2011 i bilanci tecnici devono coprire cinquant’anni. | Chiave invariata (la domanda chiede dell’art. 3, comma 12); spiegazione completata con l’art. 24, comma 24, d.l. 201/2011. Nessun distrattore parla di cinquant’anni, così le opzioni restano univoche. | art. 3, comma 12, l. 335/1995; art. 24, comma 24, d.l. 201/2011 |
+
+### Precisazioni minori (chiave giusta)
+
+| id | intervento | fonte |
+|---|---|---|
+| prev-l4-002 | La chiave diceva che il quinquennio restava solo «per le prescrizioni già maturate». Riformulata come nel dossier: il termine decennale vale per i contributi la cui prescrizione decorre dal 2 febbraio 2013; per gli altri resta il quinquennale. Spiegazione allineata, con il richiamo a Cass. ord. n. 21315/2026. | dossier `novita-area-civile.md`, PF4 (Cass. n. 6729/2013; ord. n. 21315/2026) |
+| prev-l4-003 | La spiegazione si fondava sul solo art. 2940 c.c. Aggiunti l’art. 3, comma 9, l. 335/1995 («si prescrivono e non possono essere versate») e l’art. 2937 c.c. sulla rinuncia; chiave riformulata. | art. 3, comma 9, l. 335/1995; artt. 2937 e 2940 c.c. |
+| prev-l4-008 | Tolto il riferimento, non verificato, a ipotesi di restituzione del contributo soggettivo «regolate dal Regolamento unico». | — |
+| prev-l4-009 | Tolta l’affermazione, non verificata, che la legittimità del minimo integrativo sia stata confermata dalla «giurisprudenza amministrativa». La spiegazione ora si fonda sull’art. 21, commi 8 e 9, l. 247/2012 (il comma 9 affida alla Cassa i minimi per chi non raggiunge parametri reddituali) e su Cass. ord. n. 21315/2026. Il distrattore sull’eccesso di potere regolamentare è sbagliato proprio per il comma 9. | art. 21, commi 8 e 9, l. 247/2012; Cass. ord. n. 21315/2026 |
+| prev-l4-013 | La spiegazione ripeteva due volte la stessa frase. Riscritta, con i Ministeri che hanno approvato il Regolamento unico (lavoro, di concerto con economia e giustizia). | art. 3, comma 2, d.lgs. 509/1994; comunicato del Ministero del lavoro, 2024 |
+| prev-l4-014 | La chiave diceva «non può in ogni caso essere iscritto…, salve le ipotesi…»: contraddittoria. Riformulata. | artt. 18 e 19 l. 247/2012 |
+| prev-l4-004, 005, 007, 012, 015 | Spiegazioni completate con la ragione per cui i distrattori nuovi sono sbagliati (rito degli artt. 442 ss. c.p.c., previdenza complementare, niente divieto assoluto, ambito dell’art. 3, comma 12, versamento dovuto anche se il cliente non paga). | — |
+
+### Da riallineare al d.lgs. 216/2026
+
+prev-l4-001 e prev-l4-002 (art. 66 l. 247/2012: **priorità**, perché se il
+nuovo decreto non riproducesse la regola tornerebbe la prescrizione
+quinquennale), prev-l4-009 e prev-l4-016 (art. 21), prev-l4-010 (art. 50),
+prev-l4-014 (artt. 18 e 19: secondo le fonti sul decreto le attività
+compatibili sono state ampliate, mentre l’incompatibilità con il lavoro
+subordinato sarebbe confermata).
+
+### Dubbi
+
+| id | dubbio |
+|---|---|
+| prev-l4-008 | Vedi prev-l2-015: se una quota dell’integrativo va al montante dei nuovi iscritti, la ragione data nella chiave non regge per loro. |
+| prev-l4-002 | Cass. n. 6729/2013 e ord. n. 21315/2026 non lette: vengono dal dossier, che le dà per probabili. |
+| prev-l4-003 | La domanda è generale («contributi previdenziali obbligatori») e la chiave regge. Per la sola Cassa Forense, però, l’art. 66 l. 247/2012 esclude l’intero art. 3 l. 335/1995: non ho verificato su quale norma si fondi, per i contributi forensi, il divieto di versare contributi prescritti. |
+
+### Quote finali
+
+`node scripts/verifica-domande.mjs --lunghezza src/data/questions/previdenza-l4.ts`:
+posizioni A-D 25% 25% 25% 25%; risposta esatta più lunga delle altre **19%**
+(3 su 16, prima 81%); più corta **6%** (1 su 16, prima 6%).
+
+## Riepilogo
+
+| file | più lunga prima → dopo | più corta prima → dopo | errori di contenuto corretti |
+|---|---|---|---|
+| previdenza-l1 | 69% → 6% | 0% → 19% | prev-l1-003, prev-l1-016 |
+| previdenza-l2 | 69% → 13% | 13% → 6% | prev-l2-005, prev-l2-010 |
+| previdenza-l3 | 69% → 19% | 0% → 0% | — |
+| previdenza-l4 | 81% → 19% | 6% → 6% | prev-l4-006, prev-l4-010 |
+
+`npx jest src/data/__tests__/previdenza.test.ts`: passa (nessun importo in
+euro, ogni spiegazione ancorata a una fonte, almeno dieci domande per
+livello).
