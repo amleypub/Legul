@@ -4,7 +4,7 @@ Revisione secondo `ISTRUZIONI.md`, a blocchi di circa 20 domande, con il
 file attuale al 17-18 dicembre 2026. Nessun `id`, `materia` o `difficolta`
 è cambiato.
 
-Stato: blocchi 1-5 (001-100) fatti.
+Stato: revisione completata (blocchi 1-8, domande 001-162).
 
 Verifiche sul web con WebSearch; WebFetch non raggiunge brocardi.it,
 miolegale.it né avvocatoandreani.it dalla rete della sessione, quindi per
@@ -30,6 +30,12 @@ concordi.
 | prp-l4-067 | La risposta esatta e la spiegazione descrivevano l’obbligo di rinnovazione senza il limite introdotto dal d.lgs. 150/2022 (prove assunte in dibattimento o con l’integrazione probatoria nell’abbreviato) | Risposta e spiegazione con il testo vigente e con il limite dell’art. 593, c. 2 (l. 114/2024) all’appello del PM | art. 603, c. 3-bis, c.p.p. (d.lgs. 150/2022); allineata a prp-l3-067 |
 | prp-l4-071 | La chiave imponeva la rinnovazione in ogni abbreviato, citando le Sezioni Unite Patalano: dopo il d.lgs. 150/2022 l’obbligo riguarda solo le prove dichiarative assunte con l’integrazione probatoria | Domanda precisata (abbreviato non condizionato, reato estraneo all’art. 550, dichiarazioni delle indagini); chiave riscritta nella stessa posizione: nessun obbligo di rinnovazione, motivazione rafforzata; la regola Patalano è diventata un distrattore | art. 603, c. 3-bis, c.p.p. (d.lgs. 150/2022); Corte cost. 320/2007; allineata a prp-l3-067 |
 | prp-l4-085, 087, 091 | Il giudicato cautelare era descritto come preclusione sul «dedotto e deducibile» (in 087 era la chiave). Per l’orientamento consolidato delle Sezioni Unite la preclusione copre le sole questioni dedotte, anche implicitamente, e decise | 087: chiave riscritta nella stessa posizione (dedotto sì, deducibile no), la vecchia regola è diventata un distrattore; 085: risposta esatta senza il «deducibile», che è diventato un distrattore; 091: spiegazione corretta | Cass. SU 8 luglio 1994, Buffa, e giurisprudenza successiva (contributo di R. Criscuolo su giudicato e giudicando cautelare, journals.uniurb.it) |
+| prp-l4-105 | La risposta esatta riferiva la connessione dell’art. 12, c. 1, lett. b) e c), ai «casi di medesimo disegno criminoso e continuazione»: la lett. c) rileva solo per i reati commessi per eseguire gli altri, e la norma richiede ordinanze che dispongono la medesima misura | Domanda e risposta sul testo dell’art. 297, c. 3; la connessione ex lett. a) e il collegamento ex art. 371 sono diventati distrattori; spiegazione con l’ultimo periodo del comma (fatti non desumibili prima del rinvio a giudizio) | art. 297, c. 3, c.p.p.; allineata a prp-l3-031 |
+| prp-l4-126 | La chiave indicava come vigenti le esclusioni dal concordato in appello dell’art. 599-bis, c. 2 (delitti dell’art. 51, cc. 3-bis e 3-quater, reati sessuali, delinquenti abituali, professionali o per tendenza), abrogato dal d.lgs. 150/2022 | Domanda riferita al testo successivo alla riforma; chiave nella stessa posizione: nessuna esclusione; il vecchio elenco è diventato un distrattore; spiegazione con l’abrogazione | art. 599-bis c.p.p., c. 2 abrogato dall’art. 34, c. 1, lett. f), d.lgs. 150/2022 (brocardi.it) |
+| prp-l4-133, 137, 139, 140 | Presupposto della rescissione descritto con la formula anteriore alla riforma Cartabia («incolpevole mancata conoscenza della celebrazione del processo») | Risposte, domande e spiegazioni con il testo vigente: assenza dichiarata senza i presupposti dell’art. 420-bis, impossibilità incolpevole di impugnare, salvo l’effettiva conoscenza della pendenza del processo prima della sentenza; in 133 la vecchia formula è diventata un distrattore | art. 629-bis, c. 1, c.p.p. come sostituito dal d.lgs. 150/2022 |
+| prp-l4-136 | Dopo l’accoglimento la chiave faceva trasmettere gli atti sempre «al giudice di primo grado» | Chiave nella stessa posizione: trasmissione al giudice della fase o del grado in cui si è verificata la nullità; la vecchia regola è diventata un distrattore | art. 629-bis, c. 3, c.p.p. (d.lgs. 150/2022) |
+| prp-l4-154 | Domanda non univoca: il distrattore «La escludono sempre» era sostenibile, perché il giudice applica le pene sostitutive solo se non ordina la sospensione condizionale, che alle pene sostitutive non si applica | Domanda sul rapporto fra i due istituti; chiave nella stessa posizione: istituti alternativi; distrattori sbagliati per ragioni precise (cumulo, priorità invertita, coincidenza) | artt. 58 e 61-bis l. 689/1981; art. 545-bis c.p.p. |
+| prp-l4-162 | La chiave faceva dipendere la prosecuzione davanti al giudice civile dall’«eventuale accoglimento» dell’impugnazione della parte civile: l’art. 573, c. 1-bis, prevede il rinvio quando l’impugnazione non è inammissibile | Chiave e spiegazione con il rinvio subordinato alla sola ammissibilità; spiegazione con l’irrevocabilità agli effetti penali | art. 573, c. 1-bis, e art. 576 c.p.p. |
 
 ## Precisazioni minori (chiave giusta, testo migliorabile)
 
@@ -59,6 +65,22 @@ concordi.
 | prp-l4-094, 095, 097, 099 | Spiegazioni con Corte cost. 200/2016 e il caso Zolotukhin (094), la riapertura delle indagini ex art. 414 (095), l’ambito dell’art. 4 Prot. 7 CEDU e dell’art. 11 c.p. (097), la revoca della sentenza di non luogo a procedere e l’effetto preclusivo del patteggiamento (099) | artt. 414, 434 e 649 c.p.p. |
 | prp-l4-096 | Spiegazione con i limiti della preclusione affermata dalle Sezioni Unite Donati (stessa sede giudiziaria, stesso ufficio del PM) e con la formula di non doversi procedere | Cass. SU 2005, Donati |
 | prp-l4-100 | La risposta esatta parlava di «sentenza più favorevole»: l’art. 669, c. 1, indica la sentenza con la condanna meno grave | art. 669 c.p.p. |
+| prp-l4-101, 102 | Spiegazioni con il dispositivo di Corte cost. 200/2016 e con l’art. 649, c. 2 | Corte cost. 200/2016; art. 649 c.p.p. |
+| prp-l4-106 | Spiegazione con i regimi distinti per fatti connessi e non connessi, come in proc-penale-l3 | Corte cost. 408/2005; Cass. SU n. 21957/2005, Rahulia |
+| prp-l4-109 | Spiegazione con gli artt. 303, 306 e 307 (l’estinzione è prevista dall’art. 303, non dall’art. 306) | artt. 303, 306, 307 c.p.p. |
+| prp-l4-112, 113 | Spiegazioni con il vecchio criterio dell’art. 425, c. 3 (usato come distrattore) e con il giudice diverso dell’art. 554-ter, c. 3 | artt. 425 e 554-ter c.p.p. (d.lgs. 150/2022) |
+| prp-l4-115, 117, 119, 121, 122 | Spiegazioni con l’appello e il ricorso dell’art. 554-quater, il termine per la costituzione di parte civile (art. 79, c. 1), le formule dell’art. 554-ter, c. 1, la trasmissione del fascicolo (art. 553), il meccanismo dell’art. 554-bis, cc. 5 e 6 | d.lgs. 150/2022 |
+| prp-l4-123, 124, 125 | Spiegazioni con la storia dell’istituto (l. 103/2017, d.lgs. 150/2022 e d.lgs. 31/2024), le forme dell’art. 589 richiamate dal comma 1, la prosecuzione del giudizio e l’inefficacia della richiesta se la corte decide in modo difforme (c. 3-ter) | art. 599-bis, cc. 1, 3, 3-bis e 3-ter, c.p.p. |
+| prp-l4-128, 130 | Spiegazioni con i criteri del procuratore generale presso la corte d’appello (c. 4) e con la pena sostitutiva come possibile oggetto dell’accordo | art. 599-bis, cc. 1 e 4, c.p.p. |
+| prp-l4-129 | La domanda attribuiva alle Sezioni Unite i limiti di ricorribilità della sentenza di concordato: non ho potuto verificare che l’orientamento sia delle Sezioni Unite, quindi si parla di «giurisprudenza di legittimità» | Cass., orientamento consolidato sui motivi deducibili |
+| prp-l4-134, 135 | Spiegazioni con il passaggio di competenza dalla Cassazione (art. 625-ter, l. 67/2014) alla corte d’appello (l. 103/2017) e con il termine di trenta giorni dalla conoscenza «della sentenza» | art. 629-bis, c. 2, c.p.p. |
+| prp-l4-138, 141, 142 | Spiegazioni con la restituzione nel termine dell’imputato giudicato in assenza (art. 175, c. 2.1) e con i presidi endoprocessuali del processo in assenza (artt. 420-bis e 420-quater) | artt. 175, 420-bis, 420-quater c.p.p. (d.lgs. 150/2022) |
+| prp-l4-143-153 | «Sanzioni sostitutive» sostituito con «pene sostitutive», la denominazione dell’art. 20-bis c.p.; spiegazioni con i limiti di pena di ciascuna specie | art. 20-bis c.p.; Capo III l. 689/1981 (d.lgs. 150/2022) |
+| prp-l4-144 | Il distrattore «Restano applicabili in via residuale» poteva sembrare vero per la norma transitoria: riscritto (applicabili dal giudice della cognizione quando le nuove pene sono inidonee); la chiave e la spiegazione citano la sorte delle sanzioni già applicate | art. 95, c. 2, d.lgs. 150/2022 (leggeinchiaro.it) |
+| prp-l4-148 | Chiave con il consenso dell’imputato, personalmente o a mezzo di procuratore speciale, al posto della «richiesta o comunque il consenso del condannato» | art. 545-bis c.p.p. |
+| prp-l4-150, 151, 152 | Spiegazioni con i criteri dell’art. 58 (domanda precisata con il richiamo all’art. 133 c.p.), il valore giornaliero dell’art. 56-quater, la revoca e la conversione dell’art. 66 (con conversione anche in altra pena sostitutiva più grave) e il rinvio all’art. 71 per la pena pecuniaria | artt. 56-quater, 58, 66 e 71 l. 689/1981 (commenti a questionegiustizia.it e studiocataldi.it) |
+| prp-l4-153 | Spiegazione con l’art. 444 c.p.p., che consente di chiedere una pena sostitutiva nel patteggiamento | art. 444 c.p.p. (d.lgs. 150/2022) |
+| prp-l4-155, 156, 158, 159 | Spiegazioni con il testo dell’art. 576 (sentenza di condanna e proscioglimento «pronunciata nel giudizio») e con la richiesta al PM dell’art. 572, che riguarda solo gli effetti penali | artt. 572 e 576 c.p.p. |
 
 ## Domande dubbie lasciate com’erano
 
@@ -70,8 +92,30 @@ concordi.
 | prp-l4-044 | Il rinvio dell’art. 6 d.lgs. 216/2017 all’art. 13 d.l. 152/1991 per i delitti contro la PA, e la sua estensione agli incaricati di pubblico servizio, sono citati a memoria, coerenti con le fonti trovate sull’art. 266, c. 2-bis. |
 | prp-l4-065 | In Cassazione non c’è uniformità su come acquisire i messaggi conservati in un dispositivo sequestrato (documento ex art. 234 o corrispondenza ex art. 254): la domanda è perciò riferita espressamente alla sentenza della Corte costituzionale. |
 | prp-l4-071 | Sull’appello del PM contro il proscioglimento in abbreviato per i reati a citazione diretta c’è un contrasto rimesso alle Sezioni Unite (ord. n. 25385/2026), e sull’art. 593, c. 2, pendono questioni di costituzionalità: la domanda sceglie un reato estraneo all’art. 550 per non dipenderne. |
+| prp-l4-115 | Non ho verificato se l’inappellabilità per il PM introdotta dalla l. 114/2024 (art. 593, c. 2) abbia un riflesso sull’appello del PM contro la sentenza di non luogo a procedere predibattimentale per gli stessi reati: la risposta esatta resta generica («impugnabile con appello»). |
+| prp-l4-117 | Il richiamo dell’art. 79, c. 1, all’art. 554-bis, c. 2, è citato a memoria. |
+| prp-l4-125 | Il contenuto del comma 3-bis dell’art. 599-bis (prosecuzione del giudizio quando si procede in camera di consiglio) è ricavato da un commento e non dal testo; la spiegazione lo cita insieme al comma 3. |
+| prp-l4-151 | Il riferimento al nucleo familiare nell’art. 56-quater e i limiti minimo e massimo del valore giornaliero (non indicati in cifre) sono citati a memoria. |
+| prp-l4-153 | Che l’art. 444, c. 1, menzioni espressamente la pena sostitutiva è citato a memoria; la possibilità di includerla nell’accordo è confermata dai commenti alla riforma. |
+| prp-l4-162 | Non ho verificato la giurisprudenza sull’applicazione dell’art. 573, c. 1-bis, all’impugnazione della sola parte civile contro il proscioglimento, né la disciplina intertemporale (impugnazioni proposte dopo l’entrata in vigore del d.lgs. 150/2022). |
 
 ## Lunghezza delle opzioni
 
 Prima della revisione la risposta esatta era l’unica opzione più lunga nel
 95% delle domande (154 su 162) e la più corta nell’1%.
+
+Metodo: in tutte le 162 domande ho riscritto i distrattori perché avessero
+la lunghezza e il registro tecnico della risposta esatta, ognuno sbagliato
+per una ragione giuridica precisa (norma abrogata, limite di pena diverso,
+organo o termine sbagliato, regola invertita); dove serviva ho asciugato la
+risposta esatta senza toglierle precisione. Nessuna risposta esatta ha
+cambiato posizione.
+
+Quote finali (`node scripts/verifica-domande.mjs --lunghezza`, nessun
+problema):
+
+- risposta esatta più lunga delle altre: 23% (37 su 162);
+- risposta esatta più corta delle altre: 17% (27 su 162);
+- posizioni A-D: 40, 41, 41, 40 (25% ciascuna).
+
+`npx jest src/data/__tests__/domande.test.ts`: 9 test superati.
